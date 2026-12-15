@@ -1,0 +1,29 @@
+{
+ "file": "baseline_random.py",
+ "status": "OK",
+ "name": "Baseline ngẫu nhiên",
+ "author": "Nhóm trưởng",
+ "fit_s": 1.400010660290718e-06,
+ "ms_per_query": 1.2914274721969288,
+ "score": 0.25354867564008465,
+ "ci95": [
+  0.20410426351907413,
+  0.30329605799972453
+ ],
+ "n_queries": 182,
+ "precision": 0.12637362637362637,
+ "recall": 0.2771827378970236,
+ "hit": 0.5164835164835165,
+ "coverage": 1.0,
+ "violation_rate": 0.0,
+ "short_lists": 0,
+ "invalid_labels": 0,
+ "excluded_returned": 0,
+ "ndcg_warm": 0.3546437484836406,
+ "n_warm": 25,
+ "ndcg_cold": 0.22153588527891788,
+ "n_cold": 9,
+ "ndcg_scenario": 0.18446639315769547,
+ "n_scenario": 148,
+ "wall_s": 2.0699656000360847
+}

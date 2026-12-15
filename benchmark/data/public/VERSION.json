@@ -1,0 +1,20 @@
+{
+ "nguon": "GIẢ LẬP",
+ "ngay_dung": "2026-11-02",
+ "seed": 2026,
+ "so_nguoi_dung": 150,
+ "so_danh_gia": 2860,
+ "so_danh_gia_train": 2235,
+ "so_tinh_huong_train": 300,
+ "truy_van_dev": {
+  "scenario": 148,
+  "warm": 25,
+  "cold": 9
+ },
+ "truy_van_test": {
+  "scenario": 152,
+  "warm": 25,
+  "cold": 9
+ },
+ "so_anh_embedding": 24564
+}

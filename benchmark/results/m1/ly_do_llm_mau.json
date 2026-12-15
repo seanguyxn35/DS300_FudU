@@ -1,0 +1,79 @@
+[
+ {
+  "mon_that": "Banh beo",
+  "mon_goi_y": "Banh duc",
+  "cos": 0.715,
+  "llm": {
+   "ly_do": "Bánh đúc khá giống bánh bèo về hình ảnh, cùng là món bánh làm từ bột gạo. Đây là món ăn vặt vị mặn đậm đà, giá khoảng 10.000-30.000 đồng và hợp ngày lạnh.",
+   "dan_chung": [
+    "loai_mon",
+    "nguyen_lieu_chinh",
+    "vi_chinh",
+    "gia",
+    "bua_an",
+    "thoi_tiet"
+   ]
+  }
+ },
+ {
+  "mon_that": "Banh canh",
+  "mon_goi_y": "Bun rieu",
+  "cos": 0.883,
+  "llm": {
+   "ly_do": "Bún riêu rất giống bánh canh về hình ảnh vì cùng là món nước. Khác ở chỗ bún riêu có vị chua thanh thay vì mặn đậm đà, giá 35.000-60.000 đồng, hợp bữa sáng hoặc trưa; lưu ý món có hải sản và đậu nành.",
+   "dan_chung": [
+    "loai_mon",
+    "vi_chinh",
+    "gia",
+    "bua_an",
+    "di_ung"
+   ]
+  }
+ },
+ {
+  "mon_that": "Banh pia",
+  "mon_goi_y": "Banh tet",
+  "cos": 0.645,
+  "llm": {
+   "ly_do": "Bánh tét có nét giống bánh pía về hình ảnh. Khác ở chỗ đây là món mặn béo làm từ gạo nếp, giá 10.000-15.000 đồng, hợp bữa sáng hoặc trưa và dữ liệu không ghi nhận dị ứng.",
+   "dan_chung": [
+    "vi_chinh",
+    "nguyen_lieu_chinh",
+    "gia",
+    "bua_an",
+    "di_ung"
+   ]
+  }
+ },
+ {
+  "mon_that": "Bun dau mam tom",
+  "mon_goi_y": "Bun thit nuong",
+  "cos": 0.717,
+  "llm": {
+   "ly_do": "Bún thịt nướng khá giống bún đậu mắm tôm về hình ảnh vì cùng là món khô ăn với bún và rau thơm. Khác ở chỗ món này không dùng mắm, vị ngọt mặn, giá 35.000-65.000 đồng, hợp ngày nóng; lưu ý món có đậu phộng.",
+   "dan_chung": [
+    "loai_mon",
+    "nguyen_lieu_chinh",
+    "vi_chinh",
+    "gia",
+    "thoi_tiet",
+    "di_ung"
+   ]
+  }
+ },
+ {
+  "mon_that": "Banh duc",
+  "mon_goi_y": "Banh cuon",
+  "cos": 0.777,
+  "llm": {
+   "ly_do": "Bánh cuốn khá giống bánh đúc về hình ảnh: cùng là bánh bột gạo miền Bắc, có thịt heo và nấm. Khác ở vị mặn thanh, thường ăn bữa sáng, giá 20.000-40.000 đồng.",
+   "dan_chung": [
+    "vung_mien",
+    "nguyen_lieu_chinh",
+    "vi_chinh",
+    "bua_an",
+    "gia"
+   ]
+  }
+ }
+]

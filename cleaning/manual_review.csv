@@ -1,0 +1,214 @@
+path,decision
+"Images/Train/Banh cuon/176.jpg",drop
+"Images/Train/Banh chung/366.jpg",keep
+"Images/Train/Banh chung/298.jpg",keep
+"Images/Train/Banh chung/253.jpg",keep
+"Images/Validate/Chao long/438.jpg",drop
+"Images/Train/Banh tet/678.jpg",drop
+"Images/Train/Banh trang nuong/681.jpg",keep
+"Images/Validate/Banh chung/334.jpg",drop
+"Images/Train/Banh tet/436.jpg",keep
+"Images/Train/Banh chung/455.jpg",drop
+"Images/Train/Banh tet/682.jpg",keep
+"Images/Validate/Banh chung/351.jpg",keep
+"Images/Train/Banh tet/638.jpg",keep
+"Images/Train/Nem chua/295.jpg",keep
+"Images/Train/Banh pia/105.jpg",keep
+"Images/Train/Banh tet/665.jpg",drop
+"Images/Train/Banh chung/422.jpg",drop
+"Images/Train/Banh tet/583.jpg",keep
+"Images/Train/Banh tet/676.jpg",drop
+"Images/Train/Banh chung/331.jpg",drop
+"Images/Train/Banh chung/306.jpg",drop
+"Images/Train/Banh tet/506.jpg",keep
+"Images/Train/Banh tet/433.jpg",drop
+"Images/Train/Banh tet/587.jpg",keep
+"Images/Train/Banh chung/419.jpg",drop
+"Images/Train/Banh trang nuong/779.jpg",keep
+"Images/Train/Nem chua/541.jpg",drop
+"Images/Train/Banh chung/420.jpg",drop
+"Images/Validate/Nem chua/201.jpg",keep
+"Images/Train/Banh tet/274.jpg",keep
+"Images/Train/Banh chung/339.jpg",keep
+"Images/Train/Banh trang nuong/757.jpg",keep
+"Images/Train/Banh tet/329.jpg",keep
+"Images/Train/Nem chua/305.jpg",drop
+"Images/Train/Banh chung/213.jpg",drop
+"Images/Train/Nem chua/259.jpg",keep
+"Images/Train/Banh tet/683.jpg",drop
+"Images/Train/Banh chung/219.jpg",keep
+"Images/Train/Banh mi/1277.jpg",drop
+"Images/Validate/Banh tet/681.jpg",drop
+"Images/Train/Banh tet/181.jpg",keep
+"Images/Train/Banh chung/363.jpg",drop
+"Images/Train/Banh chung/130.jpg",keep
+"Images/Train/Banh tet/275.jpg",keep
+"Images/Train/Banh chung/48.jpg",keep
+"Images/Train/Banh tet/639.jpg",keep
+"Images/Train/Banh chung/158.jpg",keep
+"Images/Validate/Banh tet/73.jpg",keep
+"Images/Train/Banh chung/372.jpg",drop
+"Images/Train/Banh tet/594.jpg",keep
+"Images/Train/Banh trang nuong/680.jpg",drop
+"Images/Train/Banh chung/248.jpg",drop
+"Images/Train/Nem chua/494.jpg",drop
+"Images/Validate/Banh mi/1135.jpg",drop
+"Images/Train/Bun bo Hue/1065.jpg",drop
+"Images/Train/Bun bo Hue/1329.jpg",drop
+"Images/Train/Banh trang nuong/444.jpg",drop
+"Images/Validate/Banh beo/632.jpg",drop
+"Images/Train/Canh chua/810.jpg",drop
+"Images/Train/Banh mi/1196.jpg",drop
+"Images/Train/Bun bo Hue/900.jpg",drop
+"Images/Train/Banh bot loc/493.jpg",drop
+"Images/Train/Banh mi/1278.jpg",drop
+"Images/Validate/Pho/777.jpg",drop
+"Images/Train/Banh cuon/502.jpg",drop
+"Images/Train/Banh mi/1301.jpg",drop
+"Images/Train/Banh chung/211.jpg",drop
+"Images/Train/Banh chung/506.jpg",drop
+"Images/Train/Banh chung/223.jpg",drop
+"Images/Validate/Banh bot loc/292.jpg",keep
+"Images/Train/Banh mi/931.jpg",drop
+"Images/Validate/Bun bo Hue/1481.jpg",drop
+"Images/Train/Banh xeo/854.jpg",drop
+"Images/Validate/Nem chua/493.jpg",drop
+"Images/Train/Banh mi/383.jpg",drop
+"Images/Train/Nem chua/523.jpg",drop
+"Images/Train/Banh duc/558.jpg",drop
+"Images/Train/Banh mi/1047.jpg",drop
+"Images/Train/Banh bot loc/151.jpg",drop
+"Images/Train/Banh trang nuong/449.jpg",drop
+"Images/Train/Banh mi/1076.jpg",drop
+"Images/Train/Banh mi/1262.jpg",drop
+"Images/Train/Banh xeo/635.jpg",drop
+"Images/Train/Banh bot loc/158.jpg",drop
+"Images/Validate/Banh mi/991.jpg",drop
+"Images/Train/Banh xeo/771.jpg",drop
+"Images/Train/Banh chung/221.jpg",drop
+"Images/Train/Banh bot loc/216.jpg",drop
+"Images/Train/Banh bot loc/597.jpg",drop
+"Images/Train/Banh xeo/940.jpg",drop
+"Images/Train/Banh chung/340.jpg",drop
+"Images/Train/Pho/760.jpg",drop
+"Images/Validate/Xoi xeo/422.jpg",keep
+"Images/Train/Banh duc/13.jpg",drop
+"Images/Train/Nem chua/217.jpg",drop
+"Images/Train/Banh duc/567.jpg",drop
+"Images/Train/Nem chua/502.jpg",drop
+"Images/Train/Nem chua/392.jpg",keep
+"Images/Train/Banh tet/537.jpg",keep
+"Images/Validate/Banh bot loc/707.jpg",keep
+"Images/Train/Banh bot loc/152.jpg",drop
+"Images/Train/Banh xeo/759.jpg",keep
+"Images/Train/Banh xeo/853.jpg",drop
+"Images/Train/Banh duc/345.jpg",drop
+"Images/Train/Banh bot loc/622.jpg",drop
+"Images/Train/Nem chua/174.jpg",drop
+"Images/Train/Banh xeo/47.jpg",drop
+"Images/Validate/Nem chua/442.jpg",drop
+"Images/Train/Chao long/769.jpg",keep
+"Images/Train/Nem chua/428.jpg",drop
+"Images/Validate/Banh gio/395.jpg",drop
+"Images/Train/Banh tet/634.jpg",keep
+"Images/Train/Banh can/169.jpg",keep
+"Images/Train/Banh bot loc/696.jpg",keep
+"Images/Train/Bun rieu/375.jpg",drop
+"Images/Validate/Banh xeo/862.jpg",drop
+"Images/Train/Banh chung/478.jpg",keep
+"Images/Train/Banh khot/17.jpg",keep
+"Images/Validate/Hu tieu/782.jpg",drop
+"Images/Validate/Banh bot loc/634.jpg",drop
+"Images/Train/Banh bot loc/376.jpg",drop
+"Images/Train/Banh duc/30.jpg",drop
+"Images/Train/Banh duc/483.jpg",drop
+"Images/Train/Banh duc/516.jpg",drop
+"Images/Train/Banh cuon/714.jpg",drop
+"Images/Validate/Xoi xeo/466.jpg",drop
+"Images/Train/Banh trang nuong/750.jpg",keep
+"Images/Train/Pho/202.jpg",drop
+"Images/Validate/Nem chua/354.jpg",drop
+"Images/Train/Bun bo Hue/200.jpg",drop
+"Images/Train/Hu tieu/142.jpg",drop
+"Images/Train/Banh tet/410.jpg",drop
+"Images/Train/Bun bo Hue/1143.jpg",drop
+"Images/Train/Banh bot loc/697.jpg",drop
+"Images/Train/Banh bot loc/547.jpg",drop
+"Images/Train/Com tam/641.jpg",keep
+"Images/Train/Banh chung/128.jpg",drop
+"Images/Train/Banh trang nuong/138.jpg",drop
+"Images/Train/Banh duc/579.jpg",drop
+"Images/Train/Banh can/102.jpg",drop
+"Images/Validate/Banh bot loc/173.jpg",keep
+"Images/Train/Bun thit nuong/585.jpg",keep
+"Images/Train/Bun rieu/1027.jpg",drop
+"Images/Train/Banh tet/479.jpg",keep
+"Images/Train/Banh duc/427.jpg",keep
+"Images/Train/Banh cuon/130.jpg",drop
+"Images/Train/Bun mam/690.jpg",drop
+"Images/Train/Banh beo/500.jpg",drop
+"Images/Train/Banh duc/188.jpg",drop
+"Images/Train/Bun bo Hue/840.jpg",drop
+"Images/Train/Banh chung/341.jpg",keep
+"Images/Train/Banh duc/519.jpg",drop
+"Images/Train/Banh chung/214.jpg",keep
+"Images/Train/Banh tet/454.jpg",keep
+"Images/Train/Banh cuon/448.jpg",drop
+"Images/Validate/Banh chung/224.jpg",drop
+"Images/Train/Banh bot loc/439.jpg",drop
+"Images/Train/Xoi xeo/475.jpg",keep
+"Images/Train/Chao long/777.jpg",keep
+"Images/Train/Banh bot loc/390.jpg",drop
+"Images/Train/Banh duc/327.jpg",drop
+"Images/Train/Bun bo Hue/543.jpg",drop
+"Images/Train/Banh tet/596.jpg",drop
+"Images/Train/Banh xeo/750.jpg",drop
+"Images/Train/Nem chua/520.jpg",drop
+"Images/Train/Nem chua/19.jpg",drop
+"Images/Train/Banh trang nuong/543.jpg",drop
+"Images/Train/Nem chua/403.jpg",drop
+"Images/Train/Xoi xeo/336.jpg",keep
+"Images/Train/Bun rieu/1115.jpg",drop
+"Images/Train/Banh bot loc/633.jpg",keep
+"Images/Train/Banh bot loc/52.jpg",keep
+"Images/Train/Hu tieu/322.jpg",keep
+"Images/Train/Chao long/917.jpg",drop
+"Images/Validate/Banh duc/661.jpg",keep
+"Images/Train/Banh duc/99.jpg",keep
+"Images/Train/Hu tieu/894.jpg",keep
+"Images/Train/Xoi xeo/309.jpg",keep
+"Images/Train/Chao long/60.jpg",keep
+"Images/Train/Banh cuon/805.jpg",keep
+"Images/Train/Hu tieu/378.jpg",keep
+"Images/Train/Banh bot loc/205.jpg",keep
+"Images/Train/Bun mam/487.jpg",drop
+"Images/Train/Banh cuon/26.jpg",drop
+"Images/Validate/Cao lau/261.jpg",keep
+"Images/Validate/Banh can/503.jpg",keep
+"Images/Train/Banh xeo/778.jpg",keep
+"Images/Train/Banh tet/483.jpg",keep
+"Images/Validate/Goi cuon/569.jpg",drop
+"Images/Train/Hu tieu/74.jpg",drop
+"Images/Train/Banh bot loc/642.jpg",drop
+"Images/Validate/Banh bot loc/377.jpg",drop
+"Images/Validate/Banh bot loc/698.jpg",keep
+"Images/Train/Bun mam/557.jpg",keep
+"Images/Validate/Pho/643.jpg",keep
+"Images/Validate/Banh trang nuong/459.jpg",keep
+"Images/Train/Bun mam/379.jpg",drop
+"Images/Train/Bun bo Hue/1489.jpg",keep
+"Images/Train/Banh beo/487.jpg",keep
+"Images/Train/Banh tet/577.jpg",keep
+"Images/Train/Banh cuon/4.jpg",drop
+"Images/Train/Xoi xeo/374.jpg",keep
+"Images/Train/Canh chua/119.jpg",keep
+"Images/Train/Banh gio/117.jpg",keep
+"Images/Train/Banh beo/75.jpg",drop
+"Images/Train/Banh canh/107.jpg",drop
+"Images/Train/Banh can/484.jpg",drop
+"Images/Train/Com tam/508.jpg",drop
+"Images/Train/Banh beo/532.jpg",drop
+"Images/Train/Bun bo Hue/1419.jpg",drop
+"Images/Train/Banh khot/633.jpg",keep
+"Images/Train/Hu tieu/511.jpg",keep
+"Images/Train/Hu tieu/940.jpg",drop

@@ -1,0 +1,456 @@
+path_a,path_b,dist,clip_sim
+Images/Train/Banh beo/102.jpg,Images/Train/Banh beo/98.jpg,0,0.9980006814002991
+Images/Train/Banh beo/152.jpg,Images/Test/Banh beo/154.jpg,0,0.9871388673782349
+Images/Train/Banh beo/157.jpg,Images/Train/Banh bot loc/381.jpg,0,0.9999998807907104
+Images/Train/Banh beo/170.jpg,Images/Train/Banh beo/256.jpg,6,0.9312857389450073
+Images/Train/Banh beo/34.jpg,Images/Validate/Banh beo/41.jpg,0,0.9752188920974731
+Images/Train/Banh beo/45.jpg,Images/Test/Banh beo/43.jpg,0,0.9743201732635498
+Images/Train/Banh beo/50.jpg,Images/Test/Banh beo/58.jpg,0,0.996403694152832
+Images/Train/Banh beo/539.jpg,Images/Train/Banh bot loc/565.jpg,0,0.9999999403953552
+Images/Train/Banh beo/625.jpg,Images/Train/Banh beo/69.jpg,0,0.9456640481948853
+Images/Train/Banh beo/626.jpg,Images/Train/Banh beo/99.jpg,2,0.981616199016571
+Images/Train/Banh beo/642.jpg,Images/Test/Banh beo/23.jpg,0,0.9695515036582947
+Images/Train/Banh beo/65.jpg,Images/Test/Banh beo/62.jpg,0,0.9927984476089478
+Images/Train/Banh beo/77.jpg,Images/Train/Banh gio/72.jpg,0,0.9999999403953552
+Images/Train/Banh bot loc/11.jpg,Images/Test/Banh bot loc/15.jpg,0,0.9595716595649719
+Images/Train/Banh bot loc/117.jpg,Images/Train/Banh bot loc/711.jpg,0,0.996861457824707
+Images/Train/Banh bot loc/12.jpg,Images/Test/Banh bot loc/18.jpg,0,0.9889786243438721
+Images/Train/Banh bot loc/128.jpg,Images/Train/Banh bot loc/130.jpg,0,0.9830804467201233
+Images/Train/Banh bot loc/14.jpg,Images/Test/Banh bot loc/17.jpg,0,0.939864456653595
+Images/Train/Banh bot loc/246.jpg,Images/Train/Banh bot loc/716.jpg,2,0.900092601776123
+Images/Train/Banh bot loc/249.jpg,Images/Train/Banh bot loc/251.jpg,4,0.891440749168396
+Images/Train/Banh bot loc/249.jpg,Images/Train/Banh bot loc/706.jpg,4,0.9426702260971069
+Images/Train/Banh bot loc/251.jpg,Images/Train/Banh bot loc/706.jpg,2,0.9267406463623047
+Images/Train/Banh bot loc/274.jpg,Images/Train/Banh bot loc/275.jpg,0,0.974938154220581
+Images/Train/Banh bot loc/29.jpg,Images/Validate/Banh bot loc/30.jpg,0,0.9324992895126343
+Images/Train/Banh bot loc/335.jpg,Images/Test/Banh bot loc/621.jpg,4,0.9734917283058167
+Images/Train/Banh bot loc/399.jpg,Images/Train/Goi cuon/815.jpg,0,1.0000001192092896
+Images/Train/Banh bot loc/40.jpg,Images/Train/Banh bot loc/43.jpg,0,0.9484606981277466
+Images/Train/Banh bot loc/581.jpg,Images/Test/Banh bot loc/580.jpg,10,0.991743803024292
+Images/Train/Banh bot loc/635.jpg,Images/Train/Banh duc/398.jpg,0,1.0
+Images/Train/Banh bot loc/635.jpg,Images/Test/Banh beo/270.jpg,0,1.0
+Images/Train/Banh bot loc/655.jpg,Images/Test/Banh gio/528.jpg,0,1.0000001192092896
+Images/Train/Banh bot loc/66.jpg,Images/Test/Banh bot loc/68.jpg,0,0.9534025192260742
+Images/Train/Banh bot loc/713.jpg,Images/Train/Banh bot loc/719.jpg,0,0.9998951554298401
+Images/Train/Banh bot loc/713.jpg,Images/Test/Banh bot loc/6.jpg,0,0.9903430938720703
+Images/Train/Banh bot loc/715.jpg,Images/Test/Banh bot loc/261.jpg,0,0.9946773648262024
+Images/Train/Banh bot loc/719.jpg,Images/Test/Banh bot loc/6.jpg,0,0.9905813932418823
+Images/Train/Banh bot loc/81.jpg,Images/Test/Banh bot loc/84.jpg,0,0.9666882753372192
+Images/Train/Banh can/101.jpg,Images/Validate/Banh can/100.jpg,0,0.9649639129638672
+Images/Train/Banh can/103.jpg,Images/Train/Banh can/105.jpg,6,0.9410561323165894
+Images/Train/Banh can/114.jpg,Images/Test/Banh can/112.jpg,0,0.9999999403953552
+Images/Train/Banh can/176.jpg,Images/Validate/Banh can/177.jpg,0,1.0
+Images/Train/Banh can/224.jpg,Images/Validate/Banh can/98.jpg,10,0.957338273525238
+Images/Train/Banh can/233.jpg,Images/Test/Banh khot/215.jpg,0,0.9812886714935303
+Images/Train/Banh can/286.jpg,Images/Train/Banh khot/274.jpg,0,1.0000001192092896
+Images/Train/Banh can/317.jpg,Images/Test/Banh can/318.jpg,0,0.995884358882904
+Images/Train/Banh can/338.jpg,Images/Validate/Banh khot/316.jpg,0,1.0
+Images/Train/Banh can/368.jpg,Images/Test/Banh can/369.jpg,0,1.0
+Images/Train/Banh can/65.jpg,Images/Train/Banh can/67.jpg,10,0.985432505607605
+Images/Train/Banh can/744.jpg,Images/Validate/Banh can/7.jpg,0,0.9999999403953552
+Images/Train/Banh can/97.jpg,Images/Test/Banh can/131.jpg,0,0.9984556436538696
+Images/Train/Banh canh/115.jpg,Images/Test/Banh canh/117.jpg,0,0.961135745048523
+Images/Train/Banh canh/209.jpg,Images/Train/Banh canh/212.jpg,8,0.9536124467849731
+Images/Train/Banh canh/209.jpg,Images/Train/Banh canh/214.jpg,2,0.992975652217865
+Images/Train/Banh canh/212.jpg,Images/Train/Banh canh/214.jpg,8,0.955087423324585
+Images/Train/Banh canh/286.jpg,Images/Train/Banh canh/288.jpg,2,0.9968929290771484
+Images/Train/Banh canh/325.jpg,Images/Train/Banh canh/326.jpg,0,1.0000001192092896
+Images/Train/Banh canh/328.jpg,Images/Train/Banh canh/332.jpg,0,1.0000001192092896
+Images/Train/Banh canh/328.jpg,Images/Train/Bun bo Hue/344.jpg,0,0.9969726204872131
+Images/Train/Banh canh/332.jpg,Images/Train/Bun bo Hue/344.jpg,0,0.9969726204872131
+Images/Train/Banh canh/347.jpg,Images/Validate/Pho/112.jpg,4,0.94090336561203
+Images/Train/Banh canh/361.jpg,Images/Train/Banh canh/582.jpg,6,0.9262950420379639
+Images/Train/Banh canh/579.jpg,Images/Train/Banh canh/580.jpg,0,1.0
+Images/Train/Banh canh/59.jpg,Images/Test/Banh canh/61.jpg,6,0.9196994304656982
+Images/Train/Banh canh/624.jpg,Images/Test/Hu tieu/402.jpg,0,1.0
+Images/Train/Banh canh/80.jpg,Images/Train/Banh canh/82.jpg,0,0.9852994680404663
+Images/Train/Banh canh/861.jpg,Images/Validate/Bun rieu/764.jpg,0,1.0
+Images/Train/Banh canh/90.jpg,Images/Test/Chao long/43.jpg,4,0.965312659740448
+Images/Train/Banh canh/95.jpg,Images/Validate/Banh canh/99.jpg,6,0.9026976823806763
+Images/Train/Banh chung/100.jpg,Images/Test/Banh chung/471.jpg,0,0.9787153005599976
+Images/Train/Banh chung/108.jpg,Images/Train/Banh chung/502.jpg,0,0.9566358327865601
+Images/Train/Banh chung/115.jpg,Images/Train/Banh chung/477.jpg,0,0.9524106979370117
+Images/Train/Banh chung/116.jpg,Images/Train/Banh chung/448.jpg,0,0.9666582345962524
+Images/Train/Banh chung/120.jpg,Images/Train/Banh chung/278.jpg,6,0.9734647870063782
+Images/Train/Banh chung/157.jpg,Images/Train/Banh chung/446.jpg,0,0.9174631237983704
+Images/Train/Banh chung/162.jpg,Images/Train/Banh chung/500.jpg,0,0.9921053051948547
+Images/Train/Banh chung/164.jpg,Images/Test/Banh chung/483.jpg,0,0.8806578516960144
+Images/Train/Banh chung/166.jpg,Images/Validate/Banh chung/480.jpg,0,0.9988260269165039
+Images/Train/Banh chung/183.jpg,Images/Train/Banh chung/485.jpg,2,0.9615916013717651
+Images/Train/Banh chung/19.jpg,Images/Train/Banh chung/499.jpg,0,0.9180635213851929
+Images/Train/Banh chung/204.jpg,Images/Train/Banh chung/481.jpg,0,0.8562573790550232
+Images/Train/Banh chung/217.jpg,Images/Test/Banh chung/475.jpg,0,0.9566893577575684
+Images/Train/Banh chung/234.jpg,Images/Validate/Banh tet/462.jpg,2,0.9741995334625244
+Images/Train/Banh chung/34.jpg,Images/Train/Banh chung/492.jpg,4,0.9438029527664185
+Images/Train/Banh chung/407.jpg,Images/Train/Banh chung/447.jpg,0,0.9478186964988708
+Images/Train/Banh chung/413.jpg,Images/Train/Banh chung/476.jpg,0,0.9108539819717407
+Images/Train/Banh chung/441.jpg,Images/Test/Banh chung/113.jpg,0,1.000000238418579
+Images/Train/Banh chung/444.jpg,Images/Train/Banh chung/59.jpg,0,0.956822395324707
+Images/Train/Banh chung/451.jpg,Images/Test/Banh chung/53.jpg,0,0.9862331748008728
+Images/Train/Banh chung/453.jpg,Images/Test/Banh chung/111.jpg,0,0.9938195943832397
+Images/Train/Banh chung/458.jpg,Images/Test/Banh chung/104.jpg,0,0.9774171113967896
+Images/Train/Banh chung/468.jpg,Images/Test/Banh chung/277.jpg,0,0.9762750864028931
+Images/Train/Banh chung/482.jpg,Images/Test/Banh chung/25.jpg,0,1.0000001192092896
+Images/Train/Banh chung/5.jpg,Images/Test/Banh chung/462.jpg,4,0.9362387657165527
+Images/Train/Banh chung/79.jpg,Images/Test/Banh tet/463.jpg,0,0.9999999403953552
+Images/Train/Banh cuon/100.jpg,Images/Train/Banh cuon/98.jpg,0,0.9622887969017029
+Images/Train/Banh cuon/1132.jpg,Images/Train/Banh cuon/223.jpg,0,0.9244396090507507
+Images/Train/Banh cuon/1132.jpg,Images/Test/Banh cuon/222.jpg,6,0.9045560359954834
+Images/Train/Banh cuon/1137.jpg,Images/Test/Banh cuon/17.jpg,0,0.9821664690971375
+Images/Train/Banh cuon/124.jpg,Images/Train/Banh cuon/126.jpg,0,0.9736932516098022
+Images/Train/Banh cuon/155.jpg,Images/Train/Banh cuon/156.jpg,0,0.9985518455505371
+Images/Train/Banh cuon/223.jpg,Images/Test/Banh cuon/222.jpg,6,0.8729761838912964
+Images/Train/Banh cuon/249.jpg,Images/Validate/Banh cuon/247.jpg,2,0.9459940791130066
+Images/Train/Banh cuon/266.jpg,Images/Train/Banh gio/376.jpg,0,0.9999999403953552
+Images/Train/Banh cuon/319.jpg,Images/Train/Banh cuon/323.jpg,0,0.9917638897895813
+Images/Train/Banh cuon/341.jpg,Images/Train/Banh duc/222.jpg,0,0.9999998807907104
+Images/Train/Banh cuon/357.jpg,Images/Test/Banh duc/236.jpg,0,1.0
+Images/Train/Banh cuon/376.jpg,Images/Train/Banh cuon/431.jpg,6,0.9380519986152649
+Images/Train/Banh cuon/431.jpg,Images/Test/Banh cuon/428.jpg,8,0.9714937210083008
+Images/Train/Banh cuon/457.jpg,Images/Train/Banh cuon/458.jpg,0,1.0
+Images/Train/Banh cuon/89.jpg,Images/Test/Banh cuon/87.jpg,6,0.9602888822555542
+Images/Train/Banh duc/12.jpg,Images/Test/Banh duc/18.jpg,2,0.9461545944213867
+Images/Train/Banh duc/189.jpg,Images/Train/Banh gio/104.jpg,0,0.9510626792907715
+Images/Train/Banh duc/25.jpg,Images/Train/Banh duc/27.jpg,2,0.9313260316848755
+Images/Train/Banh duc/33.jpg,Images/Validate/Banh duc/21.jpg,0,0.957119345664978
+Images/Train/Banh duc/398.jpg,Images/Test/Banh beo/270.jpg,0,1.0
+Images/Train/Banh duc/46.jpg,Images/Train/Banh gio/46.jpg,0,0.9740039110183716
+Images/Train/Banh gio/187.jpg,Images/Test/Banh duc/261.jpg,0,1.0
+Images/Train/Banh gio/310.jpg,Images/Validate/Banh duc/102.jpg,0,0.9999999403953552
+Images/Train/Banh gio/50.jpg,Images/Test/Banh gio/53.jpg,0,0.9333009123802185
+Images/Train/Banh khot/208.jpg,Images/Test/Banh khot/108.jpg,6,0.9271964430809021
+Images/Train/Banh khot/3.jpg,Images/Train/Banh khot/6.jpg,0,0.8908265829086304
+Images/Train/Banh khot/36.jpg,Images/Test/Banh khot/256.jpg,6,0.9190208911895752
+Images/Train/Banh khot/431.jpg,Images/Test/Banh khot/808.jpg,0,0.9459532499313354
+Images/Train/Banh khot/587.jpg,Images/Validate/Banh can/554.jpg,0,0.9999998807907104
+Images/Train/Banh khot/672.jpg,Images/Test/Banh bot loc/372.jpg,0,0.9999999403953552
+Images/Train/Banh khot/74.jpg,Images/Train/Banh xeo/263.jpg,2,0.8935349583625793
+Images/Train/Banh khot/818.jpg,Images/Test/Banh khot/10.jpg,0,0.9643199443817139
+Images/Train/Banh khot/835.jpg,Images/Test/Banh khot/715.jpg,0,1.0
+Images/Train/Banh mi/106.jpg,Images/Validate/Banh mi/245.jpg,6,0.9527722597122192
+Images/Train/Banh mi/1174.jpg,Images/Test/Goi cuon/770.jpg,0,1.0
+Images/Train/Banh mi/1174.jpg,Images/Test/Goi cuon/839.jpg,0,0.9955289363861084
+Images/Train/Banh mi/121.jpg,Images/Train/Banh mi/126.jpg,10,0.9553158283233643
+Images/Train/Banh mi/173.jpg,Images/Validate/Banh mi/176.jpg,0,0.9711476564407349
+Images/Train/Banh mi/179.jpg,Images/Train/Banh mi/649.jpg,2,0.9689154028892517
+Images/Train/Banh mi/179.jpg,Images/Validate/Banh mi/309.jpg,6,0.9725673198699951
+Images/Train/Banh mi/185.jpg,Images/Train/Banh mi/246.jpg,2,0.9721564054489136
+Images/Train/Banh mi/207.jpg,Images/Train/Banh mi/434.jpg,4,0.9503424763679504
+Images/Train/Banh mi/209.jpg,Images/Train/Banh mi/53.jpg,4,0.9595828652381897
+Images/Train/Banh mi/215.jpg,Images/Train/Banh mi/322.jpg,4,0.9796831607818604
+Images/Train/Banh mi/218.jpg,Images/Train/Banh mi/288.jpg,4,0.9200679063796997
+Images/Train/Banh mi/244.jpg,Images/Train/Banh mi/543.jpg,6,0.9143972396850586
+Images/Train/Banh mi/274.jpg,Images/Train/Banh mi/276.jpg,0,0.9658997058868408
+Images/Train/Banh mi/274.jpg,Images/Test/Banh mi/271.jpg,4,0.9677712917327881
+Images/Train/Banh mi/276.jpg,Images/Test/Banh mi/271.jpg,4,0.9775973558425903
+Images/Train/Banh mi/298.jpg,Images/Train/Banh mi/571.jpg,4,0.9593057036399841
+Images/Train/Banh mi/329.jpg,Images/Train/Banh mi/332.jpg,10,0.956925630569458
+Images/Train/Banh mi/373.jpg,Images/Train/Banh mi/417.jpg,2,0.9840208888053894
+Images/Train/Banh mi/39.jpg,Images/Test/Banh mi/473.jpg,6,0.9357190132141113
+Images/Train/Banh mi/444.jpg,Images/Validate/Banh mi/440.jpg,4,0.97080397605896
+Images/Train/Banh mi/471.jpg,Images/Test/Banh mi/40.jpg,2,0.9324972033500671
+Images/Train/Banh mi/495.jpg,Images/Train/Banh mi/607.jpg,8,0.9744025468826294
+Images/Train/Banh mi/495.jpg,Images/Train/Banh mi/97.jpg,4,0.9676729440689087
+Images/Train/Banh mi/520.jpg,Images/Train/Banh mi/524.jpg,4,0.9781066179275513
+Images/Train/Banh mi/587.jpg,Images/Train/Banh mi/994.jpg,4,0.9625524878501892
+Images/Train/Banh mi/607.jpg,Images/Train/Banh mi/97.jpg,8,0.9599282145500183
+Images/Train/Banh mi/646.jpg,Images/Train/Banh mi/91.jpg,6,0.939491331577301
+Images/Train/Banh mi/649.jpg,Images/Validate/Banh mi/309.jpg,8,0.9788790941238403
+Images/Train/Banh mi/94.jpg,Images/Test/Banh mi/75.jpg,8,0.9547868967056274
+Images/Train/Banh mi/948.jpg,Images/Validate/Banh mi/115.jpg,6,0.9875900745391846
+Images/Train/Banh pia/15.jpg,Images/Test/Banh pia/18.jpg,0,0.9615154266357422
+Images/Train/Banh pia/39.jpg,Images/Test/Banh pia/43.jpg,0,1.0
+Images/Train/Banh pia/6.jpg,Images/Validate/Banh pia/130.jpg,10,0.951865553855896
+Images/Train/Banh pia/61.jpg,Images/Test/Banh pia/58.jpg,0,1.0
+Images/Train/Banh pia/87.jpg,Images/Train/Banh pia/89.jpg,0,0.9939805269241333
+Images/Train/Banh tet/119.jpg,Images/Test/Banh tet/661.jpg,0,0.9976645708084106
+Images/Train/Banh tet/13.jpg,Images/Validate/Banh tet/230.jpg,2,0.9850001931190491
+Images/Train/Banh tet/187.jpg,Images/Train/Banh tet/31.jpg,6,0.8678222894668579
+Images/Train/Banh tet/190.jpg,Images/Train/Banh tet/191.jpg,4,0.8868775963783264
+Images/Train/Banh tet/240.jpg,Images/Train/Banh tet/669.jpg,0,0.9920028448104858
+Images/Train/Banh tet/284.jpg,Images/Test/Banh chung/112.jpg,0,0.9509052038192749
+Images/Train/Banh tet/309.jpg,Images/Test/Banh tet/308.jpg,0,0.7895602583885193
+Images/Train/Banh tet/368.jpg,Images/Test/Banh tet/369.jpg,6,0.9112108945846558
+Images/Train/Banh tet/416.jpg,Images/Train/Banh tet/675.jpg,0,0.9990310668945312
+Images/Train/Banh tet/651.jpg,Images/Test/Banh tet/342.jpg,0,0.9347667098045349
+Images/Train/Banh trang nuong/11.jpg,Images/Train/Banh trang nuong/14.jpg,0,0.9803154468536377
+Images/Train/Banh trang nuong/121.jpg,Images/Test/Banh trang nuong/115.jpg,0,0.9910773038864136
+Images/Train/Banh trang nuong/13.jpg,Images/Train/Banh trang nuong/19.jpg,0,0.9012022018432617
+Images/Train/Banh trang nuong/145.jpg,Images/Train/Banh trang nuong/394.jpg,4,0.9134973287582397
+Images/Train/Banh trang nuong/15.jpg,Images/Train/Banh trang nuong/253.jpg,8,0.9624992609024048
+Images/Train/Banh trang nuong/154.jpg,Images/Train/Banh trang nuong/156.jpg,0,0.9999998807907104
+Images/Train/Banh trang nuong/158.jpg,Images/Validate/Banh trang nuong/223.jpg,6,0.9626513123512268
+Images/Train/Banh trang nuong/159.jpg,Images/Train/Banh trang nuong/18.jpg,6,0.9581975936889648
+Images/Train/Banh trang nuong/27.jpg,Images/Train/Banh trang nuong/90.jpg,0,0.9574143886566162
+Images/Train/Banh trang nuong/27.jpg,Images/Test/Banh trang nuong/29.jpg,2,0.9255278706550598
+Images/Train/Banh trang nuong/38.jpg,Images/Train/Banh trang nuong/42.jpg,2,0.9604543447494507
+Images/Train/Banh trang nuong/419.jpg,Images/Train/Banh trang nuong/420.jpg,0,0.9936079978942871
+Images/Train/Banh trang nuong/90.jpg,Images/Test/Banh trang nuong/29.jpg,2,0.9618935585021973
+Images/Train/Banh xeo/100.jpg,Images/Train/Banh xeo/50.jpg,6,0.9830754995346069
+Images/Train/Banh xeo/229.jpg,Images/Train/Banh xeo/488.jpg,6,0.9309735894203186
+Images/Train/Banh xeo/240.jpg,Images/Train/Banh xeo/37.jpg,0,0.9568003416061401
+Images/Train/Banh xeo/249.jpg,Images/Validate/Banh xeo/146.jpg,2,0.9685006141662598
+Images/Train/Banh xeo/303.jpg,Images/Test/Banh xeo/1170.jpg,0,0.9944056868553162
+Images/Train/Banh xeo/365.jpg,Images/Test/Banh xeo/450.jpg,6,0.9685198068618774
+Images/Train/Banh xeo/524.jpg,Images/Validate/Banh xeo/523.jpg,0,0.9125573039054871
+Images/Train/Banh xeo/558.jpg,Images/Train/Banh xeo/560.jpg,6,0.8711059093475342
+Images/Train/Banh xeo/570.jpg,Images/Validate/Banh xeo/143.jpg,2,0.975898265838623
+Images/Train/Banh xeo/79.jpg,Images/Train/Banh xeo/81.jpg,2,0.9195603132247925
+Images/Train/Banh xeo/986.jpg,Images/Validate/Banh xeo/615.jpg,10,0.9616708159446716
+Images/Train/Bun bo Hue/1173.jpg,Images/Test/Mi quang/627.jpg,0,1.0
+Images/Train/Bun bo Hue/1184.jpg,Images/Train/Bun bo Hue/755.jpg,6,0.9632776975631714
+Images/Train/Bun bo Hue/1204.jpg,Images/Train/Pho/722.jpg,0,1.0
+Images/Train/Bun bo Hue/1262.jpg,Images/Test/Banh cuon/162.jpg,0,1.0
+Images/Train/Bun bo Hue/1292.jpg,Images/Train/Bun rieu/179.jpg,0,1.0
+Images/Train/Bun bo Hue/1526.jpg,Images/Test/Bun bo Hue/529.jpg,0,0.9854633808135986
+Images/Train/Bun bo Hue/1528.jpg,Images/Test/Bun bo Hue/18.jpg,0,0.9491596817970276
+Images/Train/Bun bo Hue/1529.jpg,Images/Train/Bun bo Hue/532.jpg,0,0.9946454763412476
+Images/Train/Bun bo Hue/166.jpg,Images/Train/Bun bo Hue/228.jpg,6,0.8620171546936035
+Images/Train/Bun bo Hue/206.jpg,Images/Test/Bun bo Hue/370.jpg,2,0.9883573055267334
+Images/Train/Bun bo Hue/227.jpg,Images/Test/Bun bo Hue/234.jpg,8,0.9536442756652832
+Images/Train/Bun bo Hue/257.jpg,Images/Train/Bun bo Hue/260.jpg,0,0.9947329759597778
+Images/Train/Bun bo Hue/266.jpg,Images/Test/Bun bo Hue/156.jpg,6,0.9244226813316345
+Images/Train/Bun bo Hue/29.jpg,Images/Train/Bun bo Hue/31.jpg,10,0.9548329710960388
+Images/Train/Bun bo Hue/355.jpg,Images/Train/Bun bo Hue/356.jpg,0,0.9999496340751648
+Images/Train/Bun bo Hue/40.jpg,Images/Train/Pho/441.jpg,0,0.9927959442138672
+Images/Train/Bun bo Hue/409.jpg,Images/Train/Bun bo Hue/410.jpg,0,0.8857190608978271
+Images/Train/Bun bo Hue/422.jpg,Images/Train/Bun bo Hue/424.jpg,2,0.9517764449119568
+Images/Train/Bun bo Hue/596.jpg,Images/Test/Bun bo Hue/611.jpg,8,0.9768374562263489
+Images/Train/Bun bo Hue/64.jpg,Images/Test/Bun rieu/786.jpg,0,1.0
+Images/Train/Bun bo Hue/663.jpg,Images/Train/Bun rieu/625.jpg,0,1.0
+Images/Train/Bun bo Hue/663.jpg,Images/Validate/Banh xeo/520.jpg,0,1.0
+Images/Train/Bun bo Hue/69.jpg,Images/Test/Bun bo Hue/67.jpg,0,0.9978101253509521
+Images/Train/Bun bo Hue/794.jpg,Images/Validate/Bun bo Hue/113.jpg,8,0.974228024482727
+Images/Train/Bun bo Hue/811.jpg,Images/Train/Bun rieu/600.jpg,2,0.9818862080574036
+Images/Train/Bun bo Hue/812.jpg,Images/Test/Bun rieu/725.jpg,0,1.0
+Images/Train/Bun bo Hue/92.jpg,Images/Train/Bun bo Hue/96.jpg,0,0.9672407507896423
+Images/Train/Bun dau mam tom/255.jpg,Images/Test/Bun dau mam tom/205.jpg,8,0.9804604053497314
+Images/Train/Bun dau mam tom/267.jpg,Images/Test/Bun dau mam tom/266.jpg,6,0.9346511363983154
+Images/Train/Bun dau mam tom/86.jpg,Images/Train/Bun dau mam tom/91.jpg,4,0.9682307243347168
+Images/Train/Bun mam/247.jpg,Images/Train/Bun mam/76.jpg,8,0.9607712030410767
+Images/Train/Bun mam/439.jpg,Images/Train/Bun rieu/884.jpg,0,0.9906771779060364
+Images/Train/Bun mam/5.jpg,Images/Train/Pho/401.jpg,0,0.955811619758606
+Images/Train/Bun rieu/105.jpg,Images/Train/Bun rieu/55.jpg,4,0.9363378882408142
+Images/Train/Bun rieu/265.jpg,Images/Validate/Bun rieu/1145.jpg,2,0.9034879803657532
+Images/Train/Bun rieu/519.jpg,Images/Test/Bun mam/432.jpg,0,0.9550796747207642
+Images/Train/Bun rieu/525.jpg,Images/Test/Bun rieu/192.jpg,8,0.9797866940498352
+Images/Train/Bun rieu/625.jpg,Images/Validate/Banh xeo/520.jpg,0,1.0
+Images/Train/Bun rieu/67.jpg,Images/Train/Bun rieu/72.jpg,0,0.9987304210662842
+Images/Train/Bun thit nuong/100.jpg,Images/Train/Bun thit nuong/71.jpg,6,0.9490880966186523
+Images/Train/Bun thit nuong/12.jpg,Images/Train/Bun thit nuong/155.jpg,2,0.9590765237808228
+Images/Train/Bun thit nuong/150.jpg,Images/Test/Bun thit nuong/354.jpg,6,0.9626792073249817
+Images/Train/Bun thit nuong/151.jpg,Images/Train/Bun thit nuong/154.jpg,8,0.9711464643478394
+Images/Train/Bun thit nuong/260.jpg,Images/Train/Bun thit nuong/45.jpg,4,0.9256083965301514
+Images/Train/Bun thit nuong/375.jpg,Images/Train/Bun thit nuong/472.jpg,2,0.9477843046188354
+Images/Train/Ca kho to/120.jpg,Images/Test/Ca kho to/117.jpg,0,0.8674737215042114
+Images/Train/Ca kho to/133.jpg,Images/Train/Ca kho to/139.jpg,0,0.9386452436447144
+Images/Train/Ca kho to/169.jpg,Images/Train/Ca kho to/171.jpg,2,0.8706327676773071
+Images/Train/Ca kho to/202.jpg,Images/Validate/Ca kho to/199.jpg,0,0.9897322058677673
+Images/Train/Ca kho to/257.jpg,Images/Train/Ca kho to/259.jpg,0,0.9963818192481995
+Images/Train/Ca kho to/415.jpg,Images/Train/Ca kho to/416.jpg,0,0.9240180850028992
+Images/Train/Ca kho to/42.jpg,Images/Test/Ca kho to/44.jpg,0,0.9937012791633606
+Images/Train/Ca kho to/7.jpg,Images/Test/Ca kho to/5.jpg,0,0.950129508972168
+Images/Train/Ca kho to/86.jpg,Images/Train/Ca kho to/89.jpg,0,1.0000001192092896
+Images/Train/Canh chua/150.jpg,Images/Test/Canh chua/148.jpg,2,0.9438924789428711
+Images/Train/Canh chua/183.jpg,Images/Test/Canh chua/435.jpg,0,0.928768515586853
+Images/Train/Canh chua/21.jpg,Images/Train/Canh chua/27.jpg,0,1.0000001192092896
+Images/Train/Canh chua/233.jpg,Images/Train/Canh chua/51.jpg,2,0.9511332511901855
+Images/Train/Canh chua/252.jpg,Images/Train/Canh chua/407.jpg,10,0.9552737474441528
+Images/Train/Canh chua/26.jpg,Images/Test/Canh chua/30.jpg,4,0.8919398784637451
+Images/Train/Canh chua/275.jpg,Images/Train/Canh chua/278.jpg,0,0.9977959394454956
+Images/Train/Canh chua/363.jpg,Images/Validate/Canh chua/360.jpg,0,0.9903760552406311
+Images/Train/Canh chua/48.jpg,Images/Validate/Canh chua/49.jpg,0,0.9275069236755371
+Images/Train/Canh chua/527.jpg,Images/Train/Canh chua/529.jpg,0,1.0
+Images/Train/Canh chua/574.jpg,Images/Validate/Ca kho to/391.jpg,0,1.0
+Images/Train/Canh chua/72.jpg,Images/Test/Canh chua/74.jpg,6,0.9494183659553528
+Images/Train/Cao lau/275.jpg,Images/Test/Cao lau/278.jpg,2,0.9785475730895996
+Images/Train/Cao lau/310.jpg,Images/Train/Cao lau/618.jpg,0,0.9834794998168945
+Images/Train/Cao lau/36.jpg,Images/Test/Mi quang/446.jpg,0,1.0
+Images/Train/Cao lau/401.jpg,Images/Test/Mi quang/633.jpg,0,1.0000001192092896
+Images/Train/Cao lau/44.jpg,Images/Test/Cao lau/17.jpg,0,0.9359452128410339
+Images/Train/Cao lau/53.jpg,Images/Validate/Cao lau/160.jpg,2,0.972153902053833
+Images/Train/Chao long/100.jpg,Images/Train/Chao long/108.jpg,10,0.9822663068771362
+Images/Train/Chao long/102.jpg,Images/Validate/Chao long/95.jpg,6,0.8908801078796387
+Images/Train/Chao long/106.jpg,Images/Train/Chao long/148.jpg,8,0.958256721496582
+Images/Train/Chao long/107.jpg,Images/Train/Chao long/543.jpg,2,0.9219136238098145
+Images/Train/Chao long/109.jpg,Images/Test/Chao long/105.jpg,8,0.9582388401031494
+Images/Train/Chao long/129.jpg,Images/Train/Chao long/262.jpg,4,0.9729722738265991
+Images/Train/Chao long/130.jpg,Images/Test/Chao long/426.jpg,10,0.969990611076355
+Images/Train/Chao long/135.jpg,Images/Train/Chao long/423.jpg,4,0.9568219780921936
+Images/Train/Chao long/153.jpg,Images/Test/Chao long/156.jpg,8,0.9725207090377808
+Images/Train/Chao long/317.jpg,Images/Test/Chao long/491.jpg,6,0.9356270432472229
+Images/Train/Chao long/32.jpg,Images/Test/Chao long/41.jpg,2,0.9703821539878845
+Images/Train/Chao long/584.jpg,Images/Test/Chao long/447.jpg,8,0.9576935768127441
+Images/Train/Chao long/644.jpg,Images/Train/Chao long/645.jpg,6,0.9275143146514893
+Images/Train/Chao long/86.jpg,Images/Validate/Chao long/84.jpg,2,0.9684995412826538
+Images/Train/Chao long/89.jpg,Images/Test/Chao long/463.jpg,4,0.9740596413612366
+Images/Train/Chao long/92.jpg,Images/Train/Hu tieu/499.jpg,0,0.9958764314651489
+Images/Train/Chao long/92.jpg,Images/Validate/Chao long/87.jpg,0,0.9958764314651489
+Images/Train/Com tam/106.jpg,Images/Train/Com tam/227.jpg,6,0.9653160572052002
+Images/Train/Com tam/11.jpg,Images/Train/Com tam/120.jpg,0,0.9417998194694519
+Images/Train/Com tam/121.jpg,Images/Test/Com tam/10.jpg,8,0.9509544372558594
+Images/Train/Com tam/133.jpg,Images/Train/Com tam/139.jpg,0,0.9999998807907104
+Images/Train/Com tam/134.jpg,Images/Train/Com tam/137.jpg,4,0.9061815738677979
+Images/Train/Com tam/137.jpg,Images/Train/Com tam/240.jpg,6,0.9733458757400513
+Images/Train/Com tam/19.jpg,Images/Train/Com tam/67.jpg,4,0.9257811903953552
+Images/Train/Com tam/19.jpg,Images/Validate/Com tam/16.jpg,0,0.887511134147644
+Images/Train/Com tam/196.jpg,Images/Test/Com tam/328.jpg,6,0.9038805961608887
+Images/Train/Com tam/202.jpg,Images/Train/Com tam/204.jpg,0,0.9991917014122009
+Images/Train/Com tam/219.jpg,Images/Test/Com tam/637.jpg,10,0.9595118761062622
+Images/Train/Com tam/245.jpg,Images/Test/Com tam/322.jpg,6,0.9712097644805908
+Images/Train/Com tam/249.jpg,Images/Test/Com tam/247.jpg,6,0.9597511291503906
+Images/Train/Com tam/259.jpg,Images/Train/Com tam/261.jpg,0,0.9785876870155334
+Images/Train/Com tam/288.jpg,Images/Validate/Com tam/289.jpg,0,0.9842401146888733
+Images/Train/Com tam/32.jpg,Images/Test/Com tam/35.jpg,4,0.9742217063903809
+Images/Train/Com tam/378.jpg,Images/Train/Com tam/425.jpg,10,0.9658799171447754
+Images/Train/Com tam/459.jpg,Images/Train/Com tam/461.jpg,0,1.0
+Images/Train/Com tam/465.jpg,Images/Validate/Com tam/4.jpg,4,0.9672815203666687
+Images/Train/Com tam/67.jpg,Images/Validate/Com tam/16.jpg,4,0.9003602862358093
+Images/Train/Com tam/72.jpg,Images/Validate/Com tam/50.jpg,4,0.9748879671096802
+Images/Train/Goi cuon/177.jpg,Images/Train/Goi cuon/319.jpg,10,0.9703487157821655
+Images/Train/Goi cuon/187.jpg,Images/Train/Goi cuon/188.jpg,0,0.9988046884536743
+Images/Train/Goi cuon/187.jpg,Images/Validate/Goi cuon/190.jpg,0,0.9683147668838501
+Images/Train/Goi cuon/188.jpg,Images/Validate/Goi cuon/190.jpg,0,0.9664050340652466
+Images/Train/Goi cuon/215.jpg,Images/Train/Goi cuon/217.jpg,8,0.9744598865509033
+Images/Train/Goi cuon/225.jpg,Images/Train/Goi cuon/227.jpg,2,0.9797681570053101
+Images/Train/Goi cuon/355.jpg,Images/Test/Goi cuon/846.jpg,0,0.965069055557251
+Images/Train/Goi cuon/39.jpg,Images/Train/Goi cuon/43.jpg,0,0.9818450212478638
+Images/Train/Goi cuon/47.jpg,Images/Validate/Goi cuon/849.jpg,0,0.9736460447311401
+Images/Train/Goi cuon/62.jpg,Images/Train/Goi cuon/75.jpg,0,0.9858741760253906
+Images/Train/Goi cuon/834.jpg,Images/Test/Goi cuon/73.jpg,0,0.9689327478408813
+Images/Train/Hu tieu/119.jpg,Images/Train/Hu tieu/569.jpg,8,0.9629830121994019
+Images/Train/Hu tieu/120.jpg,Images/Train/Hu tieu/438.jpg,6,0.9499846696853638
+Images/Train/Hu tieu/122.jpg,Images/Train/Hu tieu/125.jpg,10,0.9538193345069885
+Images/Train/Hu tieu/135.jpg,Images/Train/Hu tieu/147.jpg,8,0.961933434009552
+Images/Train/Hu tieu/148.jpg,Images/Train/Hu tieu/150.jpg,6,0.9407188892364502
+Images/Train/Hu tieu/171.jpg,Images/Validate/Hu tieu/173.jpg,4,0.9349766969680786
+Images/Train/Hu tieu/179.jpg,Images/Train/Hu tieu/359.jpg,6,0.9150489568710327
+Images/Train/Hu tieu/210.jpg,Images/Test/Hu tieu/207.jpg,0,0.9976626634597778
+Images/Train/Hu tieu/213.jpg,Images/Train/Hu tieu/215.jpg,0,0.9998831748962402
+Images/Train/Hu tieu/220.jpg,Images/Validate/Hu tieu/221.jpg,6,0.9634418487548828
+Images/Train/Hu tieu/230.jpg,Images/Train/Hu tieu/232.jpg,10,0.9669919610023499
+Images/Train/Hu tieu/253.jpg,Images/Train/Hu tieu/91.jpg,2,0.955848753452301
+Images/Train/Hu tieu/274.jpg,Images/Train/Hu tieu/276.jpg,6,0.9434794187545776
+Images/Train/Hu tieu/33.jpg,Images/Train/Hu tieu/44.jpg,2,0.965762734413147
+Images/Train/Hu tieu/365.jpg,Images/Train/Hu tieu/375.jpg,4,0.9665568470954895
+Images/Train/Hu tieu/390.jpg,Images/Train/Mi quang/213.jpg,10,0.9776065349578857
+Images/Train/Hu tieu/390.jpg,Images/Test/Mi quang/216.jpg,0,0.9999999403953552
+Images/Train/Hu tieu/499.jpg,Images/Validate/Chao long/87.jpg,0,0.9999999403953552
+Images/Train/Hu tieu/514.jpg,Images/Test/Hu tieu/512.jpg,4,0.89797043800354
+Images/Train/Hu tieu/53.jpg,Images/Train/Hu tieu/55.jpg,10,0.9613441228866577
+Images/Train/Hu tieu/557.jpg,Images/Test/Banh canh/338.jpg,0,1.0000001192092896
+Images/Train/Hu tieu/557.jpg,Images/Test/Bun rieu/396.jpg,0,1.0000001192092896
+Images/Train/Hu tieu/597.jpg,Images/Train/Hu tieu/598.jpg,0,1.0
+Images/Train/Hu tieu/613.jpg,Images/Train/Hu tieu/614.jpg,0,0.9431338310241699
+Images/Train/Hu tieu/67.jpg,Images/Train/Hu tieu/76.jpg,10,0.9515466690063477
+Images/Train/Hu tieu/69.jpg,Images/Validate/Hu tieu/211.jpg,8,0.9752191305160522
+Images/Train/Hu tieu/751.jpg,Images/Test/Hu tieu/983.jpg,2,0.982325553894043
+Images/Train/Mi quang/106.jpg,Images/Train/Mi quang/874.jpg,0,0.9914515018463135
+Images/Train/Mi quang/108.jpg,Images/Test/Mi quang/310.jpg,4,0.907555103302002
+Images/Train/Mi quang/112.jpg,Images/Train/Mi quang/833.jpg,0,0.9592148661613464
+Images/Train/Mi quang/113.jpg,Images/Test/Mi quang/840.jpg,0,1.0
+Images/Train/Mi quang/123.jpg,Images/Train/Mi quang/865.jpg,6,0.934683084487915
+Images/Train/Mi quang/136.jpg,Images/Test/Mi quang/832.jpg,0,0.9397377967834473
+Images/Train/Mi quang/15.jpg,Images/Test/Mi quang/11.jpg,4,0.9490220546722412
+Images/Train/Mi quang/151.jpg,Images/Train/Mi quang/872.jpg,0,1.0000001192092896
+Images/Train/Mi quang/159.jpg,Images/Train/Mi quang/237.jpg,4,0.9785269498825073
+Images/Train/Mi quang/169.jpg,Images/Validate/Mi quang/858.jpg,0,1.0
+Images/Train/Mi quang/181.jpg,Images/Train/Mi quang/880.jpg,0,1.0
+Images/Train/Mi quang/183.jpg,Images/Train/Mi quang/258.jpg,4,0.9573568105697632
+Images/Train/Mi quang/191.jpg,Images/Test/Mi quang/819.jpg,0,0.953029990196228
+Images/Train/Mi quang/193.jpg,Images/Validate/Mi quang/66.jpg,6,0.9331841468811035
+Images/Train/Mi quang/213.jpg,Images/Test/Mi quang/216.jpg,10,0.9776065349578857
+Images/Train/Mi quang/26.jpg,Images/Train/Mi quang/32.jpg,0,0.9724518060684204
+Images/Train/Mi quang/34.jpg,Images/Validate/Mi quang/828.jpg,2,0.9801046848297119
+Images/Train/Mi quang/356.jpg,Images/Test/Mi quang/358.jpg,0,0.9522017240524292
+Images/Train/Mi quang/356.jpg,Images/Test/Mi quang/835.jpg,0,0.9403132796287537
+Images/Train/Mi quang/384.jpg,Images/Validate/Mi quang/830.jpg,2,0.9642413854598999
+Images/Train/Mi quang/410.jpg,Images/Validate/Mi quang/826.jpg,0,0.9999999403953552
+Images/Train/Mi quang/461.jpg,Images/Train/Mi quang/878.jpg,0,0.9480454921722412
+Images/Train/Mi quang/487.jpg,Images/Train/Mi quang/879.jpg,0,0.978997528553009
+Images/Train/Mi quang/494.jpg,Images/Train/Mi quang/861.jpg,2,0.9305711984634399
+Images/Train/Mi quang/510.jpg,Images/Test/Mi quang/870.jpg,2,0.9759950041770935
+Images/Train/Mi quang/788.jpg,Images/Train/Mi quang/852.jpg,0,0.9999998211860657
+Images/Train/Mi quang/817.jpg,Images/Validate/Mi quang/58.jpg,0,0.9880469441413879
+Images/Train/Mi quang/817.jpg,Images/Validate/Mi quang/855.jpg,0,0.9880469441413879
+Images/Train/Mi quang/829.jpg,Images/Test/Mi quang/23.jpg,0,0.9875476360321045
+Images/Train/Mi quang/839.jpg,Images/Test/Mi quang/175.jpg,6,0.885166347026825
+Images/Train/Mi quang/846.jpg,Images/Validate/Mi quang/31.jpg,0,0.9805667400360107
+Images/Train/Mi quang/853.jpg,Images/Test/Mi quang/512.jpg,0,0.9999998807907104
+Images/Train/Mi quang/864.jpg,Images/Test/Mi quang/406.jpg,2,0.9284628629684448
+Images/Train/Mi quang/869.jpg,Images/Validate/Mi quang/160.jpg,0,0.9617272615432739
+Images/Train/Mi quang/875.jpg,Images/Test/Mi quang/131.jpg,0,0.9787811040878296
+Images/Train/Mi quang/882.jpg,Images/Validate/Mi quang/63.jpg,0,0.9989871382713318
+Images/Train/Nem chua/117.jpg,Images/Train/Nem chua/119.jpg,6,0.9231404066085815
+Images/Train/Nem chua/134.jpg,Images/Test/Nem chua/80.jpg,4,0.909990131855011
+Images/Train/Nem chua/274.jpg,Images/Train/Nem chua/91.jpg,6,0.9035567045211792
+Images/Train/Nem chua/286.jpg,Images/Train/Nem chua/288.jpg,0,0.9856837391853333
+Images/Train/Nem chua/454.jpg,Images/Test/Banh cuon/535.jpg,0,1.0
+Images/Train/Nem chua/51.jpg,Images/Train/Nem chua/53.jpg,0,0.9905427098274231
+Images/Train/Nem chua/57.jpg,Images/Train/Nem chua/59.jpg,4,0.9714313745498657
+Images/Train/Pho/12.jpg,Images/Train/Pho/222.jpg,10,0.9623712301254272
+Images/Train/Pho/144.jpg,Images/Train/Pho/159.jpg,2,0.9290428161621094
+Images/Train/Pho/156.jpg,Images/Train/Pho/158.jpg,4,0.9479320049285889
+Images/Train/Pho/196.jpg,Images/Test/Pho/382.jpg,6,0.9398306608200073
+Images/Train/Pho/212.jpg,Images/Train/Pho/778.jpg,0,0.9286215901374817
+Images/Train/Pho/232.jpg,Images/Train/Pho/795.jpg,0,0.9988351464271545
+Images/Train/Pho/391.jpg,Images/Test/Pho/460.jpg,8,0.9546745419502258
+Images/Train/Pho/393.jpg,Images/Train/Pho/477.jpg,8,0.9504087567329407
+Images/Train/Pho/406.jpg,Images/Test/Bun bo Hue/884.jpg,0,0.9515220522880554
+Images/Train/Pho/427.jpg,Images/Train/Pho/429.jpg,0,0.9491338729858398
+Images/Train/Pho/617.jpg,Images/Test/Pho/618.jpg,2,0.9601615071296692
+Images/Train/Pho/671.jpg,Images/Test/Pho/796.jpg,0,0.9982892870903015
+Images/Train/Pho/72.jpg,Images/Train/Pho/794.jpg,0,0.9803725481033325
+Images/Train/Pho/737.jpg,Images/Validate/Pho/797.jpg,0,1.0
+Images/Train/Pho/793.jpg,Images/Test/Pho/41.jpg,8,0.9646245241165161
+Images/Train/Xoi xeo/192.jpg,Images/Train/Xoi xeo/194.jpg,2,0.9000587463378906
+Images/Validate/Banh bot loc/104.jpg,Images/Test/Banh bot loc/105.jpg,10,0.9536252021789551
+Images/Validate/Banh can/259.jpg,Images/Validate/Banh can/261.jpg,0,0.9836294651031494
+Images/Validate/Banh chung/31.jpg,Images/Validate/Banh chung/497.jpg,0,0.8851807117462158
+Images/Validate/Banh chung/495.jpg,Images/Test/Banh chung/64.jpg,0,0.9981382489204407
+Images/Validate/Banh cuon/289.jpg,Images/Test/Banh cuon/288.jpg,0,0.980865478515625
+Images/Validate/Banh gio/362.jpg,Images/Test/Banh duc/64.jpg,0,1.0000001192092896
+Images/Validate/Banh khot/184.jpg,Images/Test/Banh khot/834.jpg,0,1.0
+Images/Validate/Banh mi/202.jpg,Images/Test/Banh mi/170.jpg,4,0.9853528738021851
+Images/Validate/Banh mi/206.jpg,Images/Test/Banh mi/348.jpg,10,0.9545789957046509
+Images/Validate/Banh pia/7.jpg,Images/Test/Banh pia/11.jpg,0,1.0
+Images/Validate/Banh trang nuong/131.jpg,Images/Validate/Banh trang nuong/223.jpg,8,0.9631030559539795
+Images/Validate/Bun bo Hue/1516.jpg,Images/Test/Bun bo Hue/1072.jpg,0,0.9942854642868042
+Images/Validate/Bun bo Hue/187.jpg,Images/Validate/Bun bo Hue/86.jpg,8,0.9598712921142578
+Images/Validate/Bun bo Hue/237.jpg,Images/Test/Bun bo Hue/315.jpg,2,0.8944202661514282
+Images/Validate/Bun rieu/146.jpg,Images/Test/Bun rieu/46.jpg,8,0.9904125928878784
+Images/Validate/Bun thit nuong/89.jpg,Images/Test/Bun thit nuong/97.jpg,2,0.8938421010971069
+Images/Validate/Ca kho to/201.jpg,Images/Test/Ca kho to/198.jpg,0,0.9786561727523804
+Images/Validate/Ca kho to/31.jpg,Images/Validate/Ca kho to/39.jpg,0,0.9937000870704651
+Images/Validate/Canh chua/244.jpg,Images/Test/Canh chua/245.jpg,6,0.9641293287277222
+Images/Validate/Com tam/104.jpg,Images/Test/Com tam/108.jpg,6,0.9765749573707581
+Images/Validate/Goi cuon/103.jpg,Images/Test/Nem chua/353.jpg,2,0.9789237976074219
+Images/Validate/Hu tieu/249.jpg,Images/Test/Banh canh/608.jpg,0,1.0
+Images/Validate/Hu tieu/978.jpg,Images/Test/Hu tieu/231.jpg,0,1.0
+Images/Validate/Mi quang/58.jpg,Images/Validate/Mi quang/855.jpg,0,0.9999998807907104
+Images/Validate/Xoi xeo/121.jpg,Images/Test/Xoi xeo/122.jpg,4,0.924224853515625
+Images/Test/Banh beo/5.jpg,Images/Test/Banh beo/92.jpg,0,0.9043406248092651
+Images/Test/Banh beo/83.jpg,Images/Test/Banh bot loc/311.jpg,0,0.9869449138641357
+Images/Test/Banh can/226.jpg,Images/Test/Banh can/227.jpg,0,0.8378636837005615
+Images/Test/Banh canh/338.jpg,Images/Test/Bun rieu/396.jpg,0,1.0000001192092896
+Images/Test/Banh chung/257.jpg,Images/Test/Banh tet/421.jpg,0,0.9999999403953552
+Images/Test/Banh chung/333.jpg,Images/Test/Banh tet/445.jpg,0,1.0
+Images/Test/Banh duc/227.jpg,Images/Test/Banh gio/68.jpg,6,0.9088748097419739
+Images/Test/Banh xeo/320.jpg,Images/Test/Banh xeo/478.jpg,4,0.9795200824737549
+Images/Test/Bun bo Hue/471.jpg,Images/Test/Bun rieu/275.jpg,0,0.9999999403953552
+Images/Test/Bun bo Hue/492.jpg,Images/Test/Bun bo Hue/90.jpg,4,0.9481773376464844
+Images/Test/Cao lau/103.jpg,Images/Test/Cao lau/615.jpg,0,0.9410388469696045
+Images/Test/Cao lau/27.jpg,Images/Test/Cao lau/35.jpg,8,0.9580551385879517
+Images/Test/Chao long/158.jpg,Images/Test/Chao long/339.jpg,4,0.9687120914459229
+Images/Test/Chao long/191.jpg,Images/Test/Chao long/326.jpg,6,0.9423201680183411
+Images/Test/Chao long/212.jpg,Images/Test/Chao long/36.jpg,4,0.9663678407669067
+Images/Test/Chao long/311.jpg,Images/Test/Chao long/491.jpg,6,0.9613299369812012
+Images/Test/Chao long/91.jpg,Images/Test/Chao long/97.jpg,6,0.9255458116531372
+Images/Test/Goi cuon/195.jpg,Images/Test/Goi cuon/360.jpg,6,0.8988158702850342
+Images/Test/Goi cuon/770.jpg,Images/Test/Goi cuon/839.jpg,0,0.9955289363861084
+Images/Test/Hu tieu/123.jpg,Images/Test/Hu tieu/200.jpg,8,0.9782449007034302
+Images/Test/Hu tieu/485.jpg,Images/Test/Hu tieu/95.jpg,6,0.9855620861053467
+Images/Test/Mi quang/158.jpg,Images/Test/Mi quang/822.jpg,0,0.9959812760353088
+Images/Test/Mi quang/322.jpg,Images/Test/Mi quang/827.jpg,4,0.9753976464271545
+Images/Test/Mi quang/33.jpg,Images/Test/Mi quang/813.jpg,6,0.8574128746986389
+Images/Test/Mi quang/358.jpg,Images/Test/Mi quang/835.jpg,0,0.9683205485343933

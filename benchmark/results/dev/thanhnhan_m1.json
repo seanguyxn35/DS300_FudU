@@ -1,0 +1,29 @@
+{
+ "file": "thanhnhan_m1.py",
+ "status": "OK",
+ "name": "M1 kNN trên embedding ảnh",
+ "author": "Thành Nhân",
+ "fit_s": 0.029001600109040737,
+ "ms_per_query": 2.2458087916455263,
+ "score": 0.4902689174689662,
+ "ci95": [
+  0.42062590750048057,
+  0.5550374885577468
+ ],
+ "n_queries": 182,
+ "precision": 0.2901098901098901,
+ "recall": 0.6068471211328355,
+ "hit": 0.8571428571428571,
+ "coverage": 0.9666666666666667,
+ "violation_rate": 0.0,
+ "short_lists": 0,
+ "invalid_labels": 0,
+ "excluded_returned": 0,
+ "ndcg_warm": 0.48257346444307275,
+ "n_warm": 25,
+ "ndcg_cold": 0.45714303187537386,
+ "n_cold": 9,
+ "ndcg_scenario": 0.5310902560884522,
+ "n_scenario": 148,
+ "wall_s": 1.7705625002272427
+}

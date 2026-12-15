@@ -1,0 +1,15 @@
+{
+  "data": "D:\\STUDY\\Chi\u00ean ng\u00e0nh\\DS 3 x\u1ecb\\DA\\data-ag\\kaggle_upload",
+  "model": "efficientnet_b0",
+  "epochs": 30,
+  "batch": 32,
+  "workers": 4,
+  "img": 224,
+  "lr": 0.0005,
+  "wd": 0.05,
+  "label_smoothing": 0.1,
+  "seed": 42,
+  "limit": 0,
+  "out": null,
+  "resume": false
+}

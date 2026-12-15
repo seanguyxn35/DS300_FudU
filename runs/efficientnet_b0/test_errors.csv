@@ -1,0 +1,471 @@
+path,label,pred,conf
+Test/Banh tet/445.jpg,Banh tet,Banh chung,0.9826
+Test/Banh chung/427.jpg,Banh chung,Banh tet,0.9612
+Test/Banh gio/60.jpg,Banh gio,Banh duc,0.9599
+Test/Banh gio/43.jpg,Banh gio,Banh duc,0.9586
+Test/Banh duc/227.jpg,Banh duc,Banh gio,0.9535
+Test/Bun bo Hue/919.jpg,Bun bo Hue,Pho,0.948
+Test/Banh tet/652.jpg,Banh tet,Banh chung,0.9444
+Test/Banh xeo/842.jpg,Banh xeo,Banh trang nuong,0.9406
+Test/Banh tet/138.jpg,Banh tet,Banh chung,0.9394
+Test/Nem chua/197.jpg,Nem chua,Bun thit nuong,0.9388
+Test/Banh gio/366.jpg,Banh gio,Nem chua,0.9371
+Test/Banh bot loc/421.jpg,Banh bot loc,Banh pia,0.937
+Test/Bun bo Hue/557.jpg,Bun bo Hue,Pho,0.9364
+Test/Bun bo Hue/506.jpg,Bun bo Hue,Pho,0.9349
+Test/Banh tet/463.jpg,Banh tet,Banh chung,0.9346
+Test/Banh duc/286.jpg,Banh duc,Nem chua,0.9254
+Test/Banh khot/123.jpg,Banh khot,Banh tet,0.9236
+Test/Banh tet/287.jpg,Banh tet,Banh chung,0.9232
+Test/Goi cuon/852.jpg,Goi cuon,Nem chua,0.9231
+Test/Banh cuon/570.jpg,Banh cuon,Banh duc,0.9174
+Test/Banh bot loc/683.jpg,Banh bot loc,Banh beo,0.9147
+Test/Banh bot loc/540.jpg,Banh bot loc,Banh duc,0.912
+Test/Bun rieu/1127.jpg,Bun rieu,Bun bo Hue,0.9112
+Test/Banh mi/1014.jpg,Banh mi,Banh chung,0.9103
+Test/Mi quang/278.jpg,Mi quang,Cao lau,0.909
+Test/Nem chua/353.jpg,Nem chua,Goi cuon,0.9073
+Test/Banh bot loc/344.jpg,Banh bot loc,Banh beo,0.9058
+Test/Banh canh/378.jpg,Banh canh,Ca kho to,0.9045
+Test/Banh bot loc/253.jpg,Banh bot loc,Banh beo,0.901
+Test/Banh khot/526.jpg,Banh khot,Banh xeo,0.9004
+Test/Mi quang/710.jpg,Mi quang,Bun thit nuong,0.899
+Test/Banh canh/608.jpg,Banh canh,Hu tieu,0.8967
+Test/Bun thit nuong/512.jpg,Bun thit nuong,Banh duc,0.8946
+Test/Banh cuon/497.jpg,Banh cuon,Goi cuon,0.8933
+Test/Banh xeo/965.jpg,Banh xeo,Banh trang nuong,0.8921
+Test/Nem chua/185.jpg,Nem chua,Banh chung,0.89
+Test/Bun mam/542.jpg,Bun mam,Bun bo Hue,0.888
+Test/Banh cuon/832.jpg,Banh cuon,Goi cuon,0.8879
+Test/Bun bo Hue/1293.jpg,Bun bo Hue,Pho,0.8874
+Test/Banh bot loc/490.jpg,Banh bot loc,Nem chua,0.8864
+Test/Goi cuon/275.jpg,Goi cuon,Nem chua,0.8838
+Test/Banh bot loc/311.jpg,Banh bot loc,Banh beo,0.8795
+Test/Goi cuon/255.jpg,Goi cuon,Nem chua,0.8794
+Test/Bun mam/175.jpg,Bun mam,Canh chua,0.8782
+Test/Mi quang/633.jpg,Mi quang,Cao lau,0.876
+Test/Canh chua/124.jpg,Canh chua,Ca kho to,0.873
+Test/Canh chua/781.jpg,Canh chua,Bun mam,0.873
+Test/Bun rieu/140.jpg,Bun rieu,Banh canh,0.8717
+Test/Banh bot loc/645.jpg,Banh bot loc,Hu tieu,0.8695
+Test/Banh tet/623.jpg,Banh tet,Nem chua,0.868
+Test/Hu tieu/15.jpg,Hu tieu,Banh canh,0.8656
+Test/Banh can/584.jpg,Banh can,Com tam,0.8641
+Test/Banh can/435.jpg,Banh can,Banh xeo,0.8625
+Test/Hu tieu/982.jpg,Hu tieu,Pho,0.8619
+Test/Banh duc/613.jpg,Banh duc,Banh beo,0.8617
+Test/Banh tet/421.jpg,Banh tet,Banh chung,0.859
+Test/Banh can/330.jpg,Banh can,Banh khot,0.8585
+Test/Bun rieu/382.jpg,Bun rieu,Hu tieu,0.8578
+Test/Com tam/256.jpg,Com tam,Bun thit nuong,0.8557
+Test/Bun thit nuong/615.jpg,Bun thit nuong,Bun bo Hue,0.8544
+Test/Banh gio/372.jpg,Banh gio,Ca kho to,0.8524
+Test/Goi cuon/822.jpg,Goi cuon,Nem chua,0.8523
+Test/Bun rieu/248.jpg,Bun rieu,Banh canh,0.8522
+Test/Banh chung/322.jpg,Banh chung,Banh tet,0.8491
+Test/Banh bot loc/414.jpg,Banh bot loc,Nem chua,0.849
+Test/Bun rieu/254.jpg,Bun rieu,Bun bo Hue,0.8461
+Test/Banh can/30.jpg,Banh can,Banh cuon,0.8431
+Test/Ca kho to/514.jpg,Ca kho to,Banh chung,0.8415
+Test/Banh can/497.jpg,Banh can,Xoi xeo,0.8409
+Test/Banh chung/240.jpg,Banh chung,Banh tet,0.8404
+Test/Bun mam/89.jpg,Bun mam,Banh canh,0.8384
+Test/Banh tet/664.jpg,Banh tet,Banh chung,0.8378
+Test/Bun bo Hue/1069.jpg,Bun bo Hue,Canh chua,0.8369
+Test/Banh bot loc/410.jpg,Banh bot loc,Banh beo,0.8338
+Test/Banh can/456.jpg,Banh can,Banh khot,0.8308
+Test/Banh chung/426.jpg,Banh chung,Nem chua,0.83
+Test/Hu tieu/950.jpg,Hu tieu,Banh canh,0.8287
+Test/Hu tieu/268.jpg,Hu tieu,Bun mam,0.8284
+Test/Banh duc/615.jpg,Banh duc,Bun thit nuong,0.8276
+Test/Pho/311.jpg,Pho,Bun bo Hue,0.8261
+Test/Banh khot/586.jpg,Banh khot,Banh xeo,0.8235
+Test/Banh tet/78.jpg,Banh tet,Banh chung,0.8233
+Test/Hu tieu/217.jpg,Hu tieu,Pho,0.8225
+Test/Banh can/575.jpg,Banh can,Banh canh,0.8222
+Test/Pho/10.jpg,Pho,Hu tieu,0.818
+Test/Bun bo Hue/890.jpg,Bun bo Hue,Pho,0.8139
+Test/Banh xeo/195.jpg,Banh xeo,Banh trang nuong,0.8138
+Test/Mi quang/523.jpg,Mi quang,Cao lau,0.8103
+Test/Bun rieu/412.jpg,Bun rieu,Bun bo Hue,0.8102
+Test/Banh trang nuong/719.jpg,Banh trang nuong,Banh beo,0.805
+Test/Banh cuon/272.jpg,Banh cuon,Banh bot loc,0.8045
+Test/Banh tet/679.jpg,Banh tet,Banh chung,0.8043
+Test/Hu tieu/916.jpg,Hu tieu,Pho,0.8023
+Test/Bun rieu/1113.jpg,Bun rieu,Bun bo Hue,0.7977
+Test/Hu tieu/94.jpg,Hu tieu,Bun rieu,0.7947
+Test/Banh khot/94.jpg,Banh khot,Banh can,0.7925
+Test/Banh trang nuong/539.jpg,Banh trang nuong,Banh pia,0.7913
+Test/Banh beo/567.jpg,Banh beo,Banh bot loc,0.7895
+Test/Bun rieu/110.jpg,Bun rieu,Bun bo Hue,0.7892
+Test/Bun bo Hue/595.jpg,Bun bo Hue,Pho,0.7872
+Test/Banh duc/239.jpg,Banh duc,Banh gio,0.7867
+Test/Hu tieu/980.jpg,Hu tieu,Banh canh,0.7866
+Test/Banh bot loc/383.jpg,Banh bot loc,Bun thit nuong,0.7769
+Test/Pho/504.jpg,Pho,Bun bo Hue,0.7763
+Test/Bun bo Hue/549.jpg,Bun bo Hue,Mi quang,0.7761
+Test/Banh beo/323.jpg,Banh beo,Banh duc,0.7757
+Test/Mi quang/665.jpg,Mi quang,Bun mam,0.7753
+Test/Bun bo Hue/785.jpg,Bun bo Hue,Pho,0.7741
+Test/Banh duc/115.jpg,Banh duc,Banh canh,0.7648
+Test/Chao long/719.jpg,Chao long,Banh canh,0.7587
+Test/Bun bo Hue/419.jpg,Bun bo Hue,Pho,0.7569
+Test/Banh cuon/1057.jpg,Banh cuon,Banh duc,0.7537
+Test/Banh cuon/195.jpg,Banh cuon,Banh gio,0.7513
+Test/Bun rieu/275.jpg,Bun rieu,Bun bo Hue,0.7481
+Test/Banh cuon/978.jpg,Banh cuon,Banh duc,0.7458
+Test/Ca kho to/618.jpg,Ca kho to,Banh xeo,0.7439
+Test/Pho/467.jpg,Pho,Bun bo Hue,0.742
+Test/Banh trang nuong/541.jpg,Banh trang nuong,Nem chua,0.7376
+Test/Pho/762.jpg,Pho,Bun bo Hue,0.7375
+Test/Banh duc/349.jpg,Banh duc,Banh beo,0.7372
+Test/Banh bot loc/583.jpg,Banh bot loc,Banh beo,0.7338
+Test/Bun mam/218.jpg,Bun mam,Canh chua,0.7337
+Test/Bun rieu/673.jpg,Bun rieu,Bun bo Hue,0.7315
+Test/Nem chua/356.jpg,Nem chua,Goi cuon,0.7314
+Test/Banh cuon/162.jpg,Banh cuon,Bun bo Hue,0.7305
+Test/Banh canh/543.jpg,Banh canh,Bun bo Hue,0.7287
+Test/Bun dau mam tom/680.jpg,Bun dau mam tom,Banh duc,0.7241
+Test/Banh bot loc/531.jpg,Banh bot loc,Banh cuon,0.7221
+Test/Banh tet/362.jpg,Banh tet,Nem chua,0.7219
+Test/Banh chung/67.jpg,Banh chung,Banh tet,0.7181
+Test/Banh can/242.jpg,Banh can,Banh khot,0.7176
+Test/Bun rieu/320.jpg,Bun rieu,Hu tieu,0.7134
+Test/Bun bo Hue/255.jpg,Bun bo Hue,Bun thit nuong,0.7123
+Test/Hu tieu/30.jpg,Hu tieu,Banh canh,0.7104
+Test/Canh chua/397.jpg,Canh chua,Banh canh,0.7089
+Test/Banh mi/988.jpg,Banh mi,Banh duc,0.7086
+Test/Mi quang/591.jpg,Mi quang,Banh canh,0.7066
+Test/Bun bo Hue/491.jpg,Bun bo Hue,Pho,0.7054
+Test/Bun thit nuong/340.jpg,Bun thit nuong,Com tam,0.6964
+Test/Bun bo Hue/972.jpg,Bun bo Hue,Bun mam,0.6922
+Test/Nem chua/146.jpg,Nem chua,Banh duc,0.6915
+Test/Pho/648.jpg,Pho,Banh canh,0.6909
+Test/Banh cuon/694.jpg,Banh cuon,Banh gio,0.6906
+Test/Banh trang nuong/523.jpg,Banh trang nuong,Banh mi,0.6857
+Test/Banh duc/258.jpg,Banh duc,Banh cuon,0.6854
+Test/Bun mam/402.jpg,Bun mam,Bun thit nuong,0.683
+Test/Banh canh/466.jpg,Banh canh,Hu tieu,0.681
+Test/Com tam/829.jpg,Com tam,Bun thit nuong,0.6778
+Test/Banh canh/841.jpg,Banh canh,Bun rieu,0.6757
+Test/Banh duc/265.jpg,Banh duc,Com tam,0.6747
+Test/Cao lau/506.jpg,Cao lau,Mi quang,0.6715
+Test/Chao long/939.jpg,Chao long,Banh canh,0.6657
+Test/Com tam/440.jpg,Com tam,Banh trang nuong,0.6654
+Test/Bun bo Hue/1267.jpg,Bun bo Hue,Banh canh,0.6647
+Test/Banh cuon/11.jpg,Banh cuon,Ca kho to,0.6646
+Test/Bun bo Hue/720.jpg,Bun bo Hue,Bun rieu,0.6643
+Test/Banh duc/179.jpg,Banh duc,Banh trang nuong,0.6639
+Test/Banh cuon/515.jpg,Banh cuon,Banh gio,0.6604
+Test/Hu tieu/652.jpg,Hu tieu,Banh canh,0.6576
+Test/Bun bo Hue/497.jpg,Bun bo Hue,Ca kho to,0.657
+Test/Bun bo Hue/749.jpg,Bun bo Hue,Canh chua,0.6541
+Test/Banh beo/588.jpg,Banh beo,Banh trang nuong,0.6517
+Test/Banh khot/381.jpg,Banh khot,Banh can,0.6514
+Test/Bun rieu/244.jpg,Bun rieu,Bun bo Hue,0.6472
+Test/Banh xeo/687.jpg,Banh xeo,Banh mi,0.6446
+Test/Nem chua/235.jpg,Nem chua,Goi cuon,0.6433
+Test/Bun mam/203.jpg,Bun mam,Bun bo Hue,0.643
+Test/Chao long/456.jpg,Chao long,Bun bo Hue,0.6378
+Test/Banh bot loc/654.jpg,Banh bot loc,Bun thit nuong,0.6377
+Test/Banh tet/375.jpg,Banh tet,Banh gio,0.6343
+Test/Bun bo Hue/1427.jpg,Bun bo Hue,Banh canh,0.6339
+Test/Bun bo Hue/1132.jpg,Bun bo Hue,Bun rieu,0.6326
+Test/Bun bo Hue/725.jpg,Bun bo Hue,Banh duc,0.6286
+Test/Hu tieu/188.jpg,Hu tieu,Banh canh,0.628
+Test/Bun bo Hue/1138.jpg,Bun bo Hue,Banh canh,0.6273
+Test/Banh bot loc/502.jpg,Banh bot loc,Banh trang nuong,0.6209
+Test/Banh canh/469.jpg,Banh canh,Bun bo Hue,0.6204
+Test/Banh canh/792.jpg,Banh canh,Hu tieu,0.62
+Test/Banh gio/245.jpg,Banh gio,Xoi xeo,0.617
+Test/Bun bo Hue/129.jpg,Bun bo Hue,Pho,0.6107
+Test/Banh canh/601.jpg,Banh canh,Hu tieu,0.6101
+Test/Ca kho to/457.jpg,Ca kho to,Canh chua,0.6091
+Test/Banh khot/661.jpg,Banh khot,Banh can,0.6051
+Test/Banh trang nuong/596.jpg,Banh trang nuong,Banh pia,0.6023
+Test/Canh chua/617.jpg,Canh chua,Bun bo Hue,0.6023
+Test/Bun rieu/917.jpg,Bun rieu,Pho,0.5969
+Test/Hu tieu/324.jpg,Hu tieu,Pho,0.5949
+Test/Banh bot loc/153.jpg,Banh bot loc,Banh beo,0.5921
+Test/Banh gio/215.jpg,Banh gio,Banh duc,0.5909
+Test/Banh xeo/1088.jpg,Banh xeo,Banh mi,0.5908
+Test/Banh chung/307.jpg,Banh chung,Banh tet,0.59
+Test/Banh xeo/1087.jpg,Banh xeo,Com tam,0.5874
+Test/Bun bo Hue/1248.jpg,Bun bo Hue,Pho,0.5848
+Test/Banh duc/662.jpg,Banh duc,Bun bo Hue,0.5841
+Test/Nem chua/101.jpg,Nem chua,Banh pia,0.5836
+Test/Banh canh/727.jpg,Banh canh,Bun mam,0.583
+Test/Banh duc/393.jpg,Banh duc,Banh cuon,0.5822
+Test/Banh beo/521.jpg,Banh beo,Banh duc,0.5816
+Test/Pho/136.jpg,Pho,Hu tieu,0.581
+Test/Banh duc/236.jpg,Banh duc,Banh cuon,0.5773
+Test/Bun mam/294.jpg,Bun mam,Bun rieu,0.5763
+Test/Bun bo Hue/319.jpg,Bun bo Hue,Canh chua,0.5755
+Test/Banh mi/1199.jpg,Banh mi,Banh pia,0.5749
+Test/Banh canh/781.jpg,Banh canh,Hu tieu,0.5746
+Test/Bun rieu/1128.jpg,Bun rieu,Bun bo Hue,0.5729
+Test/Banh duc/416.jpg,Banh duc,Banh trang nuong,0.5699
+Test/Banh duc/529.jpg,Banh duc,Banh gio,0.5668
+Test/Canh chua/44.jpg,Canh chua,Bun mam,0.5667
+Test/Banh beo/118.jpg,Banh beo,Banh bot loc,0.5631
+Test/Banh can/549.jpg,Banh can,Banh xeo,0.5594
+Test/Banh canh/920.jpg,Banh canh,Hu tieu,0.5561
+Test/Hu tieu/698.jpg,Hu tieu,Bun rieu,0.5551
+Test/Bun thit nuong/735.jpg,Bun thit nuong,Nem chua,0.551
+Test/Bun rieu/660.jpg,Bun rieu,Bun bo Hue,0.5509
+Test/Banh xeo/699.jpg,Banh xeo,Banh trang nuong,0.5493
+Test/Hu tieu/124.jpg,Hu tieu,Chao long,0.5466
+Test/Banh bot loc/386.jpg,Banh bot loc,Banh cuon,0.5462
+Test/Banh canh/713.jpg,Banh canh,Hu tieu,0.5387
+Test/Banh duc/65.jpg,Banh duc,Banh beo,0.5357
+Test/Banh chung/357.jpg,Banh chung,Banh tet,0.5356
+Test/Bun bo Hue/1318.jpg,Bun bo Hue,Cao lau,0.5321
+Test/Bun bo Hue/1275.jpg,Bun bo Hue,Pho,0.532
+Test/Canh chua/347.jpg,Canh chua,Banh canh,0.5318
+Test/Bun thit nuong/740.jpg,Bun thit nuong,Pho,0.5282
+Test/Cao lau/70.jpg,Cao lau,Banh khot,0.5282
+Test/Canh chua/396.jpg,Canh chua,Ca kho to,0.528
+Test/Com tam/238.jpg,Com tam,Xoi xeo,0.5264
+Test/Banh canh/799.jpg,Banh canh,Hu tieu,0.5257
+Test/Chao long/638.jpg,Chao long,Hu tieu,0.5245
+Test/Bun bo Hue/464.jpg,Bun bo Hue,Pho,0.5229
+Test/Banh duc/44.jpg,Banh duc,Nem chua,0.522
+Test/Hu tieu/469.jpg,Hu tieu,Mi quang,0.5191
+Test/Banh khot/830.jpg,Banh khot,Banh can,0.5177
+Test/Bun bo Hue/1013.jpg,Bun bo Hue,Banh canh,0.5162
+Test/Bun bo Hue/263.jpg,Bun bo Hue,Bun rieu,0.516
+Test/Banh beo/399.jpg,Banh beo,Banh bot loc,0.5129
+Test/Banh mi/904.jpg,Banh mi,Canh chua,0.5094
+Test/Hu tieu/870.jpg,Hu tieu,Bun bo Hue,0.5091
+Test/Banh trang nuong/239.jpg,Banh trang nuong,Banh xeo,0.505
+Test/Bun mam/534.jpg,Bun mam,Hu tieu,0.5025
+Test/Hu tieu/137.jpg,Hu tieu,Pho,0.5018
+Test/Bun bo Hue/1512.jpg,Bun bo Hue,Chao long,0.5014
+Test/Banh bot loc/586.jpg,Banh bot loc,Banh canh,0.5012
+Test/Banh canh/306.jpg,Banh canh,Hu tieu,0.4976
+Test/Banh beo/239.jpg,Banh beo,Banh duc,0.4959
+Test/Banh canh/329.jpg,Banh canh,Hu tieu,0.4957
+Test/Banh mi/1006.jpg,Banh mi,Banh khot,0.4952
+Test/Bun thit nuong/686.jpg,Bun thit nuong,Cao lau,0.4951
+Test/Banh duc/315.jpg,Banh duc,Banh gio,0.4947
+Test/Banh canh/202.jpg,Banh canh,Hu tieu,0.4934
+Test/Pho/216.jpg,Pho,Bun bo Hue,0.493
+Test/Bun rieu/780.jpg,Bun rieu,Canh chua,0.4917
+Test/Banh canh/873.jpg,Banh canh,Hu tieu,0.4913
+Test/Mi quang/790.jpg,Mi quang,Cao lau,0.4906
+Test/Banh tet/574.jpg,Banh tet,Goi cuon,0.4897
+Test/Bun mam/274.jpg,Bun mam,Bun rieu,0.4888
+Test/Bun mam/186.jpg,Bun mam,Bun rieu,0.4881
+Test/Banh canh/798.jpg,Banh canh,Hu tieu,0.4832
+Test/Banh xeo/834.jpg,Banh xeo,Bun bo Hue,0.4813
+Test/Bun bo Hue/249.jpg,Bun bo Hue,Chao long,0.4789
+Test/Banh tet/87.jpg,Banh tet,Xoi xeo,0.4777
+Test/Bun mam/766.jpg,Bun mam,Bun bo Hue,0.4757
+Test/Chao long/243.jpg,Chao long,Banh duc,0.4742
+Test/Xoi xeo/28.jpg,Xoi xeo,Banh duc,0.4723
+Test/Banh canh/545.jpg,Banh canh,Pho,0.4714
+Test/Banh mi/26.jpg,Banh mi,Bun dau mam tom,0.4705
+Test/Banh cuon/634.jpg,Banh cuon,Banh bot loc,0.4667
+Test/Canh chua/350.jpg,Canh chua,Bun rieu,0.4663
+Test/Hu tieu/473.jpg,Hu tieu,Bun mam,0.4656
+Test/Pho/696.jpg,Pho,Banh canh,0.4644
+Test/Bun mam/441.jpg,Bun mam,Canh chua,0.4623
+Test/Cao lau/614.jpg,Cao lau,Mi quang,0.4613
+Test/Banh xeo/564.jpg,Banh xeo,Banh tet,0.4607
+Test/Banh canh/708.jpg,Banh canh,Bun mam,0.4566
+Test/Bun bo Hue/925.jpg,Bun bo Hue,Banh canh,0.4549
+Test/Bun bo Hue/601.jpg,Bun bo Hue,Bun mam,0.4537
+Test/Bun bo Hue/158.jpg,Bun bo Hue,Bun rieu,0.4524
+Test/Banh mi/1045.jpg,Banh mi,Cao lau,0.4521
+Test/Ca kho to/398.jpg,Ca kho to,Banh bot loc,0.4481
+Test/Banh cuon/632.jpg,Banh cuon,Nem chua,0.4461
+Test/Pho/471.jpg,Pho,Bun bo Hue,0.4443
+Test/Banh bot loc/703.jpg,Banh bot loc,Banh duc,0.4438
+Test/Bun rieu/478.jpg,Bun rieu,Bun bo Hue,0.4409
+Test/Banh cuon/843.jpg,Banh cuon,Banh duc,0.4373
+Test/Bun rieu/730.jpg,Bun rieu,Banh canh,0.4365
+Test/Banh canh/182.jpg,Banh canh,Canh chua,0.4349
+Test/Bun bo Hue/1309.jpg,Bun bo Hue,Banh canh,0.4305
+Test/Banh xeo/1072.jpg,Banh xeo,Banh khot,0.429
+Test/Banh khot/675.jpg,Banh khot,Banh gio,0.427
+Test/Banh gio/610.jpg,Banh gio,Xoi xeo,0.4214
+Test/Banh pia/301.jpg,Banh pia,Goi cuon,0.4209
+Test/Chao long/533.jpg,Chao long,Banh khot,0.4189
+Test/Banh xeo/813.jpg,Banh xeo,Banh canh,0.4179
+Test/Chao long/446.jpg,Chao long,Banh canh,0.4157
+Test/Pho/482.jpg,Pho,Bun bo Hue,0.4114
+Test/Cao lau/179.jpg,Cao lau,Bun thit nuong,0.4095
+Test/Banh chung/65.jpg,Banh chung,Banh tet,0.4084
+Test/Banh canh/731.jpg,Banh canh,Hu tieu,0.4082
+Test/Banh mi/714.jpg,Banh mi,Com tam,0.4074
+Test/Bun thit nuong/553.jpg,Bun thit nuong,Mi quang,0.4071
+Test/Hu tieu/568.jpg,Hu tieu,Banh cuon,0.4068
+Test/Banh xeo/808.jpg,Banh xeo,Bun bo Hue,0.4057
+Test/Banh gio/556.jpg,Banh gio,Banh duc,0.4047
+Test/Banh canh/814.jpg,Banh canh,Mi quang,0.4038
+Test/Banh cuon/481.jpg,Banh cuon,Banh duc,0.4034
+Test/Hu tieu/347.jpg,Hu tieu,Pho,0.4027
+Test/Banh canh/768.jpg,Banh canh,Bun bo Hue,0.4007
+Test/Banh canh/726.jpg,Banh canh,Pho,0.3992
+Test/Banh xeo/812.jpg,Banh xeo,Banh can,0.399
+Test/Hu tieu/471.jpg,Hu tieu,Com tam,0.3977
+Test/Bun bo Hue/696.jpg,Bun bo Hue,Banh canh,0.3972
+Test/Canh chua/648.jpg,Canh chua,Bun rieu,0.3956
+Test/Banh tet/266.jpg,Banh tet,Banh chung,0.3945
+Test/Com tam/89.jpg,Com tam,Mi quang,0.394
+Test/Banh bot loc/397.jpg,Banh bot loc,Bun dau mam tom,0.3916
+Test/Banh bot loc/477.jpg,Banh bot loc,Ca kho to,0.3915
+Test/Bun mam/30.jpg,Bun mam,Hu tieu,0.3913
+Test/Com tam/726.jpg,Com tam,Bun thit nuong,0.3833
+Test/Banh canh/927.jpg,Banh canh,Bun bo Hue,0.3831
+Test/Banh beo/392.jpg,Banh beo,Banh cuon,0.3826
+Test/Bun thit nuong/423.jpg,Bun thit nuong,Cao lau,0.3823
+Test/Bun mam/771.jpg,Bun mam,Bun bo Hue,0.3823
+Test/Bun rieu/510.jpg,Bun rieu,Pho,0.3812
+Test/Pho/599.jpg,Pho,Hu tieu,0.381
+Test/Banh tet/367.jpg,Banh tet,Banh gio,0.3808
+Test/Banh canh/54.jpg,Banh canh,Bun bo Hue,0.3793
+Test/Banh canh/374.jpg,Banh canh,Hu tieu,0.3759
+Test/Banh beo/576.jpg,Banh beo,Banh gio,0.3748
+Test/Banh can/558.jpg,Banh can,Banh khot,0.3745
+Test/Banh gio/257.jpg,Banh gio,Banh duc,0.374
+Test/Banh cuon/964.jpg,Banh cuon,Banh canh,0.3715
+Test/Goi cuon/629.jpg,Goi cuon,Banh xeo,0.3679
+Test/Bun rieu/789.jpg,Bun rieu,Banh duc,0.3672
+Test/Banh canh/612.jpg,Banh canh,Banh duc,0.3622
+Test/Pho/576.jpg,Pho,Canh chua,0.3615
+Test/Bun bo Hue/523.jpg,Bun bo Hue,Cao lau,0.3594
+Test/Pho/724.jpg,Pho,Bun mam,0.3586
+Test/Banh xeo/999.jpg,Banh xeo,Xoi xeo,0.3581
+Test/Hu tieu/5.jpg,Hu tieu,Bun bo Hue,0.3577
+Test/Pho/756.jpg,Pho,Banh chung,0.3577
+Test/Nem chua/225.jpg,Nem chua,Banh duc,0.3537
+Test/Hu tieu/964.jpg,Hu tieu,Pho,0.3527
+Test/Banh chung/360.jpg,Banh chung,Banh trang nuong,0.3513
+Test/Nem chua/236.jpg,Nem chua,Banh tet,0.349
+Test/Bun bo Hue/1020.jpg,Bun bo Hue,Banh canh,0.3489
+Test/Banh canh/51.jpg,Banh canh,Hu tieu,0.346
+Test/Banh cuon/762.jpg,Banh cuon,Banh pia,0.3453
+Test/Banh beo/526.jpg,Banh beo,Com tam,0.3452
+Test/Banh beo/172.jpg,Banh beo,Banh duc,0.3443
+Test/Banh canh/270.jpg,Banh canh,Bun mam,0.3438
+Test/Banh xeo/606.jpg,Banh xeo,Banh trang nuong,0.3437
+Test/Banh cuon/211.jpg,Banh cuon,Banh gio,0.3431
+Test/Banh khot/829.jpg,Banh khot,Banh canh,0.3425
+Test/Banh can/712.jpg,Banh can,Banh khot,0.342
+Test/Banh cuon/290.jpg,Banh cuon,Banh khot,0.3416
+Test/Goi cuon/767.jpg,Goi cuon,Banh cuon,0.3413
+Test/Pho/739.jpg,Pho,Banh canh,0.3408
+Test/Bun rieu/540.jpg,Bun rieu,Bun bo Hue,0.3401
+Test/Hu tieu/72.jpg,Hu tieu,Mi quang,0.3391
+Test/Bun bo Hue/1243.jpg,Bun bo Hue,Mi quang,0.3388
+Test/Banh bot loc/206.jpg,Banh bot loc,Nem chua,0.3386
+Test/Hu tieu/860.jpg,Hu tieu,Bun bo Hue,0.3375
+Test/Goi cuon/817.jpg,Goi cuon,Nem chua,0.3374
+Test/Xoi xeo/16.jpg,Xoi xeo,Goi cuon,0.3357
+Test/Cao lau/107.jpg,Cao lau,Bun thit nuong,0.335
+Test/Bun bo Hue/1501.jpg,Bun bo Hue,Banh canh,0.3333
+Test/Pho/120.jpg,Pho,Banh canh,0.3309
+Test/Banh canh/599.jpg,Banh canh,Bun bo Hue,0.3307
+Test/Bun mam/84.jpg,Bun mam,Chao long,0.3295
+Test/Banh canh/740.jpg,Banh canh,Ca kho to,0.3292
+Test/Banh canh/816.jpg,Banh canh,Pho,0.329
+Test/Canh chua/676.jpg,Canh chua,Goi cuon,0.3263
+Test/Banh trang nuong/349.jpg,Banh trang nuong,Banh xeo,0.325
+Test/Bun bo Hue/1298.jpg,Bun bo Hue,Pho,0.3245
+Test/Banh bot loc/280.jpg,Banh bot loc,Nem chua,0.3232
+Test/Banh bot loc/42.jpg,Banh bot loc,Banh canh,0.3212
+Test/Bun bo Hue/1148.jpg,Bun bo Hue,Bun rieu,0.3177
+Test/Banh xeo/188.jpg,Banh xeo,Banh beo,0.3161
+Test/Bun rieu/585.jpg,Bun rieu,Banh canh,0.3148
+Test/Hu tieu/86.jpg,Hu tieu,Banh canh,0.3132
+Test/Mi quang/245.jpg,Mi quang,Banh canh,0.312
+Test/Banh canh/917.jpg,Banh canh,Hu tieu,0.3103
+Test/Hu tieu/619.jpg,Hu tieu,Banh canh,0.3085
+Test/Banh chung/312.jpg,Banh chung,Banh tet,0.3085
+Test/Bun thit nuong/321.jpg,Bun thit nuong,Com tam,0.3061
+Test/Banh beo/317.jpg,Banh beo,Banh duc,0.3058
+Test/Bun bo Hue/1326.jpg,Bun bo Hue,Pho,0.3049
+Test/Banh canh/946.jpg,Banh canh,Hu tieu,0.3047
+Test/Chao long/935.jpg,Chao long,Banh chung,0.3046
+Test/Banh duc/355.jpg,Banh duc,Banh bot loc,0.3036
+Test/Banh pia/340.jpg,Banh pia,Banh xeo,0.3016
+Test/Banh canh/422.jpg,Banh canh,Pho,0.298
+Test/Banh bot loc/643.jpg,Banh bot loc,Banh gio,0.2976
+Test/Banh khot/367.jpg,Banh khot,Banh xeo,0.2954
+Test/Hu tieu/743.jpg,Hu tieu,Banh mi,0.2944
+Test/Nem chua/517.jpg,Nem chua,Banh bot loc,0.2941
+Test/Mi quang/677.jpg,Mi quang,Bun rieu,0.2923
+Test/Banh gio/139.jpg,Banh gio,Banh duc,0.292
+Test/Hu tieu/981.jpg,Hu tieu,Chao long,0.2898
+Test/Bun thit nuong/672.jpg,Bun thit nuong,Bun rieu,0.2876
+Test/Banh trang nuong/500.jpg,Banh trang nuong,Ca kho to,0.2876
+Test/Canh chua/644.jpg,Canh chua,Nem chua,0.2872
+Test/Ca kho to/144.jpg,Ca kho to,Banh tet,0.2871
+Test/Banh can/236.jpg,Banh can,Com tam,0.2857
+Test/Nem chua/504.jpg,Nem chua,Goi cuon,0.2797
+Test/Banh duc/152.jpg,Banh duc,Banh gio,0.278
+Test/Bun bo Hue/219.jpg,Bun bo Hue,Bun rieu,0.2751
+Test/Bun rieu/776.jpg,Bun rieu,Ca kho to,0.2749
+Test/Pho/733.jpg,Pho,Bun bo Hue,0.2711
+Test/Pho/516.jpg,Pho,Canh chua,0.2711
+Test/Canh chua/785.jpg,Canh chua,Banh canh,0.2696
+Test/Hu tieu/920.jpg,Hu tieu,Bun thit nuong,0.2693
+Test/Banh tet/637.jpg,Banh tet,Banh bot loc,0.2671
+Test/Banh xeo/792.jpg,Banh xeo,Ca kho to,0.2665
+Test/Nem chua/215.jpg,Nem chua,Banh tet,0.2663
+Test/Banh xeo/1021.jpg,Banh xeo,Banh mi,0.265
+Test/Hu tieu/941.jpg,Hu tieu,Banh canh,0.2627
+Test/Banh xeo/1017.jpg,Banh xeo,Banh trang nuong,0.2615
+Test/Hu tieu/525.jpg,Hu tieu,Goi cuon,0.2604
+Test/Hu tieu/808.jpg,Hu tieu,Bun mam,0.2602
+Test/Canh chua/763.jpg,Canh chua,Bun rieu,0.2594
+Test/Goi cuon/282.jpg,Goi cuon,Banh mi,0.2571
+Test/Banh cuon/895.jpg,Banh cuon,Banh bot loc,0.2568
+Test/Bun rieu/396.jpg,Bun rieu,Banh canh,0.256
+Test/Banh bot loc/555.jpg,Banh bot loc,Bun thit nuong,0.2547
+Test/Bun rieu/102.jpg,Bun rieu,Bun bo Hue,0.2545
+Test/Banh can/443.jpg,Banh can,Banh khot,0.2538
+Test/Banh cuon/823.jpg,Banh cuon,Banh tet,0.2517
+Test/Banh gio/569.jpg,Banh gio,Banh chung,0.2474
+Test/Banh duc/628.jpg,Banh duc,Goi cuon,0.2469
+Test/Canh chua/632.jpg,Canh chua,Bun mam,0.2445
+Test/Bun rieu/1098.jpg,Bun rieu,Banh chung,0.2444
+Test/Hu tieu/836.jpg,Hu tieu,Banh canh,0.2404
+Test/Bun bo Hue/1111.jpg,Bun bo Hue,Xoi xeo,0.2398
+Test/Banh khot/119.jpg,Banh khot,Banh can,0.2343
+Test/Bun rieu/434.jpg,Bun rieu,Banh duc,0.2316
+Test/Banh can/483.jpg,Banh can,Banh khot,0.2303
+Test/Bun rieu/791.jpg,Bun rieu,Ca kho to,0.2289
+Test/Nem chua/307.jpg,Nem chua,Banh trang nuong,0.2285
+Test/Bun mam/431.jpg,Bun mam,Pho,0.2263
+Test/Banh mi/1307.jpg,Banh mi,Com tam,0.2261
+Test/Banh duc/147.jpg,Banh duc,Banh trang nuong,0.2249
+Test/Banh xeo/1125.jpg,Banh xeo,Banh trang nuong,0.2248
+Test/Banh duc/638.jpg,Banh duc,Xoi xeo,0.2227
+Test/Banh duc/452.jpg,Banh duc,Banh pia,0.2196
+Test/Banh canh/171.jpg,Banh canh,Bun mam,0.2157
+Test/Banh can/139.jpg,Banh can,Bun mam,0.2142
+Test/Banh bot loc/372.jpg,Banh bot loc,Banh trang nuong,0.2138
+Test/Hu tieu/180.jpg,Hu tieu,Bun rieu,0.2104
+Test/Banh duc/592.jpg,Banh duc,Banh can,0.2099
+Test/Banh canh/350.jpg,Banh canh,Banh chung,0.2096
+Test/Hu tieu/739.jpg,Hu tieu,Banh bot loc,0.2081
+Test/Pho/384.jpg,Pho,Bun mam,0.2051
+Test/Bun bo Hue/983.jpg,Bun bo Hue,Banh canh,0.2035
+Test/Banh canh/958.jpg,Banh canh,Bun thit nuong,0.2031
+Test/Banh tet/215.jpg,Banh tet,Mi quang,0.2002
+Test/Banh trang nuong/323.jpg,Banh trang nuong,Xoi xeo,0.1992
+Test/Bun rieu/1114.jpg,Bun rieu,Banh canh,0.1979
+Test/Banh cuon/202.jpg,Banh cuon,Nem chua,0.1947
+Test/Canh chua/402.jpg,Canh chua,Bun rieu,0.1827
+Test/Banh canh/356.jpg,Banh canh,Mi quang,0.1784
+Test/Banh canh/869.jpg,Banh canh,Bun mam,0.1734
+Test/Hu tieu/480.jpg,Hu tieu,Bun rieu,0.1647
+Test/Banh xeo/1006.jpg,Banh xeo,Com tam,0.1628
+Test/Banh xeo/852.jpg,Banh xeo,Pho,0.1556
+Test/Bun bo Hue/1117.jpg,Bun bo Hue,Hu tieu,0.1501
+Test/Banh trang nuong/718.jpg,Banh trang nuong,Banh chung,0.1428
+Test/Canh chua/748.jpg,Canh chua,Bun rieu,0.1345
+Test/Hu tieu/726.jpg,Hu tieu,Bun bo Hue,0.1265
+Test/Pho/584.jpg,Pho,Chao long,0.1123

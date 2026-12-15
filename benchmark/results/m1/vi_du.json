@@ -1,0 +1,282 @@
+[
+ {
+  "ghi_chu": "loại món 'Bánh': ảnh Test đầu tiên của 'Banh beo'",
+  "anh_truy_van": "Test/Banh beo/109.jpg",
+  "mon_that": "Banh beo",
+  "ten_mon_that": "Bánh bèo",
+  "top1_la_mon_that": true,
+  "cos_mon_that": 0.7981873154640198,
+  "thu_hang_mon_that": 1,
+  "top5_mon_tuong_tu": [
+   {
+    "hang": 1,
+    "label": "Banh duc",
+    "ten_mon": "Bánh đúc",
+    "loai_mon": "Bánh",
+    "vi_chinh": "mặn;đậm đà",
+    "cos": 0.7146185636520386,
+    "anh_dai_dien": "Train/Banh duc/535.jpg"
+   },
+   {
+    "hang": 2,
+    "label": "Banh can",
+    "ten_mon": "Bánh căn",
+    "loai_mon": "Bánh",
+    "vi_chinh": "mặn;đậm đà",
+    "cos": 0.7115955352783203,
+    "anh_dai_dien": "Train/Banh can/418.jpg"
+   },
+   {
+    "hang": 3,
+    "label": "Banh bot loc",
+    "ten_mon": "Bánh bột lọc",
+    "loai_mon": "Bánh",
+    "vi_chinh": "mặn;ngọt",
+    "cos": 0.6855586767196655,
+    "anh_dai_dien": "Train/Banh bot loc/714.jpg"
+   },
+   {
+    "hang": 4,
+    "label": "Banh khot",
+    "ten_mon": "Bánh khọt",
+    "loai_mon": "Bánh",
+    "vi_chinh": "mặn;béo",
+    "cos": 0.68404221534729,
+    "anh_dai_dien": "Train/Banh khot/98.jpg"
+   },
+   {
+    "hang": 5,
+    "label": "Chao long",
+    "ten_mon": "Cháo lòng",
+    "loai_mon": "Món nước",
+    "vi_chinh": "mặn;đậm đà",
+    "cos": 0.6645883321762085,
+    "anh_dai_dien": "Train/Chao long/855.jpg"
+   }
+  ]
+ },
+ {
+  "ghi_chu": "loại món 'Món nước': ảnh Test đầu tiên của 'Banh canh'",
+  "anh_truy_van": "Test/Banh canh/110.jpg",
+  "mon_that": "Banh canh",
+  "ten_mon_that": "Bánh canh",
+  "top1_la_mon_that": false,
+  "cos_mon_that": 0.8828473687171936,
+  "thu_hang_mon_that": 2,
+  "top5_mon_tuong_tu": [
+   {
+    "hang": 1,
+    "label": "Bun rieu",
+    "ten_mon": "Bún riêu",
+    "loai_mon": "Món nước",
+    "vi_chinh": "chua;thanh",
+    "cos": 0.88309645652771,
+    "anh_dai_dien": "Train/Bun rieu/1059.jpg"
+   },
+   {
+    "hang": 2,
+    "label": "Canh chua",
+    "ten_mon": "Canh chua",
+    "loai_mon": "Canh-Kho",
+    "vi_chinh": "chua;ngọt;thanh",
+    "cos": 0.8771114945411682,
+    "anh_dai_dien": "Train/Canh chua/34.jpg"
+   },
+   {
+    "hang": 3,
+    "label": "Bun mam",
+    "ten_mon": "Bún mắm",
+    "loai_mon": "Món nước",
+    "vi_chinh": "mặn;đậm đà",
+    "cos": 0.8746746778488159,
+    "anh_dai_dien": "Train/Bun mam/467.jpg"
+   },
+   {
+    "hang": 4,
+    "label": "Bun bo Hue",
+    "ten_mon": "Bún bò Huế",
+    "loai_mon": "Món nước",
+    "vi_chinh": "cay;đậm đà",
+    "cos": 0.864485502243042,
+    "anh_dai_dien": "Train/Bun bo Hue/723.jpg"
+   },
+   {
+    "hang": 5,
+    "label": "Hu tieu",
+    "ten_mon": "Hủ tiếu",
+    "loai_mon": "Món nước",
+    "vi_chinh": "thanh;ngọt",
+    "cos": 0.8514249324798584,
+    "anh_dai_dien": "Train/Hu tieu/655.jpg"
+   }
+  ]
+ },
+ {
+  "ghi_chu": "loại món 'Ăn vặt-Khác': ảnh Test đầu tiên của 'Banh pia'",
+  "anh_truy_van": "Test/Banh pia/100.jpg",
+  "mon_that": "Banh pia",
+  "ten_mon_that": "Bánh pía",
+  "top1_la_mon_that": true,
+  "cos_mon_that": 0.7328619956970215,
+  "thu_hang_mon_that": 1,
+  "top5_mon_tuong_tu": [
+   {
+    "hang": 1,
+    "label": "Banh tet",
+    "ten_mon": "Bánh tét",
+    "loai_mon": "Bánh",
+    "vi_chinh": "mặn;béo",
+    "cos": 0.6452639102935791,
+    "anh_dai_dien": "Train/Banh tet/455.jpg"
+   },
+   {
+    "hang": 2,
+    "label": "Banh gio",
+    "ten_mon": "Bánh giò",
+    "loai_mon": "Bánh",
+    "vi_chinh": "mặn;béo",
+    "cos": 0.5995602607727051,
+    "anh_dai_dien": "Train/Banh gio/629.jpg"
+   },
+   {
+    "hang": 3,
+    "label": "Banh chung",
+    "ten_mon": "Bánh chưng",
+    "loai_mon": "Bánh",
+    "vi_chinh": "mặn;béo",
+    "cos": 0.5862023830413818,
+    "anh_dai_dien": "Train/Banh chung/90.jpg"
+   },
+   {
+    "hang": 4,
+    "label": "Banh bot loc",
+    "ten_mon": "Bánh bột lọc",
+    "loai_mon": "Bánh",
+    "vi_chinh": "mặn;ngọt",
+    "cos": 0.5703707933425903,
+    "anh_dai_dien": "Train/Banh bot loc/714.jpg"
+   },
+   {
+    "hang": 5,
+    "label": "Xoi xeo",
+    "ten_mon": "Xôi xéo",
+    "loai_mon": "Cơm-Xôi",
+    "vi_chinh": "béo;mặn",
+    "cos": 0.5663336515426636,
+    "anh_dai_dien": "Train/Xoi xeo/508.jpg"
+   }
+  ]
+ },
+ {
+  "ghi_chu": "loại món 'Món khô': ảnh Test đầu tiên của 'Bun dau mam tom'",
+  "anh_truy_van": "Test/Bun dau mam tom/103.jpg",
+  "mon_that": "Bun dau mam tom",
+  "ten_mon_that": "Bún đậu mắm tôm",
+  "top1_la_mon_that": true,
+  "cos_mon_that": 0.8061983585357666,
+  "thu_hang_mon_that": 1,
+  "top5_mon_tuong_tu": [
+   {
+    "hang": 1,
+    "label": "Bun thit nuong",
+    "ten_mon": "Bún thịt nướng",
+    "loai_mon": "Món khô",
+    "vi_chinh": "ngọt;mặn",
+    "cos": 0.7169594764709473,
+    "anh_dai_dien": "Train/Bun thit nuong/536.jpg"
+   },
+   {
+    "hang": 2,
+    "label": "Mi quang",
+    "ten_mon": "Mì Quảng",
+    "loai_mon": "Món nước",
+    "vi_chinh": "đậm đà;béo",
+    "cos": 0.6998926401138306,
+    "anh_dai_dien": "Train/Mi quang/675.jpg"
+   },
+   {
+    "hang": 3,
+    "label": "Cao lau",
+    "ten_mon": "Cao lầu",
+    "loai_mon": "Món nước",
+    "vi_chinh": "mặn;đậm đà",
+    "cos": 0.6957794427871704,
+    "anh_dai_dien": "Train/Cao lau/563.jpg"
+   },
+   {
+    "hang": 4,
+    "label": "Banh cuon",
+    "ten_mon": "Bánh cuốn",
+    "loai_mon": "Bánh",
+    "vi_chinh": "mặn;thanh",
+    "cos": 0.6909149885177612,
+    "anh_dai_dien": "Train/Banh cuon/279.jpg"
+   },
+   {
+    "hang": 5,
+    "label": "Hu tieu",
+    "ten_mon": "Hủ tiếu",
+    "loai_mon": "Món nước",
+    "vi_chinh": "thanh;ngọt",
+    "cos": 0.6905553340911865,
+    "anh_dai_dien": "Train/Hu tieu/655.jpg"
+   }
+  ]
+ },
+ {
+  "ghi_chu": "TRƯỜNG HỢP KHÓ: món có AP thấp nhất ('Banh duc')",
+  "anh_truy_van": "Test/Banh duc/106.jpg",
+  "mon_that": "Banh duc",
+  "ten_mon_that": "Bánh đúc",
+  "top1_la_mon_that": false,
+  "cos_mon_that": 0.7594332695007324,
+  "thu_hang_mon_that": 3,
+  "top5_mon_tuong_tu": [
+   {
+    "hang": 1,
+    "label": "Banh cuon",
+    "ten_mon": "Bánh cuốn",
+    "loai_mon": "Bánh",
+    "vi_chinh": "mặn;thanh",
+    "cos": 0.7770532369613647,
+    "anh_dai_dien": "Train/Banh cuon/279.jpg"
+   },
+   {
+    "hang": 2,
+    "label": "Banh bot loc",
+    "ten_mon": "Bánh bột lọc",
+    "loai_mon": "Bánh",
+    "vi_chinh": "mặn;ngọt",
+    "cos": 0.7612497806549072,
+    "anh_dai_dien": "Train/Banh bot loc/714.jpg"
+   },
+   {
+    "hang": 3,
+    "label": "Banh beo",
+    "ten_mon": "Bánh bèo",
+    "loai_mon": "Bánh",
+    "vi_chinh": "mặn;ngọt",
+    "cos": 0.7541713714599609,
+    "anh_dai_dien": "Train/Banh beo/365.jpg"
+   },
+   {
+    "hang": 4,
+    "label": "Banh gio",
+    "ten_mon": "Bánh giò",
+    "loai_mon": "Bánh",
+    "vi_chinh": "mặn;béo",
+    "cos": 0.7195464968681335,
+    "anh_dai_dien": "Train/Banh gio/629.jpg"
+   },
+   {
+    "hang": 5,
+    "label": "Banh khot",
+    "ten_mon": "Bánh khọt",
+    "loai_mon": "Bánh",
+    "vi_chinh": "mặn;béo",
+    "cos": 0.7112547159194946,
+    "anh_dai_dien": "Train/Banh khot/98.jpg"
+   }
+  ]
+ }
+]

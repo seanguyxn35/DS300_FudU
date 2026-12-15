@@ -1,0 +1,151 @@
+﻿user_id,vung,an_chay,di_ung,ngan_sach
+U001,Nam,không,không,30000
+U002,Bắc,không,không,50000
+U003,Bắc,không,không,100000
+U004,Trung,không,không,50000
+U005,Bắc,không,không,30000
+U006,Nam,không,đậu phộng,30000
+U007,Bắc,không,không,50000
+U008,Nam,không,không,30000
+U009,Trung,không,không,50000
+U010,Bắc,không,hải sản,50000
+U011,Bắc,không,không,30000
+U012,Nam,không,không,30000
+U013,Nam,không,đậu phộng,30000
+U014,Nam,không,hải sản,50000
+U015,Nam,không,không,100000
+U016,Bắc,không,không,70000
+U017,Nam,không,không,100000
+U018,Nam,không,không,100000
+U019,Bắc,không,không,30000
+U020,Bắc,không,không,70000
+U021,Bắc,không,không,50000
+U022,Nam,không,không,100000
+U023,Nam,không,không,50000
+U024,Trung,không,không,30000
+U025,Trung,không,không,100000
+U026,Trung,không,không,50000
+U027,Bắc,không,trứng;đậu nành,70000
+U028,Bắc,không,hải sản,50000
+U029,Nam,không,không,50000
+U030,Nam,không,không,50000
+U031,Bắc,không,không,50000
+U032,Trung,không,không,100000
+U033,Trung,không,không,100000
+U034,Nam,có,không,30000
+U035,Trung,không,không,50000
+U036,Bắc,không,không,70000
+U037,Nam,không,đậu nành,70000
+U038,Trung,không,không,30000
+U039,Nam,không,không,30000
+U040,Trung,không,không,50000
+U041,Nam,không,gluten,50000
+U042,Bắc,có,không,70000
+U043,Bắc,không,không,50000
+U044,Bắc,không,không,30000
+U045,Trung,không,đậu nành,70000
+U046,Bắc,không,không,50000
+U047,Nam,không,không,70000
+U048,Nam,không,đậu phộng;đậu nành,70000
+U049,Nam,có,không,50000
+U050,Nam,không,không,50000
+U051,Nam,không,không,100000
+U052,Trung,không,không,30000
+U053,Nam,có,không,100000
+U054,Nam,không,không,70000
+U055,Bắc,không,không,50000
+U056,Trung,không,không,70000
+U057,Nam,không,không,50000
+U058,Nam,có,trứng,30000
+U059,Bắc,không,hải sản;đậu phộng,50000
+U060,Bắc,không,không,70000
+U061,Bắc,không,không,50000
+U062,Bắc,không,không,50000
+U063,Nam,không,không,50000
+U064,Bắc,không,không,50000
+U065,Nam,không,không,30000
+U066,Nam,có,không,100000
+U067,Nam,có,không,100000
+U068,Trung,không,không,50000
+U069,Bắc,không,không,50000
+U070,Bắc,có,không,70000
+U071,Nam,không,không,70000
+U072,Bắc,không,không,30000
+U073,Bắc,không,không,30000
+U074,Nam,không,gluten,50000
+U075,Trung,không,đậu phộng,70000
+U076,Nam,có,không,50000
+U077,Bắc,không,không,50000
+U078,Nam,không,không,50000
+U079,Bắc,không,hải sản;trứng,30000
+U080,Nam,không,không,30000
+U081,Nam,không,không,50000
+U082,Trung,không,không,50000
+U083,Bắc,không,đậu nành,50000
+U084,Nam,không,không,70000
+U085,Bắc,không,không,50000
+U086,Nam,không,không,70000
+U087,Trung,không,không,50000
+U088,Nam,không,không,30000
+U089,Nam,không,trứng,50000
+U090,Nam,không,không,100000
+U091,Nam,không,hải sản,30000
+U092,Nam,không,không,30000
+U093,Bắc,không,không,30000
+U094,Bắc,không,không,70000
+U095,Nam,không,không,70000
+U096,Trung,không,không,70000
+U097,Trung,có,trứng,70000
+U098,Trung,không,đậu nành,30000
+U099,Nam,có,không,50000
+U100,Trung,không,trứng,50000
+U101,Trung,không,không,50000
+U102,Nam,không,hải sản,50000
+U103,Bắc,không,không,30000
+U104,Trung,không,không,50000
+U105,Bắc,có,không,70000
+U106,Bắc,không,hải sản,50000
+U107,Nam,không,đậu phộng,100000
+U108,Trung,không,không,50000
+U109,Nam,không,không,70000
+U110,Nam,có,không,50000
+U111,Bắc,không,hải sản,70000
+U112,Nam,không,không,70000
+U113,Bắc,không,không,70000
+U114,Nam,không,không,100000
+U115,Bắc,không,không,30000
+U116,Bắc,không,không,50000
+U117,Trung,không,đậu phộng,70000
+U118,Trung,không,không,50000
+U119,Nam,không,không,50000
+U120,Nam,không,không,30000
+U121,Nam,không,không,70000
+U122,Nam,không,không,30000
+U123,Nam,không,không,50000
+U124,Trung,có,không,50000
+U125,Trung,không,không,70000
+U126,Trung,không,không,100000
+U127,Trung,không,không,50000
+U128,Nam,có,không,30000
+U129,Trung,không,không,70000
+U130,Nam,không,trứng,30000
+U131,Bắc,không,không,50000
+U132,Trung,không,không,50000
+U133,Bắc,không,đậu nành,70000
+U134,Bắc,không,hải sản,70000
+U135,Nam,không,không,30000
+U136,Nam,có,hải sản,50000
+U137,Trung,không,không,50000
+U138,Bắc,không,không,100000
+U139,Bắc,không,không,50000
+U140,Bắc,không,không,30000
+U141,Nam,không,không,50000
+U142,Nam,không,không,50000
+U143,Trung,không,không,50000
+U144,Bắc,không,hải sản,50000
+U145,Nam,không,không,50000
+U146,Nam,không,hải sản,70000
+U147,Nam,không,hải sản,30000
+U148,Nam,không,không,50000
+U149,Bắc,không,không,50000
+U150,Nam,không,không,70000

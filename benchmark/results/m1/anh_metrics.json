@@ -1,0 +1,33 @@
+{
+ "chon_k_tren_Validate": {
+  "centroid (dish_emb)": 0.7558895207148659,
+  "kNN ảnh k=1": 0.7688870836718116,
+  "kNN ảnh k=3": 0.7826969943135662,
+  "kNN ảnh k=5": 0.7924451665312754,
+  "kNN ảnh k=10": 0.8086921202274574,
+  "kNN ảnh k=20": 0.8058489033306255,
+  "kNN ảnh k=50": 0.789195775792039,
+  "kNN ảnh k=100": 0.7753858651502843
+ },
+ "metrics_Test": {
+  "so_anh_truy_van_Test": 5040,
+  "so_anh_kho_Train": 17062,
+  "k_knn_chon_tren_Validate": 10,
+  "P@1": 0.7583333333333333,
+  "P@5": 0.7071428571428572,
+  "P@10": 0.6818055555555556,
+  "P@20": 0.6488690476190476,
+  "mAP": 0.3280030755199615,
+  "mAP@10": 0.6092549603174603,
+  "mAP@20": 0.5604764592451352,
+  "ti_le_truy_van_co_anh_gan_trung_(cos>=0.95)": 0.00992063492063492,
+  "P@5_chi_tinh_anh_khong_gan_trung": 0.7058517034068137,
+  "mAP_chi_tinh_anh_khong_gan_trung": 0.32766359070337414,
+  "top1_centroid": 0.756547619047619,
+  "top1_kNN_anh": 0.8049603174603175,
+  "top3_centroid": 0.9099206349206349,
+  "top5_centroid": 0.9583333333333334,
+  "mon_tuong_tu_P@5_cung_loai_mon": 0.5126984126984127,
+  "mon_tuong_tu_P@5_ngau_nhien_ky_vong": 0.23223180076628358
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "file": "m0_metadata.py",
+ "status": "OK",
+ "name": "M0+M5 Metadata + ngữ cảnh (hệ thống hiện tại)",
+ "author": "Nhóm trưởng",
+ "fit_s": 0.0020414998289197683,
+ "ms_per_query": 0.20837582325419554,
+ "score": 0.3959060999329856,
+ "ci95": [
+  0.34120880421170346,
+  0.44978413175606796
+ ],
+ "n_queries": 182,
+ "precision": 0.23626373626373626,
+ "recall": 0.5186337472051759,
+ "hit": 0.7912087912087912,
+ "coverage": 1.0,
+ "violation_rate": 0.0,
+ "short_lists": 7,
+ "invalid_labels": 0,
+ "excluded_returned": 0,
+ "ndcg_warm": 0.5000774004577518,
+ "n_warm": 25,
+ "ndcg_cold": 0.25549624881434735,
+ "n_cold": 9,
+ "ndcg_scenario": 0.4321446505268576,
+ "n_scenario": 148,
+ "wall_s": 1.4006691998802125
+}

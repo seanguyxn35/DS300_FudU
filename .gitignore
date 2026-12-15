@@ -1,0 +1,20 @@
+# Đáp án test: chỉ nhóm trưởng giữ
+benchmark/data/private/
+
+# Dữ liệu ảnh
+/Images/
+/Images_clean/
+/quarantine/
+/kaggle_upload/
+/kaggle_upload.zip
+
+# Weights và embedding nặng
+*.pt
+/cleaning/clip_emb.npy
+
+# File đóng gói, cache, chạy thử
+/benchmark/goi_thanh_vien.zip
+/runs/_smoke/
+.venv/
+.cache/
+__pycache__/

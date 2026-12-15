@@ -1,0 +1,183 @@
+﻿query_id,group,user_id,thoi_tiet,bua,ngan_sach,anchor_label,anchor_image,an_chay,di_ung,exclude,relevant
+dev-0001,cold,U118,,,,,,không,không,,Banh tet:1;Bun mam:2;Bun rieu:2;Goi cuon:1
+dev-0002,scenario,U118,lạnh,sáng,100000,Goi cuon,Test/Goi cuon/310.jpg,không,không,Goi cuon,Bun rieu:1;Banh khot:1;Bun mam:1
+dev-0003,scenario,U118,mưa,tối,70000,Banh cuon,Test/Banh cuon/529.jpg,không,không,Banh cuon,Bun mam:1;Cao lau:1
+dev-0004,scenario,U118,lạnh,sáng,50000,,,không,không,,Mi quang:1;Bun rieu:1;Pho:1
+dev-0005,scenario,U118,nóng,tối,50000,Bun dau mam tom,Test/Bun dau mam tom/471.jpg,không,không,Bun dau mam tom,Ca kho to:1
+dev-0006,cold,U047,,,,,,không,không,,Banh canh:2;Banh chung:1;Banh cuon:2;Banh pia:1;Banh trang nuong:1;Bun bo Hue:1;Bun thit nuong:2;Ca kho to:2;Cao lau:1;Com tam:2;Goi cuon:1;Nem chua:1
+dev-0007,scenario,U047,mưa,tối,70000,,,không,không,,Bun thit nuong:1;Banh canh:1
+dev-0008,scenario,U047,lạnh,sáng,70000,Cao lau,Test/Cao lau/586.jpg,không,không,Cao lau,Banh cuon:1;Banh chung:1
+dev-0009,scenario,U047,mưa,sáng,70000,,,không,không,,Com tam:1;Banh cuon:1;Bun bo Hue:1
+dev-0010,scenario,U047,mưa,tối,100000,Banh cuon,Test/Banh cuon/973.jpg,không,không,Banh cuon,Bun thit nuong:1;Cao lau:1
+dev-0011,cold,U016,,,,,,không,không,,Banh canh:1;Banh cuon:2;Banh mi:1;Banh trang nuong:1;Pho:1;Xoi xeo:2
+dev-0012,scenario,U016,lạnh,sáng,70000,Bun mam,Test/Bun mam/623.jpg,không,không,Bun mam,Banh canh:1;Banh mi:1
+dev-0013,scenario,U016,mưa,tối,50000,Goi cuon,Test/Goi cuon/397.jpg,không,không,Goi cuon,Pho:1;Mi quang:1;Hu tieu:1
+dev-0014,scenario,U016,mưa,sáng,100000,,,không,không,,Banh cuon:1;Xoi xeo:1
+dev-0015,scenario,U016,mưa,sáng,70000,Banh cuon,Test/Banh cuon/148.jpg,không,không,Banh cuon,Xoi xeo:1;Banh canh:1;Banh tet:1
+dev-0016,cold,U003,,,,,,không,không,,Banh chung:1;Banh cuon:2;Banh duc:2;Banh gio:1;Bun bo Hue:2;Bun rieu:1;Canh chua:1;Chao long:2;Pho:2;Xoi xeo:2
+dev-0017,scenario,U003,mưa,trưa,70000,,,không,không,,Bun bo Hue:1;Bun rieu:1;Banh tet:1
+dev-0018,scenario,U003,lạnh,tối,100000,,,không,không,,Chao long:1
+dev-0019,scenario,U003,nóng,tối,70000,Banh duc,Test/Banh duc/525.jpg,không,không,Banh duc,Pho:1;Canh chua:1
+dev-0020,scenario,U003,lạnh,trưa,100000,,,không,không,,Banh chung:1;Pho:1;Bun rieu:1
+dev-0021,cold,U064,,,,,,không,không,,Banh chung:1;Banh cuon:2;Banh duc:1;Banh gio:1;Banh trang nuong:1;Bun mam:1;Bun rieu:1;Goi cuon:2;Mi quang:1
+dev-0022,scenario,U064,nóng,sáng,30000,Mi quang,Test/Mi quang/797.jpg,không,không,Mi quang,Banh cuon:1
+dev-0023,scenario,U064,mưa,tối,50000,,,không,không,,Pho:1;Goi cuon:1;Hu tieu:1
+dev-0024,scenario,U064,lạnh,sáng,100000,Banh mi,Test/Banh mi/971.jpg,không,không,Banh mi,Banh cuon:1;Banh gio:1;Mi quang:1
+dev-0025,scenario,U064,lạnh,ăn vặt,50000,,,không,không,,Goi cuon:1;Banh cuon:1
+dev-0026,cold,U084,,,,,,không,không,,Banh canh:1;Banh cuon:2;Banh tet:2;Banh trang nuong:1;Bun bo Hue:2;Bun mam:2;Bun rieu:2;Goi cuon:1;Hu tieu:1;Pho:1
+dev-0027,scenario,U084,mưa,tối,70000,Bun bo Hue,Test/Bun bo Hue/1298.jpg,không,không,Bun bo Hue,Pho:1;Bun mam:1;Banh canh:1
+dev-0028,scenario,U084,mưa,trưa,30000,Xoi xeo,Test/Xoi xeo/390.jpg,không,không,Xoi xeo,Banh tet:1;Banh cuon:1;Banh chung:1
+dev-0029,scenario,U084,lạnh,tối,70000,,,không,không,,Bun bo Hue:1
+dev-0030,scenario,U084,lạnh,tối,70000,Goi cuon,Test/Goi cuon/135.jpg,không,không,Goi cuon,Bun mam:1;Hu tieu:1
+dev-0031,cold,U126,,,,,,không,không,,Banh cuon:1;Banh khot:2;Banh pia:1;Banh tet:1;Banh trang nuong:2;Banh xeo:2;Bun bo Hue:1;Ca kho to:1;Chao long:2;Com tam:1;Hu tieu:1
+dev-0032,scenario,U126,nóng,tối,100000,Com tam,Test/Com tam/927.jpg,không,không,Com tam,Hu tieu:1;Bun thit nuong:1;Banh xeo:1
+dev-0033,scenario,U126,lạnh,trưa,70000,,,không,không,,Banh xeo:1;Banh chung:1;Bun bo Hue:1
+dev-0034,scenario,U126,lạnh,trưa,100000,Com tam,Test/Com tam/18.jpg,không,không,Com tam,Nem chua:1;Banh xeo:1;Ca kho to:1
+dev-0035,scenario,U126,nóng,tối,30000,Banh khot,Test/Banh khot/713.jpg,không,không,Banh khot,Banh xeo:1;Bun dau mam tom:1
+dev-0036,cold,U074,,,,,,không,gluten,,Banh can:1;Banh cuon:2;Banh trang nuong:2;Banh xeo:1;Bun bo Hue:1;Bun thit nuong:2;Nem chua:2
+dev-0037,scenario,U074,lạnh,sáng,30000,Bun thit nuong,Test/Bun thit nuong/615.jpg,không,gluten,Bun thit nuong,Banh chung:1;Banh beo:1;Chao long:1
+dev-0038,scenario,U074,lạnh,sáng,30000,Banh trang nuong,Test/Banh trang nuong/438.jpg,không,gluten,Banh trang nuong,Banh beo:1
+dev-0039,scenario,U074,nóng,trưa,70000,Banh beo,Test/Banh beo/59.jpg,không,gluten,Banh beo,Bun thit nuong:1
+dev-0040,scenario,U074,mưa,trưa,50000,Banh beo,Test/Banh beo/141.jpg,không,gluten,Banh beo,Bun bo Hue:1;Banh xeo:1
+dev-0041,cold,U023,,,,,,không,không,,Banh tet:1;Bun bo Hue:1;Bun rieu:1;Canh chua:1;Goi cuon:1;Hu tieu:2;Pho:1
+dev-0042,scenario,U023,lạnh,trưa,50000,,,không,không,,Bun rieu:1;Bun bo Hue:1;Cao lau:1
+dev-0043,scenario,U023,nóng,tối,100000,Cao lau,Test/Cao lau/60.jpg,không,không,Cao lau,Banh cuon:1;Hu tieu:1;Goi cuon:1
+dev-0044,scenario,U023,lạnh,trưa,70000,,,không,không,,Banh tet:1;Hu tieu:1;Bun rieu:1
+dev-0045,scenario,U023,mưa,tối,30000,Banh cuon,Test/Banh cuon/337.jpg,không,không,Banh cuon,Banh tet:1;Banh canh:1
+dev-0046,warm,U073,,,,,,không,không,Banh bot loc;Banh canh;Banh chung;Banh cuon;Banh duc;Banh khot;Banh mi;Banh tet;Banh trang nuong;Bun bo Hue;Bun dau mam tom;Bun thit nuong;Chao long;Nem chua;Pho,Banh gio:1;Banh xeo:1;Bun rieu:2;Ca kho to:1;Goi cuon:1
+dev-0047,scenario,U073,lạnh,trưa,70000,,,không,không,,Bun rieu:1
+dev-0048,scenario,U073,mưa,tối,50000,Bun rieu,Test/Bun rieu/760.jpg,không,không,Bun rieu,Pho:1;Banh xeo:1;Hu tieu:1
+dev-0049,scenario,U073,mưa,sáng,100000,Bun thit nuong,Test/Bun thit nuong/21.jpg,không,không,Bun thit nuong,Pho:1;Banh beo:1
+dev-0050,scenario,U073,nóng,tối,70000,Hu tieu,Test/Hu tieu/914.jpg,không,không,Hu tieu,Pho:1;Banh xeo:1
+dev-0051,warm,U133,,,,,,không,đậu nành,Banh bot loc;Banh chung;Banh duc;Banh mi;Banh pia;Banh tet;Banh xeo;Bun thit nuong;Ca kho to;Chao long;Com tam;Hu tieu;Pho;Xoi xeo,Banh cuon:2
+dev-0052,scenario,U133,mưa,sáng,100000,,,không,đậu nành,,Banh cuon:1
+dev-0053,scenario,U133,lạnh,trưa,50000,,,không,đậu nành,,Banh chung:1;Banh tet:1
+dev-0054,scenario,U133,mưa,sáng,100000,,,không,đậu nành,,Banh cuon:1;Banh tet:1
+dev-0055,scenario,U133,mưa,ăn vặt,70000,,,không,đậu nành,,Goi cuon:1;Banh mi:1;Banh pia:1
+dev-0056,warm,U044,,,,,,không,không,Banh beo;Banh canh;Banh cuon;Banh duc;Banh gio;Banh khot;Bun bo Hue;Bun mam;Bun rieu;Chao long;Com tam;Mi quang;Nem chua;Xoi xeo,Bun dau mam tom:1
+dev-0057,scenario,U044,lạnh,trưa,70000,Banh canh,Test/Banh canh/229.jpg,không,không,Banh canh,Bun mam:1;Ca kho to:1
+dev-0058,scenario,U044,lạnh,tối,30000,,,không,không,,Banh canh:1;Bun dau mam tom:1;Chao long:1
+dev-0059,scenario,U044,lạnh,trưa,70000,,,không,không,,Bun mam:1;Bun bo Hue:1;Banh chung:1
+dev-0060,scenario,U044,nóng,tối,30000,Xoi xeo,Test/Xoi xeo/52.jpg,không,không,Xoi xeo,Banh canh:1;Bun dau mam tom:1;Chao long:1
+dev-0061,warm,U053,,,,,,có,không,Banh beo;Banh bot loc;Banh canh;Banh chung;Banh cuon;Banh mi;Banh pia;Banh xeo;Bun bo Hue;Bun dau mam tom;Goi cuon;Hu tieu;Pho,Banh trang nuong:2;Canh chua:1
+dev-0062,scenario,U053,mưa,trưa,50000,,,có,không,,Bun bo Hue:1;Banh cuon:1;Bun rieu:1
+dev-0063,scenario,U053,lạnh,sáng,100000,Bun bo Hue,Test/Bun bo Hue/1369.jpg,có,không,Bun bo Hue,Banh cuon:1;Banh canh:1
+dev-0064,scenario,U053,lạnh,tối,100000,,,có,không,,Banh cuon:1;Banh canh:1;Bun bo Hue:1
+dev-0065,scenario,U053,nóng,sáng,70000,,,có,không,,Banh cuon:1;Bun bo Hue:1;Canh chua:1
+dev-0066,warm,U122,,,,,,không,không,Banh beo;Banh canh;Banh chung;Banh gio;Banh tet;Banh trang nuong;Banh xeo;Bun mam;Ca kho to;Canh chua;Chao long;Com tam;Goi cuon;Hu tieu;Pho,Banh duc:1;Banh mi:1
+dev-0067,scenario,U122,nóng,tối,30000,,,không,không,,Banh tet:1;Chao long:1;Banh xeo:1
+dev-0068,scenario,U122,lạnh,tối,30000,,,không,không,,Chao long:1;Banh canh:1;Banh chung:1
+dev-0069,scenario,U122,lạnh,ăn vặt,30000,,,không,không,,Banh duc:1;Banh beo:1;Banh trang nuong:1
+dev-0070,scenario,U122,lạnh,tối,30000,Ca kho to,Test/Ca kho to/434.jpg,không,không,Ca kho to,Chao long:1;Banh xeo:1
+dev-0071,warm,U083,,,,,,không,đậu nành,Banh bot loc;Banh canh;Banh cuon;Banh gio;Bun bo Hue;Bun mam;Bun thit nuong;Canh chua;Cao lau;Chao long;Hu tieu;Pho;Xoi xeo,Banh chung:2
+dev-0072,scenario,U083,mưa,trưa,50000,,,không,đậu nành,,Bun bo Hue:1;Cao lau:1
+dev-0073,scenario,U083,mưa,sáng,30000,,,không,đậu nành,,Xoi xeo:1;Banh canh:1;Nem chua:1
+dev-0074,scenario,U083,mưa,trưa,50000,Nem chua,Test/Nem chua/439.jpg,không,đậu nành,Nem chua,Bun bo Hue:1;Cao lau:1
+dev-0075,scenario,U083,nóng,trưa,50000,,,không,đậu nành,,Cao lau:1
+dev-0076,warm,U121,,,,,,không,không,Banh can;Banh chung;Banh cuon;Banh gio;Banh mi;Banh pia;Banh tet;Banh trang nuong;Banh xeo;Bun dau mam tom;Bun thit nuong;Chao long;Com tam;Pho,Ca kho to:2
+dev-0077,scenario,U121,lạnh,trưa,70000,Hu tieu,Test/Hu tieu/621.jpg,không,không,Hu tieu,Bun dau mam tom:1;Bun rieu:1;Chao long:1
+dev-0078,scenario,U121,mưa,sáng,70000,Bun rieu,Test/Bun rieu/561.jpg,không,không,Bun rieu,Pho:1;Chao long:1;Banh tet:1
+dev-0079,scenario,U121,nóng,tối,70000,Ca kho to,Test/Ca kho to/650.jpg,không,không,Ca kho to,Hu tieu:1;Chao long:1
+dev-0080,scenario,U121,mưa,trưa,100000,Banh tet,Test/Banh tet/46.jpg,không,không,Banh tet,Com tam:1;Ca kho to:1
+dev-0081,scenario,U070,mưa,trưa,70000,,,có,không,,Banh xeo:1
+dev-0082,scenario,U070,nóng,tối,70000,,,có,không,,Bun dau mam tom:1;Banh xeo:1;Pho:1
+dev-0083,scenario,U070,nóng,ăn vặt,100000,,,có,không,,Banh mi:1;Bun dau mam tom:1;Banh bot loc:1
+dev-0084,scenario,U070,mưa,trưa,100000,,,có,không,,Banh xeo:1
+dev-0085,warm,U040,,,,,,không,không,Banh beo;Banh can;Banh cuon;Banh gio;Banh khot;Banh mi;Banh pia;Banh xeo;Bun bo Hue;Bun mam;Bun rieu;Cao lau;Goi cuon;Hu tieu;Mi quang;Nem chua;Pho;Xoi xeo,Banh trang nuong:2;Com tam:1
+dev-0086,scenario,U040,mưa,ăn vặt,50000,,,không,không,,Nem chua:1
+dev-0087,scenario,U040,mưa,trưa,70000,Bun bo Hue,Test/Bun bo Hue/314.jpg,không,không,Bun bo Hue,Goi cuon:1
+dev-0088,scenario,U040,lạnh,tối,30000,,,không,không,,Nem chua:1;Banh trang nuong:1;Goi cuon:1
+dev-0089,scenario,U040,nóng,trưa,30000,,,không,không,,Goi cuon:1;Nem chua:1;Banh tet:1
+dev-0090,warm,U033,,,,,,không,không,Banh bot loc;Banh gio;Banh khot;Banh mi;Banh trang nuong;Banh xeo;Bun bo Hue;Bun dau mam tom;Bun rieu;Bun thit nuong;Cao lau;Chao long;Goi cuon;Hu tieu;Mi quang;Nem chua,Banh beo:2;Banh can:1
+dev-0091,scenario,U033,nóng,tối,70000,Bun thit nuong,Test/Bun thit nuong/167.jpg,không,không,Bun thit nuong,Ca kho to:1;Banh beo:1
+dev-0092,scenario,U033,mưa,tối,70000,Banh beo,Test/Banh beo/27.jpg,không,không,Banh beo,Ca kho to:1;Chao long:1;Hu tieu:1
+dev-0093,scenario,U033,lạnh,sáng,50000,,,không,không,,Bun bo Hue:1
+dev-0094,scenario,U033,nóng,sáng,100000,,,không,không,,Banh beo:1
+dev-0095,warm,U031,,,,,,không,không,Banh bot loc;Banh chung;Banh cuon;Banh duc;Banh gio;Banh mi;Banh pia;Banh tet;Banh trang nuong;Banh xeo;Bun mam;Bun rieu;Bun thit nuong;Ca kho to;Canh chua;Com tam;Goi cuon;Pho;Xoi xeo,Banh khot:2;Bun bo Hue:1;Chao long:1
+dev-0096,scenario,U031,nóng,sáng,50000,,,không,không,,Banh khot:1;Bun dau mam tom:1;Banh chung:1
+dev-0097,scenario,U031,lạnh,trưa,30000,Chao long,Test/Chao long/43.jpg,không,không,Chao long,Bun dau mam tom:1;Banh xeo:1
+dev-0098,scenario,U031,lạnh,tối,50000,Banh canh,Test/Banh canh/915.jpg,không,không,Banh canh,Bun dau mam tom:1
+dev-0099,scenario,U031,mưa,sáng,50000,Banh xeo,Test/Banh xeo/531.jpg,không,không,Banh xeo,Banh khot:1;Banh canh:1;Bun dau mam tom:1
+dev-0100,warm,U038,,,,,,không,không,Banh bot loc;Banh can;Banh canh;Banh chung;Banh cuon;Banh duc;Banh mi;Banh trang nuong;Bun bo Hue;Bun mam;Bun thit nuong;Cao lau;Chao long;Mi quang;Pho,Banh xeo:1;Hu tieu:1
+dev-0101,scenario,U038,nóng,sáng,100000,Mi quang,Test/Mi quang/156.jpg,không,không,Mi quang,Bun bo Hue:1;Banh canh:1
+dev-0102,scenario,U038,lạnh,sáng,70000,Banh xeo,Test/Banh xeo/18.jpg,không,không,Banh xeo,Bun bo Hue:1;Mi quang:1
+dev-0103,scenario,U038,lạnh,tối,30000,,,không,không,,Banh canh:1;Bun dau mam tom:1;Banh xeo:1
+dev-0104,scenario,U038,nóng,tối,70000,Banh trang nuong,Test/Banh trang nuong/539.jpg,không,không,Banh trang nuong,Hu tieu:1
+dev-0105,scenario,U115,mưa,tối,30000,,,không,không,,Chao long:1;Banh cuon:1;Banh canh:1
+dev-0106,scenario,U115,mưa,ăn vặt,50000,,,không,không,,Bun bo Hue:1;Chao long:1;Banh cuon:1
+dev-0107,scenario,U115,mưa,sáng,30000,,,không,không,,Banh cuon:1;Banh canh:1;Chao long:1
+dev-0108,scenario,U115,mưa,tối,50000,Bun dau mam tom,Test/Bun dau mam tom/212.jpg,không,không,Bun dau mam tom,Pho:1;Chao long:1
+dev-0109,warm,U065,,,,,,không,không,Banh canh;Banh duc;Banh mi;Banh trang nuong;Banh xeo;Bun thit nuong;Canh chua;Cao lau;Chao long;Goi cuon;Hu tieu;Mi quang;Pho;Xoi xeo,Ca kho to:1
+dev-0110,scenario,U065,lạnh,tối,50000,,,không,không,,Hu tieu:1
+dev-0111,scenario,U065,mưa,sáng,30000,,,không,không,,Banh beo:1;Chao long:1;Banh cuon:1
+dev-0112,scenario,U065,lạnh,tối,30000,,,không,không,,Chao long:1;Bun dau mam tom:1
+dev-0113,scenario,U065,lạnh,trưa,50000,Banh beo,Test/Banh beo/643.jpg,không,không,Banh beo,Bun thit nuong:1;Bun dau mam tom:1;Ca kho to:1
+dev-0114,warm,U076,,,,,,có,không,Banh bot loc;Banh pia;Banh trang nuong;Banh xeo;Bun bo Hue;Bun dau mam tom;Canh chua;Com tam,Banh canh:2;Banh tet:1
+dev-0115,scenario,U076,lạnh,sáng,30000,,,có,không,,Banh canh:1;Banh gio:1
+dev-0116,scenario,U076,nóng,trưa,50000,,,có,không,,Mi quang:1;Bun dau mam tom:1
+dev-0117,scenario,U076,nóng,tối,30000,Mi quang,Test/Mi quang/281.jpg,có,không,Mi quang,Bun dau mam tom:1;Banh canh:1;Goi cuon:1
+dev-0118,scenario,U076,mưa,trưa,30000,Mi quang,Test/Mi quang/700.jpg,có,không,Mi quang,Bun dau mam tom:1;Banh xeo:1;Banh canh:1
+dev-0119,warm,U008,,,,,,không,không,Banh bot loc;Banh canh;Banh gio;Banh khot;Banh mi;Banh trang nuong;Bun dau mam tom;Bun mam;Bun rieu;Bun thit nuong;Ca kho to;Canh chua;Cao lau;Chao long;Com tam;Goi cuon;Nem chua;Pho,Banh beo:1;Hu tieu:1;Xoi xeo:1
+dev-0120,scenario,U008,lạnh,trưa,30000,Hu tieu,Test/Hu tieu/766.jpg,không,không,Hu tieu,Banh trang nuong:1
+dev-0121,scenario,U008,nóng,tối,70000,,,không,không,,Canh chua:1;Com tam:1;Bun thit nuong:1
+dev-0122,scenario,U008,nóng,sáng,50000,Nem chua,Test/Nem chua/409.jpg,không,không,Nem chua,Com tam:1
+dev-0123,scenario,U008,nóng,sáng,70000,,,không,không,,Canh chua:1;Xoi xeo:1;Banh cuon:1
+dev-0124,warm,U120,,,,,,không,không,Banh bot loc;Banh can;Banh chung;Banh cuon;Banh duc;Banh gio;Banh mi;Banh trang nuong;Banh xeo;Bun dau mam tom;Bun mam;Ca kho to;Chao long;Com tam;Goi cuon;Hu tieu;Xoi xeo,Banh khot:1;Bun thit nuong:1
+dev-0125,scenario,U120,nóng,ăn vặt,30000,Com tam,Test/Com tam/625.jpg,không,không,Com tam,Banh beo:1;Banh duc:1
+dev-0126,scenario,U120,nóng,trưa,30000,,,không,không,,Banh beo:1;Goi cuon:1;Banh tet:1
+dev-0127,scenario,U120,lạnh,tối,70000,Ca kho to,Test/Ca kho to/402.jpg,không,không,Ca kho to,Chao long:1;Hu tieu:1;Canh chua:1
+dev-0128,scenario,U120,nóng,sáng,30000,,,không,không,,Banh beo:1;Chao long:1;Banh canh:1
+dev-0129,warm,U101,,,,,,không,không,Banh bot loc;Banh canh;Banh chung;Banh duc;Banh mi;Banh tet;Banh trang nuong;Bun bo Hue;Bun dau mam tom;Ca kho to;Cao lau;Chao long;Goi cuon;Hu tieu;Mi quang;Nem chua;Pho,Banh beo:1;Xoi xeo:1
+dev-0130,scenario,U101,lạnh,sáng,50000,Bun thit nuong,Test/Bun thit nuong/266.jpg,không,không,Bun thit nuong,Bun bo Hue:1;Com tam:1
+dev-0131,scenario,U101,lạnh,tối,30000,Nem chua,Test/Nem chua/23.jpg,không,không,Nem chua,Chao long:1
+dev-0132,scenario,U101,lạnh,sáng,70000,,,không,không,,Bun bo Hue:1;Nem chua:1;Chao long:1
+dev-0133,scenario,U101,mưa,ăn vặt,70000,,,không,không,,Nem chua:1;Bun bo Hue:1;Banh beo:1
+dev-0134,warm,U058,,,,,,có,trứng,Banh beo;Banh canh;Banh chung;Banh cuon;Banh xeo;Bun bo Hue;Bun dau mam tom;Bun rieu;Canh chua;Goi cuon;Hu tieu,Banh tet:1;Pho:2
+dev-0135,scenario,U058,nóng,trưa,70000,,,có,trứng,,Goi cuon:1;Bun rieu:1;Bun bo Hue:1
+dev-0136,scenario,U058,lạnh,tối,30000,,,có,trứng,,Banh canh:1;Bun dau mam tom:1
+dev-0137,scenario,U058,mưa,tối,50000,Bun bo Hue,Test/Bun bo Hue/218.jpg,có,trứng,Bun bo Hue,Hu tieu:1;Banh canh:1;Bun rieu:1
+dev-0138,scenario,U058,mưa,tối,30000,,,có,trứng,,Banh canh:1;Banh xeo:1;Banh tet:1
+dev-0139,warm,U092,,,,,,không,không,Banh beo;Banh chung;Banh cuon;Banh gio;Banh tet;Banh trang nuong;Banh xeo;Bun bo Hue;Bun dau mam tom;Bun rieu;Bun thit nuong;Ca kho to;Com tam;Hu tieu;Mi quang;Nem chua,Banh canh:2;Banh pia:2;Goi cuon:2
+dev-0140,scenario,U092,mưa,tối,30000,Banh canh,Test/Banh canh/557.jpg,không,không,Banh canh,Chao long:1;Banh pia:1;Bun dau mam tom:1
+dev-0141,scenario,U092,lạnh,tối,30000,,,không,không,,Banh canh:1;Chao long:1;Xoi xeo:1
+dev-0142,scenario,U092,lạnh,trưa,50000,Banh pia,Test/Banh pia/443.jpg,không,không,Banh pia,Bun bo Hue:1;Mi quang:1
+dev-0143,scenario,U092,lạnh,trưa,50000,,,không,không,,Bun bo Hue:1;Cao lau:1;Ca kho to:1
+dev-0144,warm,U029,,,,,,không,không,Banh bot loc;Banh can;Banh cuon;Banh gio;Banh khot;Banh mi;Banh pia;Banh tet;Banh trang nuong;Bun bo Hue;Bun mam;Bun rieu;Bun thit nuong;Ca kho to;Canh chua;Chao long;Goi cuon;Nem chua,Banh beo:1
+dev-0145,scenario,U029,nóng,trưa,70000,Hu tieu,Test/Hu tieu/744.jpg,không,không,Hu tieu,Goi cuon:1
+dev-0146,scenario,U029,nóng,trưa,50000,Banh xeo,Test/Banh xeo/980.jpg,không,không,Banh xeo,Goi cuon:1;Com tam:1;Ca kho to:1
+dev-0147,scenario,U029,mưa,tối,30000,Banh khot,Test/Banh khot/561.jpg,không,không,Banh khot,Banh xeo:1
+dev-0148,scenario,U029,mưa,sáng,50000,Banh xeo,Test/Banh xeo/455.jpg,không,không,Banh xeo,Banh mi:1;Banh khot:1
+dev-0149,warm,U117,,,,,,không,đậu phộng,Banh bot loc;Banh can;Banh cuon;Banh gio;Banh mi;Banh pia;Banh tet;Bun bo Hue;Bun dau mam tom;Bun rieu;Ca kho to;Canh chua;Com tam;Nem chua,Banh trang nuong:2;Cao lau:2
+dev-0150,scenario,U117,lạnh,ăn vặt,50000,,,không,đậu phộng,,Nem chua:1;Cao lau:1
+dev-0151,scenario,U117,mưa,sáng,70000,,,không,đậu phộng,,Banh cuon:1;Bun bo Hue:1
+dev-0152,scenario,U117,nóng,trưa,100000,Bun bo Hue,Test/Bun bo Hue/674.jpg,không,đậu phộng,Bun bo Hue,Cao lau:1;Banh cuon:1
+dev-0153,scenario,U117,mưa,trưa,70000,Bun rieu,Test/Bun rieu/485.jpg,không,đậu phộng,Bun rieu,Bun bo Hue:1;Cao lau:1
+dev-0154,warm,U007,,,,,,không,không,Banh beo;Banh bot loc;Banh canh;Banh chung;Banh cuon;Banh duc;Banh mi;Banh trang nuong;Banh xeo;Bun bo Hue;Bun mam;Bun thit nuong;Ca kho to;Cao lau;Pho;Xoi xeo,Bun rieu:1;Chao long:2;Hu tieu:1
+dev-0155,scenario,U007,nóng,trưa,70000,Banh gio,Test/Banh gio/78.jpg,không,không,Banh gio,Bun dau mam tom:1;Banh xeo:1
+dev-0156,scenario,U007,nóng,trưa,30000,,,không,không,,Bun dau mam tom:1;Banh xeo:1;Banh tet:1
+dev-0157,scenario,U007,mưa,sáng,30000,Pho,Test/Pho/495.jpg,không,không,Pho,Banh canh:1;Banh mi:1
+dev-0158,scenario,U007,mưa,sáng,30000,Banh mi,Test/Banh mi/580.jpg,không,không,Banh mi,Banh cuon:1;Banh tet:1
+dev-0159,warm,U113,,,,,,không,không,Banh beo;Banh bot loc;Banh chung;Banh cuon;Banh duc;Banh khot;Bun bo Hue;Bun dau mam tom;Bun rieu;Ca kho to;Cao lau;Chao long;Goi cuon;Pho;Xoi xeo,Bun thit nuong:2
+dev-0160,scenario,U113,mưa,sáng,100000,Banh cuon,Test/Banh cuon/946.jpg,không,không,Banh cuon,Bun bo Hue:1;Banh beo:1;Banh chung:1
+dev-0161,scenario,U113,mưa,tối,30000,Bun dau mam tom,Test/Bun dau mam tom/637.jpg,không,không,Bun dau mam tom,Banh xeo:1
+dev-0162,scenario,U113,nóng,tối,100000,Bun dau mam tom,Test/Bun dau mam tom/433.jpg,không,không,Bun dau mam tom,Bun thit nuong:1;Ca kho to:1;Hu tieu:1
+dev-0163,scenario,U113,lạnh,tối,70000,,,không,không,,Bun dau mam tom:1;Bun mam:1;Ca kho to:1
+dev-0164,warm,U106,,,,,,không,hải sản,Banh chung;Banh cuon;Banh duc;Banh gio;Banh mi;Chao long;Com tam;Nem chua;Xoi xeo,Bun thit nuong:1;Pho:1
+dev-0165,scenario,U106,mưa,trưa,50000,Pho,Test/Pho/710.jpg,không,hải sản,Pho,Cao lau:1;Chao long:1;Bun thit nuong:1
+dev-0166,scenario,U106,nóng,tối,50000,Chao long,Test/Chao long/94.jpg,không,hải sản,Chao long,Bun thit nuong:1;Pho:1
+dev-0167,scenario,U106,lạnh,trưa,50000,,,không,hải sản,,Chao long:1;Pho:1
+dev-0168,scenario,U106,mưa,sáng,70000,,,không,hải sản,,Chao long:1;Pho:1;Banh cuon:1
+dev-0169,scenario,U134,lạnh,trưa,100000,,,không,hải sản,,Chao long:1;Banh chung:1
+dev-0170,scenario,U134,lạnh,trưa,50000,,,không,hải sản,,Pho:1;Chao long:1;Bun thit nuong:1
+dev-0171,scenario,U134,lạnh,sáng,70000,Nem chua,Test/Nem chua/373.jpg,không,hải sản,Nem chua,Chao long:1;Pho:1;Banh cuon:1
+dev-0172,scenario,U134,mưa,sáng,70000,,,không,hải sản,,Chao long:1;Pho:1;Banh cuon:1
+dev-0173,warm,U035,,,,,,không,không,Banh beo;Banh chung;Banh cuon;Banh gio;Banh khot;Banh tet;Banh trang nuong;Bun bo Hue;Ca kho to;Canh chua;Cao lau;Chao long;Com tam;Hu tieu;Pho;Xoi xeo,Bun dau mam tom:2;Bun thit nuong:1
+dev-0174,scenario,U035,lạnh,tối,30000,Chao long,Test/Chao long/852.jpg,không,không,Chao long,Bun dau mam tom:1;Banh beo:1;Banh canh:1
+dev-0175,scenario,U035,lạnh,trưa,50000,Bun bo Hue,Test/Bun bo Hue/136.jpg,không,không,Bun bo Hue,Bun dau mam tom:1;Ca kho to:1
+dev-0176,scenario,U035,lạnh,tối,100000,Bun thit nuong,Test/Bun thit nuong/452.jpg,không,không,Bun thit nuong,Bun dau mam tom:1;Hu tieu:1;Chao long:1
+dev-0177,scenario,U035,mưa,ăn vặt,30000,Chao long,Test/Chao long/80.jpg,không,không,Chao long,Banh beo:1;Bun dau mam tom:1;Banh bot loc:1
+dev-0178,warm,U062,,,,,,không,không,Banh beo;Banh bot loc;Banh can;Banh chung;Banh gio;Banh trang nuong;Bun bo Hue;Bun dau mam tom;Bun mam;Bun rieu;Bun thit nuong;Ca kho to;Canh chua;Cao lau;Chao long;Goi cuon;Hu tieu;Pho;Xoi xeo,Banh cuon:2;Nem chua:2
+dev-0179,scenario,U062,nóng,trưa,50000,,,không,không,,Nem chua:1
+dev-0180,scenario,U062,nóng,ăn vặt,50000,Bun dau mam tom,Test/Bun dau mam tom/264.jpg,không,không,Bun dau mam tom,Nem chua:1;Banh mi:1;Banh pia:1
+dev-0181,scenario,U062,lạnh,trưa,50000,Banh mi,Test/Banh mi/816.jpg,không,không,Banh mi,Bun bo Hue:1
+dev-0182,scenario,U062,lạnh,tối,100000,Banh khot,Test/Banh khot/810.jpg,không,không,Banh khot,Bun dau mam tom:1;Ca kho to:1

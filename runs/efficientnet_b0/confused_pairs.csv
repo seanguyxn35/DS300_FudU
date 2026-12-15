@@ -1,0 +1,160 @@
+﻿mon_a,mon_b,tong,a_thanh_b,b_thanh_a
+Bánh canh,Hủ tiếu,28,18,10
+Bún bò Huế,Phở,23,15,8
+Bún bò Huế,Bún riêu,19,6,13
+Bánh chưng,Bánh tét,18,8,10
+Bánh canh,Bún bò Huế,16,6,10
+Bánh căn,Bánh khọt,12,7,5
+Bánh đúc,Bánh giò,11,5,6
+Bánh bèo,Bánh bột lọc,10,3,7
+Hủ tiếu,Phở,10,7,3
+Bánh tráng nướng,Bánh xèo,9,2,7
+Gỏi cuốn,Nem chua,9,5,4
+Bánh cuốn,Bánh đúc,8,5,3
+Bánh canh,Phở,8,4,4
+Bánh bèo,Bánh đúc,8,5,3
+Bánh canh,Bún riêu,7,1,6
+Bánh canh,Bún mắm,6,5,1
+Bún mắm,Canh chua,6,3,3
+Bún riêu,Canh chua,6,1,5
+Bún bò Huế,Bún mắm,6,2,4
+Cao lầu,Mì Quảng,6,2,4
+Bún riêu,Hủ tiếu,6,2,4
+Bánh bột lọc,Nem chua,5,4,1
+Bánh bột lọc,Bánh cuốn,5,2,3
+Bún mắm,Hủ tiếu,5,2,3
+Bún thịt nướng,Cơm tấm,5,2,3
+Bún bò Huế,Hủ tiếu,5,1,4
+Bún thịt nướng,Cao lầu,4,2,2
+Bún bò Huế,Canh chua,4,3,1
+Bánh tét,Nem chua,4,2,2
+Bánh cuốn,Bánh giò,4,4,0
+Bánh canh,Mì Quảng,4,2,2
+Bánh khọt,Bánh xèo,4,3,1
+Bánh đúc,Nem chua,4,2,2
+Bánh canh,Canh chua,4,1,3
+Cá kho tộ,Canh chua,3,1,2
+Bánh đúc,Bánh tráng nướng,3,3,0
+Bún bò Huế,Cháo lòng,3,2,1
+Bánh cuốn,Gỏi cuốn,3,2,1
+Bánh căn,Bánh xèo,3,2,1
+Bánh bột lọc,Bún thịt nướng,3,3,0
+Bánh bột lọc,Bánh đúc,3,2,1
+Bún mắm,Phở,3,1,2
+Cháo lòng,Hủ tiếu,3,1,2
+Bún mắm,Bún riêu,3,3,0
+Bánh mì,Bánh xèo,3,0,3
+Bánh canh,Cháo lòng,3,0,3
+Bánh xèo,Cơm tấm,2,2,0
+Bánh bèo,Bánh tráng nướng,2,1,1
+Bánh bột lọc,Bánh tráng nướng,2,2,0
+Bánh bột lọc,Bánh canh,2,2,0
+Bánh bột lọc,Cá kho tộ,2,1,1
+Bánh bột lọc,Hủ tiếu,2,1,1
+Bánh canh,Bánh đúc,2,1,1
+Bánh căn,Cơm tấm,2,2,0
+Bún bò Huế,Cao lầu,2,2,0
+Bún thịt nướng,Nem chua,2,1,1
+Bún thịt nướng,Mì Quảng,2,1,1
+Bún riêu,Phở,2,2,0
+Bánh xèo,Bún bò Huế,2,2,0
+Bánh xèo,Cá kho tộ,2,1,1
+Bánh tráng nướng,Nem chua,2,1,1
+Bún bò Huế,Bún thịt nướng,2,1,1
+Bún riêu,Cá kho tộ,2,2,0
+Bún bò Huế,Mì Quảng,2,2,0
+Bánh đúc,Bún thịt nướng,2,1,1
+Bánh giò,Xôi xéo,2,2,0
+Bánh giò,Bánh tét,2,0,2
+Bánh cuốn,Nem chua,2,2,0
+Bánh đúc,Xôi xéo,2,1,1
+Bánh pía,Bánh tráng nướng,2,0,2
+Bánh mì,Cơm tấm,2,2,0
+Bánh đúc,Bún bò Huế,2,1,1
+Bánh chưng,Bánh tráng nướng,2,1,1
+Bánh canh,Cá kho tộ,2,2,0
+Bánh chưng,Nem chua,2,1,1
+Bánh đúc,Bún riêu,2,0,2
+Canh chua,Phở,2,0,2
+Hủ tiếu,Mì Quảng,2,2,0
+Bánh bột lọc,Bún đậu mắm tôm,1,1,0
+Bánh canh,Bánh khọt,1,0,1
+Bánh canh,Bánh cuốn,1,0,1
+Bánh canh,Bánh chưng,1,1,0
+Bánh căn,Xôi xéo,1,1,0
+Bánh căn,Bún mắm,1,1,0
+Bánh căn,Bánh canh,1,1,0
+Bánh căn,Bánh cuốn,1,1,0
+Bánh căn,Bánh đúc,1,0,1
+Bánh bèo,Cơm tấm,1,1,0
+Bánh bèo,Bánh xèo,1,0,1
+Bánh bèo,Bánh giò,1,1,0
+Bánh bèo,Bánh cuốn,1,1,0
+Bánh bột lọc,Bánh giò,1,1,0
+Bánh bột lọc,Bánh pía,1,1,0
+Bánh bột lọc,Bánh tét,1,0,1
+Bánh chưng,Bún riêu,1,0,1
+Bánh pía,Bánh xèo,1,1,0
+Bánh mì,Hủ tiếu,1,0,1
+Bánh mì,Gỏi cuốn,1,0,1
+Bánh mì,Cao lầu,1,1,0
+Bánh mì,Bún đậu mắm tôm,1,1,0
+Bánh mì,Canh chua,1,1,0
+Bánh mì,Bánh pía,1,1,0
+Bánh mì,Bánh tráng nướng,1,0,1
+Bánh khọt,Bánh mì,1,0,1
+Bánh khọt,Bánh tét,1,1,0
+Bánh khọt,Cháo lòng,1,0,1
+Bánh khọt,Cao lầu,1,0,1
+Bánh giò,Bánh khọt,1,0,1
+Bánh đúc,Gỏi cuốn,1,1,0
+Bánh giò,Cá kho tộ,1,1,0
+Bánh giò,Nem chua,1,1,0
+Bánh đúc,Bún đậu mắm tôm,1,0,1
+Bánh đúc,Bánh pía,1,1,0
+Bánh đúc,Cháo lòng,1,0,1
+Bánh đúc,Cơm tấm,1,1,0
+Bánh canh,Bánh xèo,1,0,1
+Bánh chưng,Bánh mì,1,0,1
+Bánh chưng,Phở,1,0,1
+Bánh chưng,Cá kho tộ,1,0,1
+Bánh cuốn,Bánh pía,1,1,0
+Bánh cuốn,Bánh khọt,1,1,0
+Bánh chưng,Cháo lòng,1,0,1
+Bánh cuốn,Bánh tét,1,1,0
+Bánh cuốn,Cá kho tộ,1,1,0
+Bánh cuốn,Bún bò Huế,1,1,0
+Bánh cuốn,Hủ tiếu,1,0,1
+Bánh đúc,Bánh mì,1,0,1
+Bánh canh,Bún thịt nướng,1,1,0
+Bánh chưng,Bánh giò,1,0,1
+Bánh xèo,Gỏi cuốn,1,0,1
+Bún bò Huế,Cá kho tộ,1,1,0
+Bánh xèo,Xôi xéo,1,1,0
+Bánh xèo,Phở,1,1,0
+Bánh tét,Bánh xèo,1,0,1
+Bánh pía,Gỏi cuốn,1,1,0
+Bánh tét,Xôi xéo,1,1,0
+Bánh tét,Mì Quảng,1,1,0
+Bánh tét,Gỏi cuốn,1,1,0
+Bánh tét,Cá kho tộ,1,0,1
+Bánh pía,Nem chua,1,0,1
+Bánh tráng nướng,Cá kho tộ,1,1,0
+Bánh tráng nướng,Cơm tấm,1,0,1
+Bánh tráng nướng,Xôi xéo,1,1,0
+Bún mắm,Bún thịt nướng,1,1,0
+Bún bò Huế,Xôi xéo,1,1,0
+Bún thịt nướng,Hủ tiếu,1,0,1
+Bún riêu,Bún thịt nướng,1,0,1
+Bún mắm,Cháo lòng,1,1,0
+Bún riêu,Mì Quảng,1,0,1
+Bún mắm,Mì Quảng,1,0,1
+Canh chua,Nem chua,1,1,0
+Cháo lòng,Phở,1,0,1
+Bún thịt nướng,Phở,1,1,0
+Canh chua,Gỏi cuốn,1,1,0
+Cơm tấm,Hủ tiếu,1,0,1
+Gỏi cuốn,Hủ tiếu,1,0,1
+Cơm tấm,Xôi xéo,1,1,0
+Cơm tấm,Mì Quảng,1,1,0
+Gỏi cuốn,Xôi xéo,1,0,1

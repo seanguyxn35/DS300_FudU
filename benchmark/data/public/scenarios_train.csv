@@ -1,0 +1,301 @@
+﻿user_id,thoi_tiet,bua,ngan_sach,anchor_label,chon
+U109,nóng,tối,70000,Chao long,Bun dau mam tom;Canh chua
+U109,lạnh,trưa,50000,Banh canh,Bun rieu;Bun bo Hue;Ca kho to
+U109,lạnh,sáng,50000,,Chao long;Banh chung;Xoi xeo
+U109,mưa,sáng,70000,,Chao long;Bun bo Hue;Banh canh
+U110,lạnh,sáng,70000,,Bun bo Hue;Banh canh
+U110,mưa,tối,50000,,Banh canh
+U110,lạnh,trưa,30000,Bun bo Hue,Banh tet;Banh chung;Banh canh
+U110,nóng,tối,70000,Bun rieu,Pho;Com tam;Hu tieu
+U128,mưa,sáng,30000,,Banh canh;Banh cuon;Xoi xeo
+U128,mưa,tối,70000,,Banh canh;Bun bo Hue;Canh chua
+U128,lạnh,tối,30000,,Banh canh;Banh trang nuong
+U128,lạnh,trưa,50000,,Bun bo Hue
+U138,lạnh,tối,100000,,Bun mam;Banh can;Hu tieu
+U138,mưa,sáng,100000,Banh xeo,Bun mam
+U138,mưa,sáng,30000,Banh xeo,Banh canh;Banh mi;Banh gio
+U138,nóng,sáng,30000,Mi quang,Xoi xeo
+U125,nóng,sáng,70000,Bun dau mam tom,Bun rieu;Bun bo Hue;Hu tieu
+U125,nóng,trưa,30000,Banh canh,Bun dau mam tom;Banh xeo;Nem chua
+U125,nóng,tối,30000,Bun dau mam tom,Banh canh;Chao long;Banh trang nuong
+U125,lạnh,trưa,100000,,Bun rieu;Bun dau mam tom;Bun bo Hue
+U077,mưa,sáng,50000,Bun mam,Banh canh;Bun bo Hue;Bun rieu
+U077,nóng,tối,50000,,Banh canh;Ca kho to;Canh chua
+U077,lạnh,trưa,30000,,Banh tet;Banh cuon;Bun dau mam tom
+U077,nóng,trưa,100000,,Ca kho to
+U056,lạnh,tối,70000,Banh beo,Ca kho to;Chao long;Bun dau mam tom
+U056,lạnh,trưa,70000,Chao long,Bun bo Hue;Ca kho to;Bun dau mam tom
+U056,mưa,sáng,70000,Bun bo Hue,Banh beo;Banh canh
+U056,nóng,tối,30000,Ca kho to,Bun dau mam tom;Chao long;Banh canh
+U149,mưa,sáng,100000,Banh chung,Banh cuon;Xoi xeo
+U149,nóng,trưa,30000,,Banh cuon;Banh xeo
+U149,nóng,trưa,30000,Nem chua,Banh cuon
+U149,lạnh,tối,100000,,Banh xeo;Banh chung;Com tam
+U019,lạnh,tối,50000,,Bun dau mam tom;Ca kho to
+U019,mưa,tối,30000,Banh khot,Bun dau mam tom;Banh xeo;Banh beo
+U019,nóng,trưa,30000,Banh beo,Bun dau mam tom;Banh xeo;Goi cuon
+U019,nóng,sáng,70000,,Bun dau mam tom
+U088,nóng,trưa,30000,Bun bo Hue,Banh beo;Bun dau mam tom
+U088,lạnh,trưa,30000,Hu tieu,Bun dau mam tom;Banh beo;Banh xeo
+U088,lạnh,ăn vặt,70000,Banh xeo,Banh beo;Banh khot;Ca kho to
+U088,nóng,tối,30000,Hu tieu,Banh beo
+U081,mưa,tối,50000,,Hu tieu;Com tam;Banh xeo
+U081,mưa,trưa,50000,,Com tam;Hu tieu;Banh xeo
+U081,mưa,trưa,50000,Banh trang nuong,Com tam
+U081,lạnh,ăn vặt,70000,,Banh gio;Banh trang nuong;Banh beo
+U102,mưa,trưa,50000,Chao long,Bun thit nuong;Com tam;Pho
+U102,nóng,trưa,50000,,Com tam;Bun thit nuong;Banh tet
+U102,mưa,sáng,30000,Chao long,Banh tet
+U102,nóng,tối,100000,,Bun thit nuong;Chao long;Pho
+U055,nóng,ăn vặt,100000,Banh trang nuong,Nem chua;Banh khot;Banh beo
+U055,nóng,tối,50000,Bun thit nuong,Canh chua;Bun dau mam tom;Com tam
+U055,nóng,trưa,100000,,Bun thit nuong;Bun dau mam tom;Canh chua
+U055,mưa,sáng,50000,,Banh beo;Bun bo Hue
+U072,lạnh,trưa,30000,,Banh chung;Bun dau mam tom;Banh pia
+U072,mưa,tối,30000,Bun mam,Banh canh;Chao long;Bun dau mam tom
+U072,mưa,sáng,30000,Banh canh,Chao long;Banh cuon
+U072,mưa,tối,30000,,Banh canh;Chao long;Banh xeo
+U099,lạnh,tối,30000,,Banh canh;Bun dau mam tom;Banh xeo
+U099,nóng,sáng,30000,,Banh chung;Banh cuon
+U099,mưa,ăn vặt,50000,,Banh gio;Bun rieu
+U099,lạnh,tối,50000,Banh canh,Bun dau mam tom;Bun rieu
+U010,mưa,sáng,50000,,Banh cuon;Pho;Banh tet
+U010,nóng,trưa,30000,Pho,Banh cuon;Banh tet;Banh chung
+U010,lạnh,tối,100000,Bun thit nuong,Pho;Banh cuon
+U010,mưa,trưa,100000,Banh cuon,Banh tet;Bun thit nuong;Banh chung
+U090,nóng,sáng,30000,Banh trang nuong,Banh cuon;Xoi xeo;Banh beo
+U090,mưa,tối,100000,Banh trang nuong,Pho;Bun thit nuong;Canh chua
+U090,nóng,sáng,100000,Banh cuon,Bun thit nuong;Xoi xeo;Hu tieu
+U090,nóng,tối,70000,,Bun thit nuong;Com tam;Canh chua
+U032,nóng,trưa,50000,Bun dau mam tom,Banh tet;Banh xeo;Bun rieu
+U032,mưa,trưa,100000,,Banh xeo;Banh tet
+U032,lạnh,ăn vặt,50000,Mi quang,Banh trang nuong;Nem chua;Banh khot
+U032,mưa,sáng,50000,,Banh gio;Bun rieu;Banh tet
+U129,nóng,tối,50000,Mi quang,Ca kho to;Goi cuon;Cao lau
+U129,lạnh,ăn vặt,70000,,Banh trang nuong;Banh gio;Mi quang
+U129,nóng,ăn vặt,70000,,Goi cuon;Banh trang nuong;Banh pia
+U129,mưa,trưa,70000,,Mi quang;Bun mam
+U011,lạnh,sáng,30000,,Chao long;Banh mi
+U011,lạnh,trưa,100000,,Banh chung;Chao long;Bun dau mam tom
+U011,lạnh,sáng,30000,Pho,Chao long;Banh cuon
+U011,lạnh,tối,70000,,Chao long;Pho
+U079,lạnh,tối,50000,,Chao long
+U079,mưa,trưa,30000,,Nem chua
+U079,nóng,trưa,100000,Banh gio,Bun thit nuong;Banh chung;Banh tet
+U079,nóng,sáng,30000,,Banh chung;Chao long;Nem chua
+U063,nóng,sáng,70000,Banh gio,Hu tieu
+U063,lạnh,ăn vặt,30000,,Banh beo;Banh trang nuong;Banh mi
+U063,nóng,sáng,50000,,Hu tieu
+U063,lạnh,ăn vặt,30000,Hu tieu,Banh beo;Chao long;Banh trang nuong
+U085,lạnh,tối,50000,,Banh canh;Pho;Bun dau mam tom
+U085,lạnh,trưa,50000,Banh canh,Bun bo Hue;Mi quang;Bun dau mam tom
+U085,mưa,tối,50000,,Banh canh;Pho
+U085,mưa,trưa,50000,,Bun rieu
+U015,mưa,sáng,70000,,Banh canh;Bun mam;Banh cuon
+U015,nóng,tối,100000,,Ca kho to;Bun mam;Goi cuon
+U015,mưa,trưa,100000,,Bun mam
+U015,lạnh,tối,50000,Bun thit nuong,Ca kho to;Hu tieu;Banh canh
+U141,mưa,tối,50000,Hu tieu,Pho;Com tam;Bun rieu
+U141,mưa,sáng,50000,Xoi xeo,Com tam;Banh tet
+U141,nóng,ăn vặt,100000,,Goi cuon;Banh mi
+U141,nóng,tối,50000,Banh tet,Hu tieu;Xoi xeo;Com tam
+U082,lạnh,tối,70000,,Chao long
+U082,nóng,tối,100000,,Ca kho to;Chao long
+U082,lạnh,trưa,50000,,Ca kho to;Banh chung;Bun dau mam tom
+U082,lạnh,sáng,100000,Banh cuon,Chao long;Banh canh;Banh chung
+U048,lạnh,sáng,30000,,Banh cuon;Banh chung
+U048,mưa,trưa,70000,,Bun mam;Ca kho to
+U048,lạnh,tối,70000,,Bun mam;Ca kho to;Banh pia
+U048,nóng,sáng,50000,,Banh khot;Banh cuon;Hu tieu
+U013,mưa,trưa,100000,,Ca kho to;Bun dau mam tom
+U013,nóng,trưa,70000,Banh khot,Bun dau mam tom;Ca kho to;Banh xeo
+U013,nóng,ăn vặt,30000,,Banh pia;Banh beo
+U013,mưa,sáng,70000,Ca kho to,Banh beo;Banh khot;Chao long
+U052,mưa,sáng,30000,,Chao long;Nem chua
+U052,mưa,tối,50000,Chao long,Bun bo Hue;Cao lau;Ca kho to
+U052,mưa,sáng,70000,Chao long,Bun bo Hue;Banh cuon;Banh canh
+U052,nóng,ăn vặt,30000,,Nem chua;Banh trang nuong;Chao long
+U018,lạnh,tối,100000,,Com tam;Chao long
+U018,nóng,trưa,30000,,Banh tet
+U018,nóng,tối,100000,Banh gio,Banh tet
+U018,lạnh,tối,70000,Banh cuon,Chao long;Banh mi;Banh chung
+U020,lạnh,sáng,70000,,Banh gio;Banh cuon;Xoi xeo
+U020,nóng,tối,70000,,Canh chua;Com tam;Bun thit nuong
+U020,nóng,sáng,70000,,Xoi xeo;Banh cuon;Com tam
+U020,mưa,ăn vặt,70000,Nem chua,Banh trang nuong;Banh pia
+U123,lạnh,sáng,70000,Banh xeo,Banh gio;Hu tieu;Banh beo
+U123,nóng,ăn vặt,50000,Goi cuon,Banh mi;Banh bot loc
+U123,nóng,sáng,70000,Banh mi,Com tam
+U123,mưa,sáng,100000,Com tam,Banh xeo
+U107,mưa,sáng,100000,,Hu tieu;Bun mam;Banh khot
+U107,mưa,tối,100000,Ca kho to,Bun mam;Hu tieu;Bun dau mam tom
+U107,nóng,sáng,100000,,Hu tieu;Banh khot;Banh beo
+U107,lạnh,tối,100000,,Bun dau mam tom;Bun mam
+U131,mưa,tối,50000,Goi cuon,Banh xeo;Hu tieu
+U131,lạnh,sáng,50000,Xoi xeo,Banh cuon;Banh tet;Banh chung
+U131,mưa,tối,50000,,Banh xeo
+U131,mưa,tối,70000,,Bun mam;Banh cuon;Com tam
+U017,nóng,sáng,100000,Pho,Hu tieu;Chao long;Ca kho to
+U017,mưa,ăn vặt,70000,Banh beo,Hu tieu;Bun dau mam tom;Banh khot
+U017,lạnh,trưa,70000,Bun thit nuong,Bun dau mam tom;Canh chua
+U017,lạnh,trưa,50000,Ca kho to,Bun dau mam tom;Canh chua;Hu tieu
+U078,mưa,tối,50000,,Banh xeo;Hu tieu
+U078,mưa,tối,100000,,Banh xeo
+U078,mưa,sáng,70000,Banh xeo,Banh mi
+U078,mưa,trưa,50000,Banh xeo,Banh tet
+U139,nóng,sáng,50000,Bun rieu,Mi quang;Banh chung;Xoi xeo
+U139,nóng,sáng,100000,,Mi quang;Bun bo Hue
+U139,mưa,tối,50000,,Nem chua;Mi quang
+U139,lạnh,sáng,100000,Banh trang nuong,Mi quang;Banh chung
+U143,lạnh,sáng,50000,,Banh cuon;Bun bo Hue;Pho
+U143,mưa,trưa,100000,,Bun bo Hue;Bun mam
+U143,nóng,tối,100000,Banh cuon,Cao lau;Bun thit nuong;Banh tet
+U143,lạnh,tối,100000,,Banh cuon;Bun mam
+U127,nóng,sáng,50000,Bun bo Hue,Hu tieu;Banh beo;Bun thit nuong
+U127,mưa,trưa,100000,,Canh chua;Ca kho to
+U127,nóng,tối,50000,,Ca kho to;Canh chua;Bun thit nuong
+U127,nóng,tối,50000,,Canh chua;Bun thit nuong;Com tam
+U045,mưa,trưa,50000,,Bun bo Hue;Cao lau
+U045,mưa,trưa,30000,Bun bo Hue,Banh canh;Banh chung;Chao long
+U045,lạnh,trưa,70000,,Bun mam;Bun bo Hue
+U045,nóng,tối,70000,Nem chua,Bun thit nuong;Cao lau;Ca kho to
+U006,mưa,tối,100000,Com tam,Pho;Canh chua
+U006,mưa,tối,70000,,Hu tieu;Cao lau;Banh canh
+U006,mưa,tối,70000,Com tam,Hu tieu;Pho
+U006,mưa,ăn vặt,30000,,Nem chua;Banh tet;Banh canh
+U039,nóng,trưa,70000,Bun bo Hue,Bun rieu
+U039,mưa,trưa,50000,Xoi xeo,Bun rieu;Bun bo Hue;Cao lau
+U039,nóng,sáng,50000,,Banh cuon;Bun rieu;Hu tieu
+U039,lạnh,tối,30000,,Xoi xeo;Banh trang nuong;Nem chua
+U049,mưa,sáng,50000,Banh cuon,Banh tet;Banh mi
+U049,mưa,ăn vặt,50000,Banh cuon,Banh mi;Banh gio;Banh tet
+U049,mưa,sáng,70000,Pho,Banh tet;Banh mi
+U049,lạnh,trưa,50000,,Banh tet;Goi cuon
+U130,lạnh,tối,30000,,Banh canh;Chao long
+U130,lạnh,tối,50000,Chao long,Pho;Banh canh;Canh chua
+U130,nóng,sáng,30000,Banh cuon,Banh tet;Banh mi
+U130,lạnh,sáng,30000,Pho,Chao long
+U071,mưa,tối,100000,,Bun mam;Bun dau mam tom;Hu tieu
+U071,lạnh,ăn vặt,100000,,Banh khot;Banh beo;Bun mam
+U071,nóng,trưa,70000,,Bun mam;Bun dau mam tom;Ca kho to
+U071,mưa,sáng,50000,Bun mam,Bun bo Hue;Banh khot;Hu tieu
+U103,nóng,tối,70000,,Chao long
+U103,nóng,tối,30000,Banh gio,Bun dau mam tom;Banh xeo;Chao long
+U103,mưa,tối,100000,Nem chua,Banh xeo
+U103,nóng,tối,50000,,Banh xeo;Hu tieu;Chao long
+U061,nóng,sáng,100000,,Bun bo Hue;Banh trang nuong;Chao long
+U061,lạnh,sáng,50000,,Banh trang nuong;Bun bo Hue;Xoi xeo
+U061,lạnh,trưa,30000,,Banh trang nuong;Nem chua;Banh chung
+U061,lạnh,ăn vặt,50000,Chao long,Banh trang nuong;Nem chua;Banh duc
+U108,mưa,trưa,30000,,Goi cuon
+U108,nóng,ăn vặt,100000,Banh trang nuong,Banh mi;Banh duc
+U108,lạnh,trưa,70000,Bun thit nuong,Com tam;Pho
+U108,nóng,ăn vặt,50000,,Goi cuon;Nem chua;Banh beo
+U051,mưa,sáng,100000,Banh chung,Chao long;Bun bo Hue;Banh cuon
+U051,lạnh,tối,100000,Chao long,Bun dau mam tom;Bun mam;Ca kho to
+U051,lạnh,trưa,100000,,Bun mam;Bun bo Hue;Chao long
+U051,lạnh,tối,50000,,Chao long;Bun dau mam tom;Ca kho to
+U087,nóng,tối,70000,,Bun dau mam tom
+U087,mưa,tối,50000,Chao long,Banh beo;Banh xeo
+U087,nóng,tối,50000,Chao long,Banh can;Bun dau mam tom;Ca kho to
+U087,nóng,trưa,50000,Nem chua,Com tam;Bun dau mam tom;Bun thit nuong
+U147,nóng,trưa,100000,Pho,Bun thit nuong;Chao long;Nem chua
+U147,lạnh,sáng,30000,,Chao long;Banh chung;Banh gio
+U147,nóng,trưa,50000,,Bun thit nuong;Nem chua;Banh chung
+U147,mưa,sáng,70000,,Pho;Chao long;Nem chua
+U069,nóng,tối,30000,Bun thit nuong,Banh cuon;Chao long
+U069,lạnh,tối,30000,Banh duc,Chao long;Banh cuon;Bun dau mam tom
+U069,nóng,sáng,50000,Banh cuon,Hu tieu;Com tam
+U069,nóng,trưa,50000,Hu tieu,Bun thit nuong;Canh chua;Com tam
+U135,mưa,trưa,100000,,Bun mam;Goi cuon;Com tam
+U135,lạnh,sáng,30000,Bun rieu,Banh chung
+U135,lạnh,sáng,50000,Banh cuon,Bun bo Hue;Com tam;Banh chung
+U135,lạnh,tối,30000,,Nem chua;Goi cuon
+U145,lạnh,trưa,30000,,Bun dau mam tom
+U145,nóng,sáng,50000,Ca kho to,Banh khot;Bun dau mam tom;Banh beo
+U145,lạnh,sáng,50000,,Bun dau mam tom
+U145,nóng,trưa,70000,Bun dau mam tom,Bun mam;Ca kho to;Banh khot
+U026,nóng,trưa,50000,,Goi cuon;Banh tet;Mi quang
+U026,nóng,trưa,50000,Banh tet,Goi cuon
+U026,nóng,sáng,50000,Banh tet,Mi quang;Goi cuon;Banh mi
+U026,mưa,sáng,50000,,Pho;Bun bo Hue;Banh tet
+U097,nóng,sáng,30000,Bun bo Hue,Banh beo;Banh cuon
+U097,nóng,tối,70000,,Bun dau mam tom;Banh beo;Banh cuon
+U097,nóng,tối,70000,Bun bo Hue,Bun dau mam tom;Banh canh
+U097,mưa,tối,70000,Bun bo Hue,Bun dau mam tom
+U004,lạnh,tối,70000,,Pho;Canh chua;Banh canh
+U004,nóng,tối,100000,Canh chua,Bun thit nuong;Banh can;Hu tieu
+U004,lạnh,trưa,50000,,Ca kho to;Bun bo Hue;Banh cuon
+U004,lạnh,ăn vặt,70000,Canh chua,Banh beo;Banh duc;Nem chua
+U036,mưa,trưa,30000,,Bun dau mam tom;Banh xeo
+U036,lạnh,trưa,100000,Bun dau mam tom,Bun mam;Bun rieu
+U036,nóng,tối,70000,,Bun dau mam tom
+U036,nóng,trưa,30000,Banh mi,Banh tet;Bun dau mam tom;Goi cuon
+U100,lạnh,trưa,30000,,Bun dau mam tom
+U100,lạnh,sáng,50000,Banh gio,Banh mi
+U100,nóng,sáng,50000,,Banh khot;Bun dau mam tom
+U100,lạnh,trưa,50000,Banh xeo,Bun dau mam tom;Banh khot;Ca kho to
+U034,mưa,tối,100000,,Banh xeo;Hu tieu
+U034,nóng,trưa,30000,Banh cuon,Banh tet;Banh chung;Goi cuon
+U034,nóng,tối,70000,Banh trang nuong,Com tam
+U034,mưa,trưa,30000,,Banh xeo;Banh tet;Bun dau mam tom
+U136,mưa,trưa,50000,Banh cuon,Pho;Com tam
+U136,mưa,sáng,50000,Banh cuon,Pho
+U136,lạnh,ăn vặt,50000,,Banh pia
+U136,lạnh,trưa,30000,,Banh gio;Banh chung;Banh cuon
+U111,nóng,sáng,30000,,Banh tet;Banh gio
+U111,mưa,ăn vặt,70000,Pho,Banh duc;Banh gio
+U111,nóng,tối,100000,,Com tam;Pho;Banh tet
+U111,lạnh,tối,70000,,Pho;Com tam;Banh duc
+U030,mưa,trưa,30000,,Banh canh;Banh tet
+U030,mưa,trưa,50000,,Banh tet;Bun thit nuong
+U030,lạnh,trưa,30000,Bun thit nuong,Banh tet;Banh chung
+U030,lạnh,trưa,100000,Bun thit nuong,Banh duc;Banh chung
+U137,lạnh,sáng,70000,,Bun bo Hue;Bun rieu;Mi quang
+U137,mưa,sáng,50000,Goi cuon,Hu tieu
+U137,mưa,trưa,70000,Bun mam,Bun bo Hue;Cao lau;Mi quang
+U137,nóng,tối,50000,Bun mam,Ca kho to
+U009,mưa,sáng,50000,Canh chua,Banh beo;Chao long;Hu tieu
+U009,lạnh,tối,70000,,Chao long;Banh beo;Pho
+U009,mưa,trưa,70000,Cao lau,Chao long
+U009,nóng,tối,70000,,Banh beo;Canh chua
+U112,lạnh,ăn vặt,70000,,Banh trang nuong;Banh duc;Com tam
+U112,mưa,sáng,50000,,Com tam;Pho
+U112,lạnh,tối,50000,Banh trang nuong,Pho
+U112,lạnh,trưa,50000,Mi quang,Com tam;Goi cuon;Bun rieu
+U086,lạnh,ăn vặt,50000,,Banh beo
+U086,mưa,trưa,70000,Hu tieu,Banh xeo;Canh chua
+U086,nóng,ăn vặt,30000,,Banh beo
+U086,mưa,trưa,100000,,Banh xeo
+U105,mưa,ăn vặt,70000,,Bun bo Hue;Banh pia
+U105,nóng,ăn vặt,30000,,Banh canh;Banh pia;Bun dau mam tom
+U105,nóng,sáng,70000,Bun rieu,Bun bo Hue;Banh canh
+U105,nóng,tối,100000,,Bun bo Hue;Bun dau mam tom;Banh canh
+U059,nóng,sáng,50000,,Banh cuon;Xoi xeo;Nem chua
+U059,mưa,tối,70000,Banh cuon,Pho;Banh pia
+U059,lạnh,ăn vặt,50000,Banh cuon,Nem chua;Banh pia
+U059,mưa,tối,70000,,Pho
+U132,mưa,trưa,30000,,Bun dau mam tom;Banh xeo
+U132,nóng,trưa,50000,Xoi xeo,Banh chung;Bun thit nuong;Bun dau mam tom
+U132,nóng,trưa,70000,Bun dau mam tom,Bun mam;Bun thit nuong
+U132,lạnh,ăn vặt,50000,,Banh trang nuong
+U068,mưa,tối,100000,Canh chua,Pho
+U068,nóng,trưa,50000,Banh cuon,Canh chua;Bun dau mam tom;Bun thit nuong
+U068,mưa,sáng,30000,,Chao long;Banh cuon;Banh canh
+U068,mưa,trưa,50000,Bun bo Hue,Bun dau mam tom;Chao long
+U075,mưa,sáng,100000,,Banh cuon;Xoi xeo
+U075,lạnh,tối,70000,,Com tam;Pho;Banh cuon
+U075,mưa,trưa,50000,,Com tam
+U075,mưa,sáng,70000,,Banh cuon;Xoi xeo;Com tam
+U095,lạnh,trưa,50000,,Com tam;Cao lau;Canh chua
+U095,lạnh,trưa,70000,,Com tam;Canh chua;Cao lau
+U095,lạnh,trưa,70000,,Com tam;Cao lau;Canh chua
+U095,mưa,sáng,100000,,Pho;Xoi xeo
+U094,nóng,trưa,70000,,Bun rieu;Canh chua
+U094,nóng,tối,70000,Banh trang nuong,Canh chua;Bun thit nuong
+U094,nóng,sáng,100000,Banh pia,Banh cuon
+U094,nóng,sáng,70000,Xoi xeo,Banh cuon;Pho
+U042,lạnh,sáng,70000,Xoi xeo,Bun bo Hue;Bun rieu;Banh cuon
+U042,nóng,sáng,70000,Xoi xeo,Banh cuon;Bun rieu
+U042,mưa,sáng,70000,Bun bo Hue,Pho;Banh canh
+U042,mưa,tối,30000,Banh cuon,Banh canh;Banh beo;Xoi xeo

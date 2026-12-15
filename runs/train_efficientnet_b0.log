@@ -1,0 +1,46 @@
+RAM trống: 3.2 GB
+device: cuda NVIDIA GeForce RTX 2050 | out: D:\STUDY\Chiên ngành\DS 3 xị\DA\data-ag\runs\efficientnet_b0
+Train    :  17062 ảnh
+Validate :   2462 ảnh
+Test     :   5040 ảnh
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+epoch  1/30 | train_loss 2.9085 | val_loss 1.1596 | val_acc 0.6690 | val_F1 0.6681 * | 133s | còn ~65 phút
+epoch  2/30 | train_loss 1.5627 | val_loss 0.7831 | val_acc 0.7949 | val_F1 0.7927 * | 84s | còn ~39 phút
+epoch  3/30 | train_loss 1.3277 | val_loss 0.6528 | val_acc 0.8302 | val_F1 0.8292 * | 83s | còn ~37 phút
+epoch  4/30 | train_loss 1.1938 | val_loss 0.6281 | val_acc 0.8428 | val_F1 0.8394 * | 83s | còn ~36 phút
+epoch  5/30 | train_loss 1.1245 | val_loss 0.6407 | val_acc 0.8367 | val_F1 0.8349 | 83s | còn ~35 phút
+epoch  6/30 | train_loss 1.0682 | val_loss 0.5874 | val_acc 0.8513 | val_F1 0.8494 * | 83s | còn ~33 phút
+epoch  7/30 | train_loss 1.0395 | val_loss 0.5474 | val_acc 0.8688 | val_F1 0.8689 * | 82s | còn ~32 phút
+epoch  8/30 | train_loss 1.0179 | val_loss 0.5676 | val_acc 0.8582 | val_F1 0.8584 | 82s | còn ~30 phút
+epoch  9/30 | train_loss 0.9946 | val_loss 0.5533 | val_acc 0.8721 | val_F1 0.8688 | 82s | còn ~29 phút
+epoch 10/30 | train_loss 0.9733 | val_loss 0.5488 | val_acc 0.8741 | val_F1 0.8751 * | 82s | còn ~27 phút
+epoch 11/30 | train_loss 0.9569 | val_loss 0.5807 | val_acc 0.8607 | val_F1 0.8609 | 82s | còn ~26 phút
+epoch 12/30 | train_loss 0.9353 | val_loss 0.5684 | val_acc 0.8737 | val_F1 0.8743 | 82s | còn ~25 phút
+epoch 13/30 | train_loss 0.9131 | val_loss 0.5153 | val_acc 0.8781 | val_F1 0.8794 * | 82s | còn ~23 phút
+epoch 14/30 | train_loss 0.8855 | val_loss 0.5238 | val_acc 0.8798 | val_F1 0.8808 * | 82s | còn ~22 phút
+epoch 15/30 | train_loss 0.8750 | val_loss 0.5259 | val_acc 0.8851 | val_F1 0.8846 * | 82s | còn ~20 phút
+epoch 16/30 | train_loss 0.8622 | val_loss 0.5131 | val_acc 0.8846 | val_F1 0.8849 * | 82s | còn ~19 phút
+epoch 17/30 | train_loss 0.8384 | val_loss 0.4872 | val_acc 0.8936 | val_F1 0.8928 * | 82s | còn ~18 phút
+epoch 18/30 | train_loss 0.8291 | val_loss 0.4980 | val_acc 0.8903 | val_F1 0.8907 | 82s | còn ~16 phút
+epoch 19/30 | train_loss 0.8156 | val_loss 0.4900 | val_acc 0.8952 | val_F1 0.8947 * | 82s | còn ~15 phút
+epoch 20/30 | train_loss 0.8024 | val_loss 0.4693 | val_acc 0.9013 | val_F1 0.9007 * | 85s | còn ~14 phút
+epoch 21/30 | train_loss 0.7958 | val_loss 0.4689 | val_acc 0.8964 | val_F1 0.8966 | 85s | còn ~13 phút
+epoch 22/30 | train_loss 0.7896 | val_loss 0.4778 | val_acc 0.9025 | val_F1 0.9028 * | 83s | còn ~11 phút
+epoch 23/30 | train_loss 0.7720 | val_loss 0.4611 | val_acc 0.9074 | val_F1 0.9083 * | 83s | còn ~10 phút
+epoch 24/30 | train_loss 0.7692 | val_loss 0.4569 | val_acc 0.9078 | val_F1 0.9087 * | 83s | còn ~8 phút
+epoch 25/30 | train_loss 0.7649 | val_loss 0.4625 | val_acc 0.9062 | val_F1 0.9061 | 82s | còn ~7 phút
+epoch 26/30 | train_loss 0.7599 | val_loss 0.4509 | val_acc 0.9094 | val_F1 0.9091 * | 82s | còn ~5 phút
+epoch 27/30 | train_loss 0.7569 | val_loss 0.4451 | val_acc 0.9151 | val_F1 0.9150 * | 82s | còn ~4 phút
+epoch 28/30 | train_loss 0.7508 | val_loss 0.4448 | val_acc 0.9151 | val_F1 0.9152 * | 82s | còn ~3 phút
+epoch 29/30 | train_loss 0.7521 | val_loss 0.4542 | val_acc 0.9155 | val_F1 0.9153 * | 82s | còn ~1 phút
+epoch 30/30 | train_loss 0.7524 | val_loss 0.4487 | val_acc 0.9139 | val_F1 0.9141 | 82s | còn ~0 phút
+{
+  "model": "efficientnet_b0",
+  "best_epoch": 29,
+  "best_val_macro_f1": 0.9153301766598133,
+  "test_top1": 0.9067460298538208,
+  "test_top5": 0.9763888716697693,
+  "test_macro_f1": 0.90597014162861,
+  "n_test": 5040
+}
+Đã lưu kết quả vào D:\STUDY\Chiên ngành\DS 3 xị\DA\data-ag\runs\efficientnet_b0

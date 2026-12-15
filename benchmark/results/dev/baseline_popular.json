@@ -1,0 +1,29 @@
+{
+ "file": "baseline_popular.py",
+ "status": "OK",
+ "name": "Baseline phổ biến",
+ "author": "Nhóm trưởng",
+ "fit_s": 0.0018078000284731388,
+ "ms_per_query": 1.321239560678765,
+ "score": 0.4244801696468265,
+ "ci95": [
+  0.3578602841845989,
+  0.48980631961975746
+ ],
+ "n_queries": 182,
+ "precision": 0.20109890109890108,
+ "recall": 0.4180192823049966,
+ "hit": 0.7197802197802198,
+ "coverage": 0.7,
+ "violation_rate": 0.0,
+ "short_lists": 0,
+ "invalid_labels": 0,
+ "excluded_returned": 0,
+ "ndcg_warm": 0.5215768212754374,
+ "n_warm": 25,
+ "ndcg_cold": 0.45714303187537386,
+ "n_cold": 9,
+ "ndcg_scenario": 0.29472065578966816,
+ "n_scenario": 148,
+ "wall_s": 1.8066887999884784
+}
