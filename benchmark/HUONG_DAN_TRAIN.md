@@ -3,10 +3,31 @@
 Đọc `README.md` trước để nắm quy chế. File này hướng dẫn từng bước: từ cài môi trường đến lúc nộp bài.
 
 ```
-1. Chuẩn bị môi trường  →  2. Hiểu dữ liệu  →  3. Viết model (1 file)  →  4. Thử tham số trên dev  →  5. Kiểm tra & nộp
+1. Chuẩn bị môi trường  →  2. Hiểu dữ liệu  →  3. Viết model (1 file)  →  4. Thử tham số, xuất bảng điểm + chỉ số  →  5. Viết mô tả, kiểm tra & nộp
 ```
 
 *Model nhận diện ảnh (ConvNeXt-Tiny, EfficientNet-B0) đã được nhóm trưởng train xong và không thuộc gói này. Gói này chỉ dành cho các model gợi ý **M1–M6**.*
+
+---
+
+## 0. Phân công và sản phẩm cần nộp
+
+| Phương pháp | Người thực hiện | Ghi chú |
+|---|---|---|
+| **M1** cosine trên `dish_emb` | Thành Nhân | Đã nộp bản đầu theo interface cũ; cần bổ sung `score()`, bảng điểm, chỉ số và đoạn mô tả theo mục dưới |
+| **M2** Logistic Regression | Chí Nhân | |
+| **M3** Item-based CF (Pearson) | Trsi | |
+| **M4** Matrix Factorization (SVD hoặc ALS) | Trsi | |
+| **M5** Context-aware | Chí Nhân | Làm sau M2; nộp đủ 4 sản phẩm như M1–M4 |
+| **M6** Hybrid | Nhóm trưởng | Làm sau, từ các file `outputs\mX_scores.csv` |
+
+**Mỗi phương pháp nộp 4 thứ** (gửi nhóm trưởng qua Zalo/Drive):
+1. **File code** `submissions\<ten>_<mx>.py`: học từ dữ liệu train (`fit`) và trả điểm cho đủ 30 món của một người dùng (`score`). Dùng chung `dish_id` 1–30 (thứ tự `data.labels`) và bộ dữ liệu đã chia sẵn, **không tự chia lại**.
+2. **Bảng điểm dự đoán** `outputs\<file>_scores.csv`: mỗi dòng một người dùng, 30 cột điểm. **Sinh tự động** bằng `chay_phuong_phap.py` (mục 4.3), không làm tay.
+3. **Chỉ số** `results\<file>\metrics_dev.csv`: Precision@5, NDCG@5, Hit@5 trên tập dev chung. Cũng sinh tự động.
+4. **Đoạn mô tả** khoảng nửa trang cho chương Methods, theo mẫu `MAU_MO_TA.md`. M4 kèm bảng thử số vector ẩn (5, 10, 20) từ `results\<file>\tuning_dev.csv`.
+
+Quy tắc chung: chỉ huấn luyện trên dữ liệu nhận qua `fit(data)` (`ratings_train`, `scenarios_train`, ...); không đọc `queries_*.csv` hay `data\private`; chỉ sửa file của mình; muốn đổi `interface.py`, `evaluate.py`, `chay_phuong_phap.py` thì báo nhóm trưởng.
 
 ---
 
@@ -20,7 +41,7 @@
 Tạo thư mục `data-ag` rồi giải nén `goi_thanh_vien.zip` vào trong. Kết quả phải có cấu trúc:
 ```
 data-ag\
-├─ benchmark\        README.md, HUONG_DAN_TRAIN.md, interface.py, evaluate.py, requirements.txt,
+├─ benchmark\        README.md, HUONG_DAN_TRAIN.md, MAU_MO_TA.md, interface.py, evaluate.py, chay_phuong_phap.py, requirements.txt,
 │                    data\public\, submissions\
 └─ recommend\        recommender.py, validate_dishes.py, nguyen_lieu.csv   (để chạy baseline M0)
 ```
@@ -117,7 +138,21 @@ for shrink in [2, 5, 10, 20]:
 ```
 `r` còn chứa `ci95`, `precision`, `recall`, `hit`, `coverage`, `short_lists`, ...
 
-### 4.3 Chấm đúng như máy chấm
+### 4.3 Thử tham số, xuất bảng điểm và chỉ số (công cụ chính)
+`chay_phuong_phap.py` làm 3 việc cho file của bạn. Model cần có `score(user_id)` (mẫu trong `_template.py`).
+```powershell
+cd benchmark
+$env:PYTHONIOENCODING = "utf-8"
+# a) bảng thử tham số: mỗi --grid là 1 tham số của __init__, nhiều --grid thì thử mọi tổ hợp
+..\.venv\Scripts\python.exe chay_phuong_phap.py submissions\tri_m3.py --grid k=3,5,10,20
+..\.venv\Scripts\python.exe chay_phuong_phap.py submissions\tri_m4.py --grid f=5,10,20 --grid lam=2,5,10
+# b) sau khi ghi tham số đã chọn làm mặc định trong __init__: xuất sản phẩm chính thức
+..\.venv\Scripts\python.exe chay_phuong_phap.py submissions\tri_m3.py
+```
+- (a) ghi `results\<file>\tuning_dev.csv`: bảng so sánh tham số, dùng cho đoạn mô tả.
+- (b) ghi `outputs\<file>_scores.csv` (bảng điểm 150 người dùng × 30 món) và `results\<file>\metrics_dev.csv` (NDCG@5, P@5, Hit@5, chung và theo từng nhóm truy vấn). Script báo lỗi nếu `score()` trả sai kích thước hoặc có NaN (thường do chưa có phương án dự phòng cho người dùng mới).
+
+### 4.4 Chấm đúng như máy chấm
 Lệnh này chạy file trong tiến trình riêng và kiểm tra thời gian:
 ```powershell
 ..\.venv\Scripts\python.exe evaluate.py --only submissions\an_m3.py
@@ -173,49 +208,35 @@ s = {lab: score[self.pos[lab]] for lab in cand}
 return sorted(cand, key=s.get, reverse=True)[:k]
 ```
 
-### M1: kNN trên embedding ảnh (content-based, dựa trên bộ nhớ)
-- **Dữ liệu:** `data.dish_emb` (30 × 512), hoặc `data.image_emb` + `data.image_index` nếu muốn kNN ở mức từng ảnh; `data.image_vector(query.anchor_image)`.
-- **Ý tưởng:**
-  - Có ảnh vừa chụp: điểm món = cosine giữa vector ảnh đó và `dish_emb` (vector đã chuẩn hóa nên chỉ cần tích vô hướng).
-  - Người dùng cũ: hồ sơ = trung bình `dish_emb` của các món họ chấm ≥ 4, có thể đặt trọng số theo (rating − 3). Điểm = cosine giữa hồ sơ và từng món.
-  - Người dùng mới, không có ảnh: dùng `popularity()`.
-- **Tham số nên thử:**
-  - kNN ở mức món hay mức ảnh (top-k ảnh Train gần nhất, mỗi ảnh bỏ một phiếu cho món của nó);
-  - số láng giềng k;
-  - cách đặt trọng số khi tính hồ sơ.
-- **Lưu ý:** "trông giống" không đồng nghĩa với "muốn ăn". Nên cộng thêm `context_match` cho nhóm tình huống.
+### M1: cosine trên embedding món (content-based, dựa trên bộ nhớ)
+- **Dữ liệu:** `data.dish_emb` (30 × 512, đã chuẩn hóa, thứ tự = `data.labels`) và `data.ratings`.
+- **Cách làm:** tính **ma trận cosine 30 × 30** giữa các món (`dish_emb @ dish_emb.T`). Người dùng cũ: lấy các món họ thích (rating ≥ 4, có thể đặt trọng số theo rating − 3), điểm của một món = độ giống với các món thích đó (có thể chỉ giữ vài món gần nhất của mỗi món thích). Người dùng mới: `popularity()`.
+- **Tham số nên thử:** số món gần nhất giữ lại, có trừ vector trung bình trước khi tính cosine hay không, cách đặt trọng số.
+- **Lưu ý:** "trông giống" không đồng nghĩa với "muốn ăn". Nếu kết quả không vượt baseline phổ biến thì ghi đúng như vậy trong báo cáo. Có thể thêm `data.image_vector(query.anchor_image)` cho nhóm tình huống (ảnh vừa chụp), nhưng phần cơ bản là cosine 30 × 30.
 
-### M2: LR / LightGBM theo người dùng (content-based, dựa trên model)
-- **Dữ liệu:** mỗi dòng `data.ratings` thành một mẫu (người dùng, món); nhãn = `rating >= 4`.
-- **Đặc trưng gợi ý:**
-  - người dùng: vùng (one-hot), ăn chay, ngân sách;
-  - món: vị và loại món (multi-hot), vùng, `gia_min_vnd`, `calo_kcal`;
-  - **đặc trưng chéo:** món cùng vùng quê, giá / ngân sách, ...
-- **Mở rộng cho ngữ cảnh:** thêm mẫu từ `data.scenarios`. Món được chọn là nhãn 1; các món hợp lệ còn lại trong tình huống đó là nhãn 0. Thêm đặc trưng `context_match`.
-- **Dự đoán:** chấm xác suất "thích" cho từng món trong `allowed(query)`. Model dùng hồ sơ nên tự xử lý được người dùng mới.
-- **Tham số nên thử:** `C` của LogisticRegression; `num_leaves`, `n_estimators`, `learning_rate` của LightGBM. Nhớ đặt `random_state=0` hoặc `seed=0`.
+### M2: Logistic Regression "người dùng có thích món" (content-based, dựa trên model)
+- **Dữ liệu:** bảng đặc trưng món từ `data.dishes` (loại món, vị, vùng, `gia_min_vnd`, `calo_kcal`, ...) **cộng embedding** (`dish_emb`, nên giảm chiều bằng PCA/SVD xuống vài thành phần vì chỉ có 30 món); hồ sơ người dùng từ `data.users`.
+- **Nhãn:** mỗi dòng `data.ratings` là một mẫu (người dùng, món); nhãn = `rating >= 4` (thích).
+- **Đặc trưng chéo nên có:** món cùng vùng với người dùng, giá so với ngân sách, ăn chay × món có bản chay.
+- **Dự đoán:** xác suất "thích" cho cả 30 món. Model dùng hồ sơ nên tự tính được cho người dùng mới.
+- **Tham số nên thử:** `C` của `LogisticRegression` (0.01 đến 10), số thành phần PCA. Đặt `random_state=0`. Chuẩn hóa đặc trưng (`StandardScaler`) trước khi fit.
+- **Mở rộng (tùy chọn):** thêm mẫu từ `data.scenarios` cho nhóm tình huống.
 
-### M3: Item-based CF (dựa trên bộ nhớ)
-- **Dữ liệu:** `rating_matrix(data)`.
-- **Các bước:**
-  1. Trừ trung bình của từng người dùng, chỉ trên các ô đã chấm.
-  2. Tính độ giống giữa các món bằng cosine trên ma trận đã trừ trung bình (30 × 30).
-  3. Điểm của món j cho người dùng u = tổng các (rating đã trừ trung bình của u với món i) × sim(i, j).
-- **Có món vừa chụp:** cộng thêm `sim[anchor]`.
-- **Người dùng mới:** không có dòng nào, nên dự phòng bằng `popularity()`.
-- **Tham số nên thử:**
-  - shrinkage, tức hệ số phạt cho các cặp món ít người cùng chấm;
-  - chỉ giữ top-k láng giềng;
-  - cosine hay Pearson.
-
-### M4: Matrix Factorization (dựa trên model)
-- **Dữ liệu:** `rating_matrix(data)`.
+### M3: Item-based CF, tương đồng Pearson (dựa trên bộ nhớ)
+- **Dữ liệu:** ma trận người dùng × món từ `data.ratings` (chỗ chưa chấm để NaN, không phải 0; `rating_matrix` ở trên dùng 0 nên sửa lại, hoặc dùng `pivot_table`).
 - **Cách làm:**
-  - Đơn giản nhất: truncated SVD (`scipy.sparse.linalg.svds` hoặc `sklearn.decomposition.TruncatedSVD`) trên ma trận đã trừ trung bình.
-  - Tốt hơn: ALS hoặc SGD chỉ trên các ô đã chấm, có regularization. Tự viết bằng numpy hay PyTorch đều được.
-- **Người dùng mới:** chưa có vector người dùng, nên dự phòng bằng `popularity()` hoặc trung bình vector người dùng.
-- **Có món vừa chụp:** dùng độ giống giữa các vector món.
-- **Tham số nên thử:** số nhân tố (2–16; với 30 món thì không cần lớn), regularization, số vòng lặp. Đặt seed khi khởi tạo.
+  1. Tính **tương đồng Pearson giữa các món** trên những người dùng đã chấm cả hai món (đặt ngưỡng tối thiểu số người chấm chung, ví dụ ≥ 5, nếu không thì sim = 0).
+  2. Điểm của món i cho người dùng u = trung bình món i + trung bình có trọng số (theo sim) của độ lệch `rating − trung bình món j` qua **k món láng giềng** gần i nhất mà u đã chấm (chỉ lấy sim > 0).
+- **Người dùng mới:** điểm = trung bình món hoặc `popularity()`.
+- **Tham số cần chọn:** **số láng giềng k** (ví dụ 3, 5, 10, 20), ngưỡng số người chấm chung, shrinkage (tùy chọn).
+
+### M4: Matrix Factorization, SVD hoặc ALS (dựa trên model)
+- **Dữ liệu:** ma trận người dùng × món như M3.
+- **Cách làm:**
+  - Đơn giản: truncated SVD trên ma trận đã điền/trừ trung bình.
+  - Tốt hơn: **ALS** (hoặc SGD) chỉ trên các ô đã chấm, có bias người dùng/món và regularization (tự viết bằng numpy đủ nhanh với 30 món).
+- **Người dùng mới:** chưa có vector người dùng, dự phòng bằng bias món (độ phổ biến).
+- **Bảng bắt buộc:** thử **số vector ẩn 5, 10, 20** (thêm regularization 2, 5, 10 nếu muốn) bằng `--grid f=5,10,20 --grid lam=2,5,10`, rồi chọn giá trị tốt nhất. Đặt seed khi khởi tạo.
 
 ### M5: Context-aware
 - **Dữ liệu:** `data.dishes` (`thoi_tiet`, `bua_an`, `gia_min_vnd`, `vung_mien`, ...) và `data.scenarios`.
@@ -243,6 +264,8 @@ return sorted(cand, key=s.get, reverse=True)[:k]
 
 - [ ] Tên file `<ten>_<mx>.py`, không bắt đầu bằng `_`; có `class Model(Recommender)`; đã sửa `name` và `author`.
 - [ ] Lệnh `evaluate.py --only submissions\<file>.py` chạy **không lỗi**.
+- [ ] Đã chạy `chay_phuong_phap.py submissions\<file>.py`: có `outputs\<file>_scores.csv` và `results\<file>\metrics_dev.csv`.
+- [ ] Đã viết đoạn mô tả theo `MAU_MO_TA.md`, có bảng thử tham số (M4: số vector ẩn 5, 10, 20).
 - [ ] Cột **Vi phạm = 0%**, không có ghi chú "trả món bị loại trừ" hay "label sai".
 - [ ] Không có (hoặc rất ít) ghi chú "thiếu món": luôn trả đủ 5 món khi `allowed()` có từ 5 món trở lên.
 - [ ] Điểm **cao hơn cả 3 baseline**, và có điểm ở **cả 3 nhóm** (người dùng mới không bằng 0).
@@ -254,8 +277,8 @@ return sorted(cand, key=s.get, reverse=True)[:k]
 
 ## 7. Nộp bài
 
-1. Gửi **đúng 1 file** `submissions\<ten>_<mx>.py` cho nhóm trưởng (Zalo / Drive).
-2. Kèm 2–3 dòng ghi chú: ý tưởng chính, tham số đã chọn, điểm trên dev, thư viện cần cài thêm (nếu có).
+1. Gửi cho nhóm trưởng (Zalo / Drive) **4 thứ**: file `submissions\<ten>_<mx>.py`, `outputs\<file>_scores.csv`, `results\<file>\metrics_dev.csv` (kèm `tuning_dev.csv`), và đoạn mô tả nửa trang.
+2. Ghi chú thêm nếu cần: thư viện cần cài thêm (nếu có).
 3. Nhóm trưởng chấm trên **tập test ẩn** và gửi lại bảng xếp hạng. Không cần tự chấm test.
 4. Khi có dữ liệu khảo sát thật, nhóm trưởng gửi gói mới. Bạn **giải nén đè `data\public\`**, chạy lại `evaluate.py` và chỉnh tham số nếu cần. Code không phải sửa.
 

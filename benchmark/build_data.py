@@ -224,8 +224,10 @@ def build_embeddings(labels):
 
 def pack_for_members():
     out = BENCH / "goi_thanh_vien.zip"
-    files = [BENCH / f for f in ("README.md", "HUONG_DAN_TRAIN.md", "requirements.txt", "interface.py", "evaluate.py")]
-    files += sorted((BENCH / "submissions").glob("*.py"))
+    files = [BENCH / f for f in ("README.md", "HUONG_DAN_TRAIN.md", "MAU_MO_TA.md", "requirements.txt", "interface.py",
+                                 "evaluate.py", "chay_phuong_phap.py")]
+    # chỉ mẫu + mốc tham chiếu; bài nộp (kể cả bản tham khảo của nhóm trưởng) không được phát cho thành viên
+    files += [BENCH / "submissions" / f for f in ("_template.py", "baseline_popular.py", "baseline_random.py", "m0_metadata.py")]
     files += sorted(PUBLIC.glob("*"))
     files += [ROOT / "recommend" / f for f in ("recommender.py", "validate_dishes.py", "nguyen_lieu.csv")]
     with zipfile.ZipFile(out, "w", zipfile.ZIP_DEFLATED) as z:

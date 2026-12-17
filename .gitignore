@@ -18,3 +18,10 @@ benchmark/data/private/
 .venv/
 .cache/
 __pycache__/
+
+# Bản tham khảo của nhóm trưởng: không đưa lên repo để thành viên tự làm
+/benchmark/submissions/nhomtruong_*.py
+/benchmark/m1_m4_run.py
+/benchmark/outputs/m[1-4]_scores.csv
+/benchmark/results/m1_m4/
+/benchmark/results/dev/nhomtruong_*.json

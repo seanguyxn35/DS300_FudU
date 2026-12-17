@@ -2,7 +2,7 @@
 
 Mọi model đều được **học trên cùng dữ liệu**, **trả lời cùng bộ truy vấn**, và được **chấm bằng cùng chỉ số**. Nhờ vậy điểm của các model mới so sánh được với nhau.
 
-- **Thành viên:** nộp đúng **1 file `.py`**.
+- **Thành viên:** nộp file `.py` kèm bảng điểm, chỉ số và đoạn mô tả (xem `HUONG_DAN_TRAIN.md` mục 0).
 - **Nhóm trưởng:** chạy và chấm tất cả bài nộp.
 
 ```
@@ -12,11 +12,14 @@ benchmark/
 ├─ requirements.txt       thư viện cần cài
 ├─ interface.py           interface chung: Recommender, Query, DataBundle
 ├─ evaluate.py            script chấm chung
+├─ chay_phuong_phap.py    thử tham số, xuất bảng điểm 30 cột + chỉ số (P@5, NDCG@5, Hit@5) cho 1 file
+├─ MAU_MO_TA.md           mẫu đoạn mô tả nửa trang cho báo cáo
 ├─ build_data.py          (nhóm trưởng) dựng gói dữ liệu
 ├─ data/public/           dữ liệu phát cho mọi người (+ truy vấn dev có đáp án)
 ├─ data/private/          đáp án test, chỉ nhóm trưởng giữ, không phát
 ├─ submissions/           bài nộp: <ten>_<mx>.py, kèm _template.py và 3 baseline
 ├─ results/               kết quả chấm + bảng xếp hạng
+├─ outputs/               bảng điểm <file>_scores.csv (tự sinh)
 └─ goi_thanh_vien.zip     gói phát cho thành viên (không có data/private)
 ```
 
