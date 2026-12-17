@@ -33,7 +33,7 @@ Làm phần **cơ bản** trước. Phần mở rộng chỉ làm khi còn thờ
 ```powershell
 git clone https://github.com/seanguyxn35/DS300_FudU.git
 cd DS300_FudU
-git checkout -b <ten>_<mx>                     # ví dụ: git checkout -b tri_m3
+git checkout <ten>_<mx>                        # nhánh của bạn đã tạo sẵn, ví dụ: git checkout tri_m3
 py -m venv .venv
 .venv\Scripts\python.exe -m pip install -r benchmark\requirements.txt
 cd benchmark
@@ -71,6 +71,7 @@ git push -u origin tri_m3
 
 ## Quy tắc
 
+- **Không push lên `main`.** Mỗi người làm trên nhánh riêng đã tạo sẵn: `thanhnhan_m1`, `chinhan_m2`, `tri_m3`, `hai_m4`. Chỉ nhóm trưởng gộp vào `main`.
 - Chỉ dùng dữ liệu nhận qua `fit(data)`. Không tự chia lại dữ liệu, không tự đọc file, không đọc `queries_*.csv`, không truy cập mạng.
 - Chỉ chọn tham số trên dev. Test do nhóm trưởng chấm một lần cuối.
 - Chỉ sửa file của mình. Muốn đổi `interface.py`, `evaluate.py`, `chay_phuong_phap.py` thì báo nhóm trưởng.
