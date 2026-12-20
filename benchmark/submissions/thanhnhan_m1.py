@@ -1,14 +1,15 @@
-r"""M1 kNN trên embedding ảnh (content-based) - Thành Nhân
+r"""M1 Content-based: cosine 30x30 trên embedding món (dish_emb) - Thành Nhân
 
-Ý tưởng (ghi chú nộp bài):
-  Mỗi món được mô tả bằng embedding CLIP ViT-B/32 của ảnh (đã chuẩn hóa L2, nên cosine = tích vô hướng).
-  - Có ảnh vừa chụp (anchor): kNN ở mức ẢNH. Lấy k=10 ảnh Train gần nhất, mỗi ảnh bỏ một phiếu (trọng số = cosine)
-    cho món của nó -> điểm "món giống ảnh". k=10 chọn trên tập Validate của ảnh (top-1 80.9%, tốt hơn tâm món 75.6%).
-  - Người dùng có lịch sử: hồ sơ = tổng dish_emb của các món đã chấm, trọng số (rating - 3); điểm = cosine hồ sơ - từng món.
-  - Người dùng mới và không có ảnh: dùng độ phổ biến (nhiều người chấm >= 4 sao).
-  - Theo gợi ý trong HUONG_DAN_TRAIN.md, cộng thêm mức khớp ngữ cảnh (thời tiết, bữa) và độ phổ biến.
-    ĐẶT ctx_w = 0 VÀ pop_w = 0 ĐỂ CÓ M1 THUẦN ẢNH (dùng khi làm ablation cho M6).
-LƯU Ý: trên dữ liệu giả lập, phần vượt baseline đến từ ngữ cảnh + độ phổ biến; tín hiệu ảnh gần như trung tính (xem báo cáo M1).
+Bản CHÍNH (class Model):
+  Ý tưởng: món i và j giống nhau nếu embedding ảnh trung bình của chúng gần nhau (CLIP ViT-B/32, cosine).
+  Người dùng thích món nào thì nên được gợi ý các món giống món đó.
+  Đầu vào: data.dish_emb (30 x 512) và data.ratings (rating >= 4 là "thích", trọng số = rating - 3).
+  Điểm món j của user u = sum_i w_ui * sim(i, j) / sum_i w_ui, chỉ lấy n_neighbors món giống j nhất trong sim.
+  Người dùng mới (chưa thích món nào): dùng độ phổ biến (số người chấm >= 4 sao).
+  Tham số: n_neighbors (số món gần nhất giữ lại), center (trừ vector trung bình trước khi tính cosine).
+
+Bản MỞ RỘNG (class ModelAnh): kNN ở mức ảnh + ngữ cảnh + độ phổ biến, là bản đã nộp trước đó, giữ nguyên.
+  evaluate.py chỉ chấm class Model; ModelAnh dùng cho m1_ablation_dev.py và các phân tích ảnh.
 Thư viện: numpy, pandas. Không đọc file, không truy cập mạng.
 """
 import numpy as np
@@ -18,7 +19,56 @@ from interface import DataBundle, Query, Recommender, split_multi  # noqa: F401
 
 
 class Model(Recommender):
-    name = "M1 kNN trên embedding ảnh"
+    name = "M1 Cosine 30x30 trên dish_emb"
+    author = "Thành Nhân"
+
+    # Giá trị mặc định: ghi lại sau khi chạy chay_phuong_phap.py --grid (chọn trên dev).
+    def __init__(self, n_neighbors=5, center=False):
+        self.n_neighbors, self.center = n_neighbors, center
+
+    def fit(self, data: DataBundle) -> None:
+        super().fit(data)
+        n = len(data.labels)
+        self.pos = {lab: j for j, lab in enumerate(data.labels)}
+        E = np.asarray(data.dish_emb, float)
+        if self.center:
+            E = E - E.mean(axis=0, keepdims=True)
+        E = E / np.maximum(np.linalg.norm(E, axis=1, keepdims=True), 1e-12)
+        C = E @ E.T
+        np.fill_diagonal(C, 0.0)                      # món không tự giống chính nó
+        keep = max(1, min(int(self.n_neighbors), n - 1))
+        for j in range(n):                            # mỗi cột j: chỉ giữ keep món giống j nhất
+            drop = np.argsort(-C[:, j])[keep:]
+            C[drop, j] = 0.0
+        self.C = C
+        # độ phổ biến cho người dùng mới
+        likes = data.ratings[data.ratings["rating"] >= 4].groupby("label").size()
+        pop = likes.reindex(data.labels, fill_value=0).to_numpy(float)
+        self.pop = pop / max(pop.max(), 1.0)
+        # vector trọng số của từng người dùng cũ: (rating - 3) với món chấm >= 4
+        self.user_w = {}
+        for u, g in data.ratings.groupby("user_id"):
+            w = np.zeros(n)
+            for lab, r in zip(g["label"], g["rating"]):
+                if r >= 4:
+                    w[self.pos[lab]] = r - 3
+            if w.any():
+                self.user_w[u] = w
+
+    def score(self, user_id, ctx=None):
+        """30 điểm (vị trí i = dish_id i+1). Người dùng mới hoặc chưa thích món nào -> độ phổ biến."""
+        w = self.user_w.get(user_id)
+        if w is None:
+            return self.pop.copy()
+        return (w @ self.C) / w.sum()
+
+    def recommend(self, query: Query, k: int = 5) -> list[str]:
+        s = self.score(query.user_id, query)
+        return sorted(self.data.allowed(query), key=lambda lab: -s[self.pos[lab]])[:k]
+
+
+class ModelAnh(Recommender):
+    name = "M1 mở rộng: kNN ảnh + ngữ cảnh"
     author = "Thành Nhân"
 
     # Giá trị mặc định: k_img chọn trên Validate (ảnh); các trọng số chọn trên dev, làm tròn, không tinh chỉnh vi mô.
