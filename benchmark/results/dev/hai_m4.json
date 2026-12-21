@@ -1,0 +1,29 @@
+{
+ "file": "hai_m4.py",
+ "status": "OK",
+ "name": "M4 Matrix Factorization (ALS)",
+ "author": "Hải",
+ "fit_s": 0.08089400001335889,
+ "ms_per_query": 1.1031840659887786,
+ "score": 0.520272532178013,
+ "ci95": [
+  0.4615236015337191,
+  0.5717683887303489
+ ],
+ "n_queries": 182,
+ "precision": 0.2967032967032967,
+ "recall": 0.6316247244818674,
+ "hit": 0.8736263736263736,
+ "coverage": 0.9333333333333333,
+ "violation_rate": 0.0,
+ "short_lists": 0,
+ "invalid_labels": 0,
+ "excluded_returned": 0,
+ "ndcg_warm": 0.5889258382285182,
+ "n_warm": 25,
+ "ndcg_cold": 0.4621719179397324,
+ "n_cold": 9,
+ "ndcg_scenario": 0.5097198403657883,
+ "n_scenario": 148,
+ "wall_s": 1.6648355000070296
+}
