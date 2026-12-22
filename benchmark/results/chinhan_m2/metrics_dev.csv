@@ -1,0 +1,2 @@
+model,author,fit_s,NDCG@5,P@5,Hit@5,violation,NDCG_warm,P@5_warm,Hit_warm,NDCG_cold,P@5_cold,Hit_cold,NDCG_scenario,P@5_scenario,Hit_scenario
+M2 Logistic Regression content-based,Chí Nhân,0.3291,0.4443,0.2264,0.7912,0.0,0.5736,0.272,0.96,0.4185,0.4222,0.8889,0.3409,0.2068,0.7568
