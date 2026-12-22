@@ -1,29 +1,29 @@
 {
  "file": "thanhnhan_m1.py",
  "status": "OK",
- "name": "M1 kNN trên embedding ảnh",
+ "name": "M1 Cosine 30x30 trên dish_emb",
  "author": "Thành Nhân",
- "fit_s": 0.017149799969047308,
- "ms_per_query": 2.0164490195776463,
- "score": 0.6319855815653805,
+ "fit_s": 0.00454850000096485,
+ "ms_per_query": 0.9717333333694613,
+ "score": 0.5508741222739771,
  "ci95": [
-  0.5308648526677997,
-  0.7324461034978046
+  0.4541829139699736,
+  0.6539557857560259
  ],
  "n_queries": 51,
- "precision": 0.33333333333333326,
- "recall": 0.5599128540305012,
- "hit": 0.8627450980392157,
- "coverage": 0.9,
+ "precision": 0.25098039215686274,
+ "recall": 0.40991285403050115,
+ "hit": 0.6862745098039216,
+ "coverage": 0.9666666666666667,
  "violation_rate": 0.0,
  "short_lists": 1,
  "invalid_labels": 0,
  "excluded_returned": 0,
- "ndcg_warm": 0.7969944133055087,
+ "ndcg_warm": 0.6580101024964558,
  "n_warm": 9,
  "ndcg_cold": 0.7149906967826367,
  "n_cold": 2,
- "ndcg_scenario": 0.3839716346079962,
+ "ndcg_scenario": 0.27962156754283907,
  "n_scenario": 40,
- "wall_s": 1.417076299956534
+ "wall_s": 1.415258199966047
 }

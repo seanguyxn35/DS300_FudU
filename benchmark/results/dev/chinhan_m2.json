@@ -3,8 +3,8 @@
  "status": "OK",
  "name": "M2 Logistic Regression content-based",
  "author": "Chí Nhân",
- "fit_s": 0.16611739998916164,
- "ms_per_query": 5.878162746062028,
+ "fit_s": 0.17685980000533164,
+ "ms_per_query": 5.632131373025842,
  "score": 0.7200700704300186,
  "ci95": [
   0.6506371873171157,
@@ -25,5 +25,5 @@
  "n_cold": 2,
  "ndcg_scenario": 0.5313912971888252,
  "n_scenario": 40,
- "wall_s": 3.5149125999887474
+ "wall_s": 3.5991591999772936
 }

@@ -47,7 +47,7 @@ Kết quả: `results/leaderboard_dev.md|csv`, `results/dev/<file>.json` (có `t
 
 ### M1 (Thành Nhân)
 
-`M1/` giữ bản nộp gốc **nguyên vẹn** (báo cáo, zip, code); bản đưa vào chấm là `benchmark/submissions/thanhnhan_m1.py` (giống hệt `M1/thanhnhan_m1.py`). `M1/M1_bao_cao_sua.docx` là báo cáo đã chỉnh số liệu. `benchmark/m1_ablation_dev.py` (ablation đã sửa lỗi cộng đôi popularity ở fallback), `m1_danh_gia_anh.py`, `m1_ly_do_llm.py` ghi vào `benchmark/results/m1/`. Kết luận hiện tại: tín hiệu ảnh không cải thiện có ý nghĩa thống kê (M1 − bỏ ảnh = −0.009, CI [−0.036; +0.018]); điểm đến từ ngữ cảnh và độ phổ biến.
+`M1/` giữ bản nộp gốc **nguyên vẹn** (báo cáo, zip, code). `benchmark/submissions/thanhnhan_m1.py` (merge từ nhánh `thanhnhan_m1`) có 2 class: `Model` là cosine 30×30 trên `dish_emb` (bản được `evaluate.py` chấm), `ModelAnh` là bản nộp gốc giữ nguyên (giống `M1/thanhnhan_m1.py`), dùng cho ablation. `M1/M1_bao_cao_sua.docx` là báo cáo đã chỉnh số liệu. `benchmark/m1_ablation_dev.py` (ablation đã sửa lỗi cộng đôi popularity ở fallback), `m1_danh_gia_anh.py`, `m1_ly_do_llm.py` ghi vào `benchmark/results/m1/`. Kết luận trên dữ liệu khảo sát: tín hiệu ảnh không cải thiện có ý nghĩa thống kê (`ModelAnh` − bỏ ảnh = −0.002, CI [−0.032; +0.026]); điểm đến từ ngữ cảnh và độ phổ biến. `Model` (cosine) đạt 0.551, thấp hơn phổ biến có ý nghĩa (−0.106 [−0.158; −0.056]).
 
 ## Quy tắc làm việc
 

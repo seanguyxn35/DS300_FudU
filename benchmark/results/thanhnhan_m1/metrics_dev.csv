@@ -1,2 +1,2 @@
 model,author,fit_s,NDCG@5,P@5,Hit@5,violation,NDCG_warm,P@5_warm,Hit_warm,NDCG_cold,P@5_cold,Hit_cold,NDCG_scenario,P@5_scenario,Hit_scenario
-M1 Cosine 30x30 trên dish_emb,Thành Nhân,0.0259,0.3295,0.1571,0.5879,0.0,0.288,0.168,0.56,0.4571,0.4222,0.8889,0.2435,0.1392,0.5743
+M1 Cosine 30x30 trên dish_emb,Thành Nhân,0.0182,0.5509,0.251,0.6863,0.0,0.658,0.5556,1.0,0.715,0.9,1.0,0.2796,0.15,0.6
