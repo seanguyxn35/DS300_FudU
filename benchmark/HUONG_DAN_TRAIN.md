@@ -65,7 +65,7 @@ cd benchmark
 $env:PYTHONIOENCODING = "utf-8"
 ..\.venv\Scripts\python.exe evaluate.py
 ```
-Nếu thấy bảng có 3 baseline với điểm **0.424 (phổ biến), 0.396 (M0), 0.254 (ngẫu nhiên)** thì môi trường đã đúng.
+Nếu thấy bảng có 3 baseline với điểm **0.656 (phổ biến), 0.402 (M0), 0.360 (ngẫu nhiên)** thì môi trường đã đúng.
 
 ### 1.5 Dùng VS Code và Jupyter (tùy chọn)
 - Mở thư mục `data-ag` bằng VS Code, chọn interpreter `.venv\Scripts\python.exe`.
@@ -88,16 +88,16 @@ data.dish_emb.shape      # (30, 512), thứ tự = data.labels
 data.image_vector("Test/Pho/10.jpg")   # vector CLIP của 1 ảnh
 ```
 
-Số liệu của bản giả lập hiện tại:
+Số liệu của bản khảo sát hiện tại (Google Form, 45 người sau khi loại 6 người chấm mọi món cùng 1 điểm):
 
 | | Số lượng |
 |---|---|
-| Người dùng | 150; người có lịch sử chấm trung bình 17 món (từ 5 đến 25) |
-| Đánh giá dùng để học | 2,235 |
-| Tình huống dùng để học | 300 |
-| Truy vấn dev | 25 người dùng cũ, 9 người dùng mới, 148 tình huống |
+| Người dùng | 45; 40 người có lịch sử, trung bình 25 món (từ 19 đến 30) |
+| Đánh giá dùng để học | 1.002 (điểm 1–5: 4% / 11% / 31% / 28% / 26%) |
+| Tình huống dùng để học | 88 |
+| Truy vấn dev | 9 người dùng cũ, 2 người dùng mới, 40 tình huống |
 
-**Bắt buộc nhớ:** model phải trả lời được **cả 3 nhóm truy vấn**, vì mỗi nhóm chiếm 1/3 điểm.
+**Bắt buộc nhớ:** model phải trả lời được **cả 3 nhóm truy vấn**. Mỗi nhóm chiếm 1/3 điểm. Nhóm người dùng mới ở dev chỉ có 2 truy vấn nên điểm nhóm này rất nhiễu.
 - **Người dùng mới** (`cold`): không có dòng nào trong `data.ratings`. CF hay MF thuần sẽ không có gì để dùng, cần **phương án dự phòng**: món phổ biến, hồ sơ người dùng hoặc metadata món.
 - **Tình huống** (`scenario`): có `thoi_tiet`, `bua`, `ngan_sach` và có thể có `anchor_label` (món vừa chụp). Model bỏ qua ngữ cảnh sẽ mất điểm ở nhóm này.
 - **Người dùng cũ** (`warm`): `query.exclude` chứa các món người đó đã chấm, không được gợi ý lại. `data.allowed(query)` đã tự bỏ các món này.
@@ -150,7 +150,7 @@ $env:PYTHONIOENCODING = "utf-8"
 ..\.venv\Scripts\python.exe chay_phuong_phap.py submissions\tri_m3.py
 ```
 - (a) ghi `results\<file>\tuning_dev.csv`: bảng so sánh tham số, dùng cho đoạn mô tả.
-- (b) ghi `outputs\<file>_scores.csv` (bảng điểm 150 người dùng × 30 món) và `results\<file>\metrics_dev.csv` (NDCG@5, P@5, Hit@5, chung và theo từng nhóm truy vấn). Script báo lỗi nếu `score()` trả sai kích thước hoặc có NaN (thường do chưa có phương án dự phòng cho người dùng mới).
+- (b) ghi `outputs\<file>_scores.csv` (bảng điểm 45 người dùng × 30 món) và `results\<file>\metrics_dev.csv` (NDCG@5, P@5, Hit@5, chung và theo từng nhóm truy vấn). Script báo lỗi nếu `score()` trả sai kích thước hoặc có NaN (thường do chưa có phương án dự phòng cho người dùng mới).
 
 ### 4.4 Chấm đúng như máy chấm
 Lệnh này chạy file trong tiến trình riêng và kiểm tra thời gian:

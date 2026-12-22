@@ -16,7 +16,7 @@ Làm phần **cơ bản** trước. Phần mở rộng chỉ làm khi còn thờ
 
 | Mốc | Việc |
 |---|---|
-| Ngày 1 | Cài môi trường, chạy `evaluate.py` ra đúng 0.424 / 0.396 / 0.254 |
+| Ngày 1 | Cài môi trường, chạy `evaluate.py` ra đúng 0.656 (phổ biến) / 0.402 (M0) / 0.360 (ngẫu nhiên) |
 | Ngày 2–4 | Viết `fit` và `score`, thử tham số |
 | Ngày 5 | Chạy bản chính thức, nộp 4 thứ |
 | Ngày 6–7 | Nhóm trưởng gộp và chấm test; bạn chỉnh đoạn mô tả nếu cần |
@@ -24,7 +24,7 @@ Làm phần **cơ bản** trước. Phần mở rộng chỉ làm khi còn thờ
 ## Mỗi người nộp 4 thứ
 
 1. **File code** `benchmark/submissions/<ten>_<mx>.py` (copy từ `_template.py`). `fit(data)` học từ dữ liệu train; `score(user_id)` trả mảng 30 điểm, vị trí i ứng với dish_id i+1. Phải có phương án dự phòng cho **người dùng mới** (chưa có đánh giá nào).
-2. **Bảng điểm** `benchmark/outputs/<file>_scores.csv` (150 user × 30 cột). Sinh tự động, không làm tay.
+2. **Bảng điểm** `benchmark/outputs/<file>_scores.csv` (45 user × 30 cột). Sinh tự động, không làm tay.
 3. **Chỉ số** `benchmark/results/<file>/metrics_dev.csv`: Precision@5, NDCG@5, Hit@5. Sinh tự động.
 4. **Đoạn mô tả nửa trang** theo `benchmark/MAU_MO_TA.md`: ý tưởng, đầu vào, tham số đã chọn và lý do, kết quả.
 
@@ -38,7 +38,7 @@ py -m venv .venv
 .venv\Scripts\python.exe -m pip install -r benchmark\requirements.txt
 cd benchmark
 $env:PYTHONIOENCODING = "utf-8"
-..\.venv\Scripts\python.exe evaluate.py       # phải thấy 3 baseline: 0.424, 0.396, 0.254
+..\.venv\Scripts\python.exe evaluate.py       # phải thấy 3 baseline: 0.656, 0.402, 0.360
 ```
 Cần Python 3.11 trở lên. Chi tiết và cách xử lý lỗi: `benchmark/HUONG_DAN_TRAIN.md`.
 
@@ -76,7 +76,7 @@ git push -u origin tri_m3
 - Chỉ chọn tham số trên dev. Test do nhóm trưởng chấm một lần cuối.
 - Chỉ sửa file của mình. Muốn đổi `interface.py`, `evaluate.py`, `chay_phuong_phap.py` thì báo nhóm trưởng.
 - Không commit ảnh, `*.pt`, `.venv`, `benchmark/data/private/`. Cột Vi phạm trên bảng xếp hạng phải là 0%.
-- Dữ liệu hiện là **giả lập** (xem `benchmark/data/public/VERSION.json`). Dev chỉ có 25 user cũ và 9 user mới nên chênh lệch nhỏ giữa các phương pháp là nhiễu. Đừng chạy theo từng 0.01 điểm.
+- Dữ liệu hiện lấy từ **khảo sát Google Form** (45 người, điểm 1–5, xem đầu `benchmark/README.md`). Dev chỉ có 9 user cũ, 2 user mới và 40 tình huống nên chênh lệch nhỏ giữa các phương pháp là nhiễu. Đừng chạy theo từng 0.01 điểm.
 
 ## Dữ liệu nằm ở đâu
 

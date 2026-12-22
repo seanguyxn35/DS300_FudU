@@ -23,7 +23,7 @@ benchmark/
 └─ goi_thanh_vien.zip     gói phát cho thành viên (không có data/private)
 ```
 
-> ⚠️ **Dữ liệu người dùng hiện là GIẢ LẬP** (`data/public/VERSION.json` → `"nguon": "GIẢ LẬP"`), dùng để viết và kiểm tra code trong lúc chờ khảo sát. Khi có khảo sát, nhóm trưởng dựng lại gói với định dạng y hệt. Thành viên **không cần sửa code**, chỉ chấm lại. Chỉ kết quả trên dữ liệu khảo sát mới được đưa vào báo cáo.
+> ⚠️ **Dữ liệu người dùng hiện lấy từ khảo sát Google Form** (`data/public/VERSION.json` → `"nguon": "khảo sát"`, form ở `survey/tao_form.gs`). 51 người trả lời, loại 6 người chấm mọi món cùng 1 điểm, còn 45. `rating` là điểm 1–5 thật; món không có dòng là người đó chọn "Chưa ăn". Đủ hồ sơ và 3 nhóm truy vấn, nhưng mẫu nhỏ: dev chỉ có 9 người dùng cũ, 2 người dùng mới, 40 tình huống. Form không có câu hỏi đồng ý, cần xác nhận người trả lời đã được thông báo mục đích. Bản Cookpad trước đó (`rating` 4/5 = số lần đăng công thức) lưu ở `backup_cookpad_2026-12-22/` (gitignored).
 
 ## 1. Bài toán
 
@@ -168,5 +168,7 @@ Xuất từ Google Form, chuẩn hóa thành 3 file UTF-8:
 | `users.csv` | `user_id`, `vung` (Bắc/Trung/Nam), `an_chay` (có/không), `di_ung` (hải sản; đậu phộng; gluten; trứng; đậu nành; sữa, hoặc `không`), `ngan_sach` (VND/phần) |
 | `ratings.csv` | `user_id`, `label` (đúng tên trong `labels.txt`), `rating` (1–5). Chưa ăn món nào thì **không ghi dòng** cho món đó |
 | `scenarios.csv` | `user_id`, `thoi_tiet` (nóng/lạnh/mưa), `bua` (sáng/trưa/tối/ăn vặt), `ngan_sach`, `anchor_label` (món vừa chụp, có thể trống), `chon` (1–3 label, ngăn bằng `;`) |
+
+Nguồn không phải khảo sát (vd. Cookpad, xem `crawl/cookpad.py`): `vung`, `an_chay` được để trống, `scenarios.csv` chỉ cần dòng tiêu đề, thêm `--source Cookpad`.
 
 `build_data.py --survey` sẽ kiểm tra định dạng và báo lỗi cụ thể trước khi chia dữ liệu.

@@ -1,4 +1,0 @@
-﻿Hạng,File,Model,Tác giả,Điểm (NDCG@5),CI 95%,NDCG người dùng cũ,NDCG người dùng mới,NDCG tình huống,P@5,R@5,Hit@5,Độ phủ,Vi phạm,fit (s),ms/truy vấn,Ghi chú
-1,m0_metadata.py,M0+M5 Metadata + ngữ cảnh (hệ thống hiện tại),Nhóm trưởng,0.369,0.310–0.429,0.384,0.324,0.399,0.228,0.479,0.758,100%,0.0%,0.0,0.2,thiếu món ở 9 truy vấn
-2,baseline_popular.py,Baseline phổ biến,Nhóm trưởng,0.319,0.264–0.377,0.315,0.397,0.244,0.173,0.342,0.602,70%,0.0%,0.0,0.9,
-3,baseline_random.py,Baseline ngẫu nhiên,Nhóm trưởng,0.241,0.194–0.294,0.354,0.237,0.132,0.106,0.228,0.462,100%,0.0%,0.0,1.0,

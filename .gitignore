@@ -38,3 +38,9 @@ __pycache__/
 # Bản sao dữ liệu giả lập (có đáp án test cũ)
 /backup_gia_lap_*/
 /backup_cookpad_*/
+
+# dữ liệu khảo sát theo từng người (hồ sơ, dị ứng): chỉ phát qua goi_thanh_vien.zip, không đưa lên GitHub
+/benchmark/data/public/users.csv
+/benchmark/data/public/ratings_train.csv
+/benchmark/data/public/scenarios_train.csv
+/benchmark/data/public/queries_dev.csv

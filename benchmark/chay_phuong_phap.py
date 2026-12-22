@@ -43,6 +43,8 @@ def metrics(model, data, queries):
     res = ev.score(recs, queries, data)
     row = {"NDCG@5": res["score"], "P@5": res["precision"], "Hit@5": res["hit"], "violation": res["violation_rate"]}
     for g in ev.GROUPS:
+        if f"ndcg_{g}" not in res:  # dữ liệu không có nhóm này (vd. Cookpad không có tình huống)
+            continue
         sub = ev.score(recs, [x for x in queries if x[2] == g], data)
         row |= {f"NDCG_{g}": res[f"ndcg_{g}"], f"P@5_{g}": sub["precision"], f"Hit_{g}": sub["hit"]}
     return row

@@ -128,7 +128,7 @@ def load_survey(folder, labels):
     for name, df in [("ratings.csv", ratings), ("scenarios.csv", scenarios)]:
         if set(df["user_id"]) - ids:
             errors.append(f"{name}: user_id không có trong users.csv: {sorted(set(df['user_id']) - ids)[:5]}")
-    for col, allowed in [("vung", VUNG), ("an_chay", ["có", "không"])]:
+    for col, allowed in [("vung", [*VUNG, ""]), ("an_chay", ["có", "không", ""])]:
         bad = set(users[col]) - set(allowed)
         if bad:
             errors.append(f"users.csv: {col} lạ {bad}")
@@ -239,6 +239,7 @@ def pack_for_members():
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--survey", help="thư mục chứa users.csv, ratings.csv, scenarios.csv (khảo sát thật)")
+    ap.add_argument("--source", default="khảo sát", help="ghi vào VERSION.json khi dùng --survey")
     ap.add_argument("--n-users", type=int, default=150, help="số người dùng giả lập")
     ap.add_argument("--seed", type=int, default=2026)
     ap.add_argument("--pack-only", action="store_true", help="chỉ đóng gói lại goi_thanh_vien.zip, không dựng dữ liệu")
@@ -256,7 +257,7 @@ def main():
 
     if args.survey:
         users, ratings, scenarios = load_survey(args.survey, labels)
-        source = "khảo sát"
+        source = args.source
     else:
         users, ratings, scenarios = simulate(dishes, ingredients, args.n_users, args.seed)
         source = "GIẢ LẬP"

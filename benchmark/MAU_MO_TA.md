@@ -10,4 +10,4 @@ Mỗi phương pháp viết **khoảng nửa trang**, đúng 5 mục dưới đ�
 4. **Tham số và lý do chọn:** bảng thử tham số (copy từ `tuning_dev.csv`, giữ vài cột chính), nêu giá trị chọn và vì sao. Chỉ chọn trên dev, không dùng test.
 5. **Kết quả và nhận xét:** Precision@5, NDCG@5, Hit@5 trên tập dev chung (dữ liệu hiện là **giả lập**, ghi rõ). Một vài câu về nhóm truy vấn mạnh/yếu và hạn chế.
 
-> Lưu ý trung thực: dev chỉ có 25 người dùng cũ + 9 người dùng mới, nên chênh lệch nhỏ giữa các phương pháp chưa kết luận được. Nếu phương pháp không tốt hơn baseline phổ biến thì cứ ghi đúng như vậy và giải thích nguyên nhân.
+> Lưu ý trung thực: dev chỉ có 9 người dùng cũ + 2 người dùng mới + 40 tình huống, nên chênh lệch nhỏ giữa các phương pháp chưa kết luận được. Nếu phương pháp không tốt hơn baseline phổ biến thì cứ ghi đúng như vậy và giải thích nguyên nhân.

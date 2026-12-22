@@ -1,6 +1,6 @@
 # Tiến độ đồ án: Nhận diện món ăn Việt → Gợi ý món
 
-_Cập nhật lần cuối: 2026-11-02_
+_Cập nhật lần cuối: 2026-12-22_
 
 Hệ thống gồm 2 tầng:
 
@@ -50,7 +50,7 @@ Hướng xử lý:
 | 14  | M6 Hybrid thích ứng                 | ⚠️ Một phần (trọng số cố định)                                           | `recommend/recommender.py`                          |
 | 15  | Khung đánh giá recommender          | ⬜ Chưa làm (Precision@K, NDCG, độ phủ), chờ bước 10                     |                                                     |
 | 16  | LLM sinh lý do, hiểu câu hỏi        | ⬜ Chưa làm, cần chọn API hay model local                                |                                                     |
-| 17  | Benchmark chung (dữ liệu + interface + chấm) | ✅ Xong, đang dùng dữ liệu **giả lập** cho tới khi có khảo sát    | `benchmark/`, `benchmark/goi_thanh_vien.zip`        |
+| 17  | Benchmark chung (dữ liệu + interface + chấm) | ✅ Xong, đang dùng dữ liệu **khảo sát** (45 người)    | `benchmark/`, `benchmark/goi_thanh_vien.zip`        |
 
 ## 1. Dữ liệu
 
@@ -285,6 +285,8 @@ cd ..\train
 | 2026-10-31 | Lập plan clean và chỉnh plan theo feedback (giữ Test, `exif_transpose`, tính Laplacian sau khi resize). Chạy pipeline `00`–`06`. Làm trang `review.html`. Review tay 213 ảnh (133 loại, 80 giữ), chạy lại `05`, `06`, `08`. Đóng gói `kaggle_upload`.                                                                                                |
 | 2026-11-01 | Bỏ hướng Kaggle, chuyển sang train local. Kiểm tra điều kiện cần và đủ trên máy. Viết `train_local.py`, chạy smoke test, train EfficientNet-B0 (90.7%). Viết classifier, recommender, validator, test và `predict.py`. Sinh bộ khung `dishes.csv`, rồi sửa schema theo feedback (loại món, nguồn, nguyên liệu, dị ứng). Train ConvNeXt-Tiny (91.4%). |
 | 2026-11-02 | Tạo file tiến độ này. Nhóm bổ sung `recommend/dishes.csv`, validator báo 0 lỗi. Kiểm tra link nguồn (47/49 mở được) và phân bố giá trị. Chạy demo end-to-end 4 kịch bản với ConvNeXt-Tiny. Sửa 2 lỗi hiển thị trong recommender. Đối chiếu tiến độ với giải pháp (Nhận diện, M1–M6, LLM): thiếu dữ liệu người dùng là điểm nghẽn chính. Dựng `benchmark/`: gói dữ liệu chung (giả lập 150 người dùng, cùng định dạng với khảo sát), `interface.py`, `evaluate.py` (NDCG@5 trên 3 nhóm truy vấn warm/cold/scenario, CI 95%, kiểm tra vi phạm), 3 baseline; dev: phổ biến 0.424, M0 0.396, ngẫu nhiên 0.254. Thêm `HUONG_DAN_TRAIN.md`, `requirements.txt` và `quick_eval()` vào gói thành viên.                                                                                                                     |
+| 2026-12-21 | Cào Cookpad (3.342 công thức, 160 người có từ 3 món, 940 lượt), thay dữ liệu giả lập trong benchmark. Dev: M4 (nhóm trưởng) 0.373, phổ biến 0.363, chưa model nào hơn phổ biến có ý nghĩa thống kê. Tạo Google Form khảo sát (`survey/`), đang thu câu trả lời. |
+| 2026-12-22 | Thu khảo sát: 51 câu trả lời, loại 6 người chấm mọi món cùng 1 điểm, còn 45 (1.278 lượt chấm, 180 tình huống). Dựng lại benchmark từ khảo sát thay Cookpad (Cookpad sao lưu ở `backup_cookpad_2026-12-22/`). Dev: M4 (nhóm trưởng) 0.657, phổ biến 0.656, M2 0.653; chưa model nào hơn phổ biến có ý nghĩa thống kê (M4 − phổ biến = +0.001, CI [−0.039; +0.039]). Chạy lại M2 (Chí Nhân, từ nhánh `chinhan_m2`), M3 (Trí), M4 (Hải) trên dữ liệu khảo sát và cập nhật mô tả: M2 0.720, hơn phổ biến có ý nghĩa (+0.064 [+0.011; +0.117]); M3 0.637, M4 0.656. Ở M3 và M4, tổ hợp tham số tốt nhất trên dev là bản không cá nhân hóa (M3 min_common = 40: 0.679; M4 chỉ bias: 0.684); tham số mặc định chưa đổi, chờ tác giả. |
 
 ## 8. Sự cố đã gặp và cách xử lý (ghi lại cho báo cáo)
 

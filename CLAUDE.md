@@ -31,7 +31,7 @@ Không có test runner, linter hay build chung. Mỗi thư mục có script riê
 - Chỉ dùng dữ liệu nhận qua `fit(data)`. Không tự đọc file, không đọc `queries_*.csv` hay `data/private/`, không truy cập mạng. Dùng `data.allowed(query)` để có sẵn danh sách món không vi phạm chay/dị ứng/ngân sách và không bị `exclude`. Cột Vi phạm trên bảng xếp hạng phải là 0%.
 - Điểm = trung bình **NDCG@5** của 3 nhóm truy vấn (`warm`, `cold`, `scenario`), kèm CI 95% bootstrap. CI chồng nhau thì chưa kết luận được model nào hơn.
 - `data/public/` phát cho mọi người; `data/private/queries_test.csv` (đáp án test) **gitignored, không đọc, không chia sẻ**. Test chỉ chấm 1 lần cuối do nhóm trưởng chạy. Tinh chỉnh tham số trên dev (`queries_dev.csv`).
-- **Dữ liệu người dùng hiện là GIẢ LẬP** (`data/public/VERSION.json`). Khi có khảo sát, nhóm trưởng dựng lại bằng `build_data.py --survey <thư mục>`; code model không phải sửa. Chỉ số trên khảo sát thật mới đưa vào báo cáo.
+- **Dữ liệu người dùng hiện lấy từ khảo sát Google Form** (45 người; `survey/chuyen_doi.py <file csv>` rồi `build_data.py --survey ../survey/out`; `chuyen_doi.py` tự loại người chấm ≥10 món cùng 1 điểm). `rating` là điểm 1–5 thật, đủ 3 nhóm truy vấn nhưng dev rất nhỏ (9 warm, 2 cold, 40 scenario). File CSV câu trả lời và `survey/out/` chứa thông tin dị ứng, gitignored. Bản Cookpad (`crawl/cookpad.py`, `rating` 4/5 = số lần đăng) ở `backup_cookpad_2026-12-22/`, bản giả lập ở `backup_gia_lap_2026-12-21/` (đều gitignored). Không chạy `build_data.py` thiếu `--survey`: sẽ ghi đè bằng dữ liệu giả lập.
 - Giới hạn: `fit()` ≤ 300 s, `recommend()` ≤ 200 ms/truy vấn trung bình, cả file ≤ 900 s. Thư viện: numpy, pandas, scipy, scikit-learn, torch (thêm lightgbm hay gì khác phải báo nhóm trưởng).
 
 Lệnh (từ `data-ag\benchmark`):
@@ -74,6 +74,6 @@ Cho đến khi nhóm trưởng xác nhận quy ước nào là chính thức, co
 
 ## M1–M4 của nhóm trưởng (đã dựng)
 
-`benchmark/submissions/nhomtruong_m{1,2,3,4}.py`: mỗi file có `score(user_id) -> 30 điểm` (vị trí i = dish_id i+1) và `recommend()` bọc ngoài. `benchmark/m1_m4_run.py --tune` ghi bảng thử tham số vào `results/m1_m4/tuning_mX.csv`; chạy không cờ thì xuất `benchmark/outputs/mX_scores.csv` (150 user × 30 cột) và `results/m1_m4/metrics_dev.csv`. Tham số mặc định trong file là giá trị chọn trên dev.
+`benchmark/submissions/nhomtruong_m{1,2,3,4}.py`: mỗi file có `score(user_id) -> 30 điểm` (vị trí i = dish_id i+1) và `recommend()` bọc ngoài. `benchmark/m1_m4_run.py --tune` ghi bảng thử tham số vào `results/m1_m4/tuning_mX.csv`; chạy không cờ thì xuất `benchmark/outputs/mX_scores.csv` (45 user × 30 cột) và `results/m1_m4/metrics_dev.csv`. Tham số mặc định trong file là giá trị chọn trên dev.
 
 **Gói thành viên:** `benchmark/goi_thanh_vien.zip` do `build_data.py --pack-only` đóng gói, chỉ gồm tài liệu, `interface.py`, `evaluate.py`, `chay_phuong_phap.py` (thử tham số + xuất `outputs/<file>_scores.csv` + chỉ số), dữ liệu public và 4 file mẫu/baseline trong `submissions/`. Bài nộp (kể cả `nhomtruong_m*.py` và `thanhnhan_m1.py`) cố ý **không** vào gói; whitelist nằm trong `pack_for_members()`. Phân công: M1 Thành Nhân, M2 và M5 Chí Nhân, M3 và M4 Trsi, M6 nhóm trưởng (xem `HUONG_DAN_TRAIN.md` mục 0).

@@ -1,20 +1,20 @@
 {
- "nguon": "GIẢ LẬP",
- "ngay_dung": "2026-11-02",
+ "nguon": "khảo sát",
+ "ngay_dung": "2026-12-22",
  "seed": 2026,
- "so_nguoi_dung": 150,
- "so_danh_gia": 2860,
- "so_danh_gia_train": 2235,
- "so_tinh_huong_train": 300,
+ "so_nguoi_dung": 45,
+ "so_danh_gia": 1278,
+ "so_danh_gia_train": 1002,
+ "so_tinh_huong_train": 88,
  "truy_van_dev": {
-  "scenario": 148,
-  "warm": 25,
-  "cold": 9
+  "scenario": 40,
+  "warm": 9,
+  "cold": 2
  },
  "truy_van_test": {
-  "scenario": 152,
-  "warm": 25,
-  "cold": 9
+  "scenario": 48,
+  "warm": 9,
+  "cold": 2
  },
  "so_anh_embedding": 24564
 }

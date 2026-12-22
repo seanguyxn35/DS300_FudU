@@ -50,7 +50,7 @@ def score(recs, queries, data):
     rows = []
     for q, gains, group in queries:
         seen, clean, invalid, excluded = set(), [], 0, 0
-        for lab in recs.get(q.query_id, []):
+        for lab in recs.get(q.query_id, [])[:K]:  # cắt top-K trước: món sai/bị loại trừ vẫn chiếm chỗ
             if lab not in data.dishes.index:
                 invalid += 1
             elif lab in seen:
@@ -69,7 +69,7 @@ def score(recs, queries, data):
     df = pd.DataFrame(rows)
     by_group = {g: df[df.group == g] for g in GROUPS if (df.group == g).any()}
     nd = [f["ndcg"].to_numpy() for f in by_group.values()]
-    rng = np.random.default_rng(0)  # bootstrap trong từng nhóm rồi lấy trung bình 3 nhóm
+    rng = np.random.default_rng(0)  # bootstrap trong từng nhóm rồi lấy trung bình các nhóm
     boot = np.mean([[a[rng.integers(0, len(a), len(a))].mean() for a in nd] for _ in range(N_BOOT)], axis=1)
     out = {
         "score": float(np.mean([a.mean() for a in nd])),
@@ -206,7 +206,7 @@ def leaderboard(results, split):
     lines = [f"# Bảng xếp hạng: {split}", "",
              f"- Dữ liệu: **{info['nguon']}**, dựng ngày {info['ngay_dung']}, {info['so_nguoi_dung']} người dùng.",
              "- Số truy vấn: " + ", ".join(f"{GROUP_NAMES[g]} {n.get(g, 0)}" for g in GROUPS) + ".",
-             "- **Điểm** = trung bình NDCG@5 của 3 nhóm truy vấn (mỗi nhóm nặng như nhau).",
+             f"- **Điểm** = trung bình NDCG@5 của {sum(v > 0 for v in n.values())} nhóm truy vấn có dữ liệu (mỗi nhóm nặng như nhau).",
              "- Hai model có **CI 95% chồng nhau** thì chưa thể kết luận model nào tốt hơn.",
              "- **Vi phạm** phải là 0%: gợi ý món trái chế độ chay, dị ứng hoặc vượt ngân sách.", ""]
     if info["nguon"] == "GIẢ LẬP":
