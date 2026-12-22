@@ -2,7 +2,7 @@
 
 **1. Ý tưởng.** Hai món được xem là giống nhau nếu cùng một người thường chấm cả hai cao hơn (hoặc thấp hơn) mức trung bình của từng món. Người dùng được gợi ý những món giống các món họ đã chấm cao. Chỉ có 30 món nên ma trận tương đồng món–món nhỏ (30 × 30) và có nhiều người chấm chung để ước lượng.
 
-**2. Đầu vào.** Ma trận người dùng × món dựng từ `ratings_train` (132 người, 30 món, 2,235 đánh giá thang 1–5); ô chưa chấm để trống, không điền 0. Phương pháp không dùng metadata, ảnh hay ngữ cảnh.
+**2. Đầu vào.** Ma trận người dùng × món dựng từ `ratings_train` (40 người, 30 món, 1,002 đánh giá thang 1–5, khảo sát Google Form); ô chưa chấm để trống, không điền 0. Phương pháp không dùng metadata, ảnh hay ngữ cảnh.
 
 **3. Cách tính điểm.** Tương đồng sim(i, j) là hệ số Pearson giữa món i và j trên những người đã chấm cả hai. Điểm của món i cho người dùng u:
 
@@ -14,20 +14,20 @@ trong đó TB là điểm trung bình của món, j là tối đa k món giống
 
 | k (shrink = 0, min_common = 5) | NDCG@5 | Người dùng cũ | Người dùng mới | Tình huống |
 |---:|---:|---:|---:|---:|
-| 3 | 0.448 | 0.489 | 0.468 | 0.387 |
-| 5 | 0.481 | 0.554 | 0.468 | 0.421 |
-| **10** | **0.482** | **0.561** | **0.468** | **0.415** |
-| 20 | 0.482 | 0.561 | 0.468 | 0.415 |
+| 3 | 0.607 | 0.658 | 0.728 | 0.435 |
+| 5 | 0.627 | 0.744 | 0.728 | 0.409 |
+| **10** | **0.637** | **0.769** | **0.728** | **0.414** |
+| 20 | 0.675 | 0.820 | 0.728 | 0.476 |
 
-Chọn **k = 10, shrink = 0, min_common = 5**. Từ k = 5 trở lên kết quả gần như không đổi. Shrink không cải thiện đáng kể (tổ hợp cao nhất, k = 5 và shrink = 10, chỉ hơn 0.0003). Mọi cặp món đều có từ 23 người chấm chung trở lên, nên min_common = 5 không lọc cặp nào; ngưỡng 30 hoặc 40 làm điểm giảm nhẹ ở hầu hết trường hợp k ≥ 5.
+Tham số mặc định **k = 10, shrink = 0, min_common = 5** được chọn từ lần thử trên dữ liệu giả lập. Trên dữ liệu khảo sát, shrink gần như không đổi kết quả. Mọi cặp món có từ 16 người chấm chung trở lên (trung vị 29), nên min_common = 5 không lọc cặp nào. Tổ hợp cao nhất là **min_common = 40 (0.679, với mọi k và shrink)**: vì train chỉ có 40 người, không cặp món nào đủ 40 người chấm chung, nên M3 không còn láng giềng và mọi người nhận điểm TB(i). Nói cách khác, trên dữ liệu khảo sát, xếp theo điểm trung bình món (không cá nhân hóa) đang cao hơn phần item-CF; k = 20 cũng tiến gần mức này. Tác giả cần quyết định có đổi tham số mặc định hay không.
 
-**5. Kết quả và nhận xét** (tập dev chung, **dữ liệu người dùng giả lập**):
+**5. Kết quả và nhận xét** (tập dev chung, **dữ liệu khảo sát**, 45 người, tham số mặc định):
 
 | Nhóm truy vấn | Precision@5 | NDCG@5 | Hit@5 | NDCG@5 của baseline phổ biến |
 |---|---:|---:|---:|---:|
-| Chung | 0.253 | 0.482 | 0.808 | 0.424 |
-| Người dùng cũ | 0.272 | 0.561 | 0.880 | 0.522 |
-| Người dùng mới | 0.444 | 0.468 | 0.889 | 0.457 |
-| Tình huống | 0.238 | 0.415 | 0.791 | 0.295 |
+| Chung | 0.349 | 0.637 | 0.922 | 0.656 |
+| Người dùng cũ | 0.622 | 0.769 | 1.000 | 0.791 |
+| Người dùng mới | 0.900 | 0.728 | 1.000 | 0.715 |
+| Tình huống | 0.260 | 0.414 | 0.900 | 0.463 |
 
-M3 cao hơn baseline phổ biến ở cả ba nhóm, nhưng khoảng tin cậy 95% của điểm chung còn chồng nhau (M3: 0.417–0.535; phổ biến: 0.358–0.490), nên chưa kết luận được M3 tốt hơn. Nhóm tình huống có NDCG@5 thấp nhất; M3 không dùng thời tiết, bữa hay món vừa chụp. Với người dùng mới, M3 không cá nhân hóa được vì chỉ dựa vào điểm trung bình món. Dev chỉ có 25 người dùng cũ và 9 người dùng mới, và dữ liệu là giả lập, nên các con số này chưa dùng để kết luận về người dùng thật.
+M3 thấp hơn baseline phổ biến ở nhóm người dùng cũ và nhóm tình huống. So ghép cặp trên cùng truy vấn, M3 − phổ biến = −0.019 [CI 95%: −0.062; +0.020], nên chưa kết luận được M3 kém hay hơn baseline (CI điểm chung: M3 0.544–0.733; phổ biến 0.557–0.756). Nhóm tình huống có NDCG@5 thấp nhất; M3 không dùng thời tiết, bữa hay món vừa chụp. Với người dùng mới, M3 không cá nhân hóa được vì chỉ dựa vào điểm trung bình món. Dev chỉ có 9 truy vấn người dùng cũ, 2 người dùng mới và 40 tình huống, nên các con số còn rất nhiễu.

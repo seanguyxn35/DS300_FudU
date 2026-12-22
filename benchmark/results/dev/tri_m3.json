@@ -1,0 +1,29 @@
+{
+ "file": "tri_m3.py",
+ "status": "OK",
+ "name": "M3 Item-based CF (Pearson)",
+ "author": "Trí",
+ "fit_s": 0.006577400024980307,
+ "ms_per_query": 1.0592078438540007,
+ "score": 0.6370404999965795,
+ "ci95": [
+  0.5435864364988257,
+  0.7327659886380907
+ ],
+ "n_queries": 51,
+ "precision": 0.3490196078431372,
+ "recall": 0.5821350762527233,
+ "hit": 0.9215686274509803,
+ "coverage": 0.8333333333333334,
+ "violation_rate": 0.0,
+ "short_lists": 1,
+ "invalid_labels": 0,
+ "excluded_returned": 0,
+ "ndcg_warm": 0.7688698763459845,
+ "n_warm": 9,
+ "ndcg_cold": 0.7283002711463444,
+ "n_cold": 2,
+ "ndcg_scenario": 0.4139513524974096,
+ "n_scenario": 40,
+ "wall_s": 1.30705649999436
+}

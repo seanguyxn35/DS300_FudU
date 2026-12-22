@@ -1,0 +1,29 @@
+{
+ "file": "chinhan_m2.py",
+ "status": "OK",
+ "name": "M2 Logistic Regression content-based",
+ "author": "Chí Nhân",
+ "fit_s": 0.16611739998916164,
+ "ms_per_query": 5.878162746062028,
+ "score": 0.7200700704300186,
+ "ci95": [
+  0.6506371873171157,
+  0.7880585533517842
+ ],
+ "n_queries": 51,
+ "precision": 0.3607843137254901,
+ "recall": 0.6089324618736384,
+ "hit": 0.9215686274509803,
+ "coverage": 0.7666666666666667,
+ "violation_rate": 0.0,
+ "short_lists": 1,
+ "invalid_labels": 0,
+ "excluded_returned": 0,
+ "ndcg_warm": 0.8253223479175986,
+ "n_warm": 9,
+ "ndcg_cold": 0.803496566183632,
+ "n_cold": 2,
+ "ndcg_scenario": 0.5313912971888252,
+ "n_scenario": 40,
+ "wall_s": 3.5149125999887474
+}
