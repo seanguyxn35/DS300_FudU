@@ -13,7 +13,7 @@ import numpy as np, pandas as pd
 sys.path.insert(0, str(Path(__file__).parent))
 from evaluate import ndcg_at_k, queries_path, GROUPS
 from interface import load_bundle, load_queries
-from submissions.thanhnhan_m1 import Model as M1
+from submissions.thanhnhan_m1 import ModelAnh as M1
 from submissions.baseline_popular import Model as Pop
 from submissions.m0_metadata import Model as M0
 
