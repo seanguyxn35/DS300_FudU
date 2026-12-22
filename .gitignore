@@ -25,3 +25,16 @@ __pycache__/
 /benchmark/outputs/m[1-4]_scores.csv
 /benchmark/results/m1_m4/
 /benchmark/results/dev/nhomtruong_*.json
+
+# Dữ liệu cào Cookpad: có thông tin người dùng, không đưa lên repo
+/crawl/raw/
+/crawl/out/
+/crawl/salt.txt
+
+# Câu trả lời khảo sát (có thông tin dị ứng): không đưa lên repo
+/survey/*.csv
+/survey/out/
+
+# Bản sao dữ liệu giả lập (có đáp án test cũ)
+/backup_gia_lap_*/
+/backup_cookpad_*/
